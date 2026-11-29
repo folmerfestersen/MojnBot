@@ -637,7 +637,7 @@
   "hunden": "æ hun",
   "kat": "kat",
   "katten": "æ kat",
-  "hest": "hest",
+  "hest": "hæst",
   "heste": "hææst",
   "ko": "ko",
   "køer": "køe",
@@ -843,7 +843,7 @@
   "skoldkopper": "påkke",
   "broche": "brystnål",
   "kighoste": "kink knyst",
-  "hesten": "æ helmus",
+  "hesten": "æ hæst",
   "gøg": "kukmand",
   "hoster": "knyste",
   "dåse": "tulle",
@@ -1039,7 +1039,6 @@
   "grom": "god, dygtig",
   "grysk": "grim",
   "grimse": "snavset",
-  "helmus": "hest",
   "helawten": "fyraften",
   "hansbær": "ribs",
   "hoes": "strømpe(r)",
@@ -1518,7 +1517,9 @@
   "straus": "straks",
   "slawtebom": "slagterbolsjer",
   "læe": "pung (man kan også sige muldvarpskin)",
-  "pankaach": "pandekage; også æbleskiver"
+  "pankaach": "pandekage; også æbleskiver",
+  "hæst": "hest (helmus bruges også)",
+  "hææst": "heste"
  },
  "detaljer": {
   "a": {
@@ -2694,11 +2695,6 @@
    "k": "sb",
    "e": "Nå æ det helawten!",
    "d": "Nu er det fyraften!"
-  },
-  "helmus": {
-   "k": "sb",
-   "e": "Æ helmus stæe i æ stald.",
-   "d": "Hesten står i stalden."
   },
   "hinne": {
    "k": "sb",
@@ -5981,7 +5977,7 @@
   },
   "stoll": {
    "k": "sb",
-   "e": "Æ helmus stæe i æ stoll.",
+   "e": "Æ hæst stæe i æ stoll.",
    "d": "Hesten står i stalden.",
    "v": [
     "stold"
@@ -6844,7 +6840,7 @@
   },
   "hove": {
    "k": "sb",
-   "e": "Æ helmus fæe hove.",
+   "e": "Æ hæst fæe hove.",
    "d": "Hesten får havre.",
    "s": "os40"
   },
@@ -6862,7 +6858,7 @@
   },
   "seltøj": {
    "k": "sb",
-   "e": "Ta æ seltøj å æ helmus.",
+   "e": "Ta æ seltøj å æ hæst.",
    "d": "Tag seletøjet på hesten.",
    "s": "os40"
   },
@@ -7060,7 +7056,7 @@
   },
   "magej": {
    "k": "vb",
-   "e": "Han ka it magej æ helmus.",
+   "e": "Han ka it magej æ hæst.",
    "d": "Han kan ikke styre hesten.",
    "s": "os44"
   },
@@ -7499,6 +7495,14 @@
   },
   "slawtebom": {
    "k": "sb"
+  },
+  "hæst": {
+   "k": "sb",
+   "e": "Æ hæst stæe i æ stald.",
+   "d": "Hesten står i stalden.",
+   "v": [
+    "helmus"
+   ]
   }
  },
  "kilder": {
