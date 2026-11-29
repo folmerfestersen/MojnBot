@@ -1374,9 +1374,9 @@
   "håw": "1) kunne lide, synes om 2) tro, mene",
   "gist li": "kunne lide; gist do li? = kan du lide?",
   "hovsom": "nogenlunde, passende",
-  "essel": "vældig, forfærdelig; forstærker: en essel ro = en vældig ro (Als)",
-  "esselt": "meget, overordentlig (Als)",
-  "fej": "slemt, forfærdeligt; forstærker, lidt svagere end essel (Als)",
+  "essel": "vældig, forfærdelig; forstærker: en essel ro = en vældig ro",
+  "esselt": "meget, overordentlig",
+  "fej": "slemt, forfærdeligt; forstærker, lidt svagere end essel",
   "skraw": "træbuk, skammel man kan stille noget på",
   "lejder": "stige (af nedertysk leider)",
   "mejele": "le (til at slå korn)",
@@ -1387,17 +1387,17 @@
   "krimskasten": "kassen man gemmer småkager i",
   "bjæst": "råmælk, den tykke mælk lige efter kælvning",
   "købe på kride": "købe på kredit",
-  "skriw det i æ skorsten": "glemme gælden og aldrig betale (Sundeved)",
+  "skriw det i æ skorsten": "glemme gælden og aldrig betale",
   "skriw det mæ kride å æ ryg": "minde en glemsom om noget (Gram)",
   "harke": "håndrive, samlerive",
   "høsken": "lille hus, skur; også das",
   "vakkert": "1) for hurtigt (om et ur) 2) temmelig mange",
   "skønne": "stor, vældig (forstærkende)",
-  "julmaand": "julemand (Als)",
-  "ulov": "orlov (Als)",
-  "snie": "sne (Als)",
-  "slej": "slæde (Als)",
-  "goa": "gård (Als)",
+  "julmaand": "julemåned (december)",
+  "ulov": "orlov",
+  "snie": "sne",
+  "slej": "slæde",
+  "goa": "gård",
   "knave": "gnave, nage",
   "grønkol": "grønkål",
   "slavdes": "slagtes",
@@ -2848,7 +2848,8 @@
    "d": "Giv mig din hånd.",
    "v": [
     "ha'n"
-   ]
+   ],
+   "eg": "Aabenraa: han"
   },
   "haasle": {
    "k": "egennavn",
@@ -4559,7 +4560,8 @@
    "d": "Han stod ved døren.",
    "v": [
     "stou"
-   ]
+   ],
+   "eg": "Aabenraa: stou"
   },
   "stoe": {
    "k": "adj",
@@ -6215,19 +6217,22 @@
    "k": "udtryk",
    "e": "Æ gi li dæ.",
    "d": "Jeg kan lide dig.",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "gi væt æwe": {
    "k": "udtryk",
    "e": "Det gi æ it væt æwe i daw.",
    "d": "Det gider jeg ikke i dag.",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "lev som lus i skorre": {
    "k": "udtryk",
    "e": "Di lev som lus i skorre ætte di vandt i lotto.",
    "d": "De lever overdådigt, efter de vandt i lotto.",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "stjamp": {
    "k": "sb",
@@ -6236,43 +6241,50 @@
    "s": "os7",
    "v": [
     "e stjamp"
-   ]
+   ],
+   "eg": "Gråsten-egnen"
   },
   "gjaffet": {
    "k": "vb",
    "e": "Æ hun gjaffet hiele natten.",
    "d": "Hunden gøede hele natten.",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "helle emæl æ skind å æ bælle": {
    "k": "udtryk",
    "e": "Han æ helle emæl æ skind å æ bælle.",
    "d": "Han er skinhellig.",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "tuchen": {
    "k": "adj",
    "e": "Vær it så tuchen!",
    "d": "Vær ikke så grådig!",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "ringeriins fløjmol": {
    "k": "udtryk",
    "e": "Vi fek en ringeriins fløjmol, men så klåe det op.",
    "d": "Vi fik en byge under ringridningen, men så klarede det op.",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "smusket": {
    "k": "vb",
    "e": "Det smusket hiele formæe.",
    "d": "Det støvregnede hele formiddagen.",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "gå ga'langs": {
    "k": "udtryk",
    "e": "Om synde gek vi te stajs å gå ga'langs.",
    "d": "Om søndagen gik vi en tur i byen.",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "knæpnørre": {
    "k": "sb",
@@ -6281,7 +6293,8 @@
    "s": "os7",
    "v": [
     "knepnørre"
-   ]
+   ],
+   "eg": "Gråsten-egnen"
   },
   "knæpkach": {
    "k": "sb",
@@ -6290,19 +6303,22 @@
    "s": "os7",
    "v": [
     "knæpkaach"
-   ]
+   ],
+   "eg": "Gråsten-egnen"
   },
   "knæppesukker": {
    "k": "sb",
    "e": "Gi mæ et stykke knæppesukker tæ æ kaffe.",
    "d": "Giv mig et stykke hugget sukker til kaffen.",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "hopmål": {
    "k": "sb",
    "e": "Æ piche leche hopmål å æ fortov.",
    "d": "Pigerne leger hinkeleg på fortovet.",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "klabunius": {
    "k": "sb",
@@ -6311,31 +6327,36 @@
    "s": "os7",
    "v": [
     "klabuni"
-   ]
+   ],
+   "eg": "Gråsten-egnen"
   },
   "gååsaws": {
    "k": "sb",
    "e": "Hent æ gååsaws, æ hæk ska klippes.",
    "d": "Hent hæksaksen, hækken skal klippes.",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "snøkke": {
    "k": "sb",
    "e": "Æ snøkke kikke i æ bagagerum.",
    "d": "Tolderen kiggede i bagagerummet.",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "gammel hat": {
    "k": "udbrud",
    "e": "Gammel hat! Den hæ æ hørt før.",
    "d": "Gammel nyhed! Den har jeg hørt før.",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "no må do ha min kniw": {
    "k": "udtryk",
    "e": "Naj, no må do ha min kniw!",
    "d": "Nej, den tror jeg ikke på!",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "ka do vær en kårl om æ nat": {
    "k": "udtryk",
@@ -6347,13 +6368,15 @@
    "k": "vb",
    "e": "Æ ska ri op å æ affetek.",
    "d": "Jeg skal cykle op til apoteket.",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "affetek": {
    "k": "sb",
    "e": "Hent æ medisin å æ affetek.",
    "d": "Hent medicinen på apoteket.",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "polte awden": {
    "k": "sb",
@@ -6362,13 +6385,15 @@
    "s": "os7",
    "v": [
     "polte"
-   ]
+   ],
+   "eg": "Gråsten-egnen"
   },
   "gæ ue a ena'n": {
    "k": "udtryk",
    "e": "Ætte kaffen gek vi ue a ena'n.",
    "d": "Efter kaffen skiltes vi.",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "mæ ena'n": {
    "k": "udtryk",
@@ -6377,193 +6402,225 @@
    "s": "os7",
    "v": [
     "mæ æ nan"
-   ]
+   ],
+   "eg": "Gråsten-egnen"
   },
   "et vælp": {
    "k": "sb",
    "e": "Vi hæ fået et vælp.",
    "d": "Vi har fået en hvalp.",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "et kal": {
    "k": "sb",
    "e": "Æ ko fek et kal i nat.",
    "d": "Koen fik en kalv i nat.",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "æ æ låffen": {
    "k": "udtryk",
    "e": "Tak for kaffe, æ æ låffen!",
    "d": "Tak for kaffe, jeg smutter!",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "sææl": {
    "k": "vb",
    "e": "Vi ska sææl æ biel.",
    "d": "Vi skal sælge bilen.",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "kjæw a": {
    "k": "udtryk",
    "e": "Æ æ kjæw a det.",
    "d": "Jeg er ked af det.",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "vi æ oll adams bøen": {
    "k": "udtryk",
    "e": "Vi æ oll Adams bøen, så hjælp ham nå.",
    "d": "Vi er alle lige, så hjælp ham nu.",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "pæ jyllænder": {
    "k": "sb",
    "e": "Han æ en rigtig pæ jyllænder.",
    "d": "Han er en rigtig nordjyde.",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "holl a": {
    "k": "udtryk",
    "e": "Æ holle a dæ.",
    "d": "Jeg holder af dig.",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "di slås som armt folk": {
    "k": "udtryk",
    "e": "Ve æ arv slås di som armt folk.",
    "d": "Ved arven sloges de bittert.",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "i æ persille": {
    "k": "udtryk",
    "e": "Det gæ nok i æ persille.",
    "d": "Det skal nok gå godt.",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "æ tått, æ høe en lus hoost": {
    "k": "udtryk",
    "e": "Æ tått, æ høe en lus hoost!",
    "d": "Hør lige ham, den næsvise!",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "sønden om sæd for æ rørkær hunde": {
    "k": "udtryk",
    "e": "Han tør it nau, han æ sønden om Sæd for æ Rørkær hunde.",
    "d": "Han tør ikke noget, han er bange af sig.",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "østen om gram for æ obbekær hunde": {
    "k": "udtryk",
    "e": "Han æ østen om Gram for æ Obbekær hunde.",
    "d": "Han er bange af sig.",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "ebach æ russere": {
    "k": "udtryk",
    "e": "Han æ lidt ebach æ russere.",
    "d": "Han er lidt bagud.",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "fra æ valakei": {
    "k": "udtryk",
    "e": "Han snakke, som om han vå fra æ Valakei.",
    "d": "Han snakker, som om han ikke ved noget.",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "da skré æ tach": {
    "k": "udtryk",
    "e": "Do tvivle å det? Da skré æ tach!",
    "d": "Tvivler du på det? Så skred taget!",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "skøjen": {
    "k": "adj",
    "e": "Vær it så skøjen!",
    "d": "Vær ikke så grådig!",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "kvårnlyssen": {
    "k": "sb",
    "e": "I awten så vi kvårnlyssen øwer æ mark.",
    "d": "I aften så vi kornmod over marken.",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "skokk": {
    "k": "sb",
    "e": "Vi satt æ havre i skokk.",
    "d": "Vi satte havren i traver.",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "lykke": {
    "k": "sb",
    "e": "Han hæ en lykke ve æ å.",
    "d": "Han har et markstykke ved åen.",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "bakhusdø": {
    "k": "sb",
    "e": "Luk æ bakhusdø!",
    "d": "Luk udhusdøren!",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "nå, hææ ska æ pump stå": {
    "k": "udtryk",
    "e": "Nå, hææ ska æ pump stå!",
    "d": "Nå, her står vi så og snakker!",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "å meel": {
    "k": "vb",
    "e": "Vi ska lich meel, hvem dæ æ den.",
    "d": "Vi skal lige vælge med en remse, hvem der er den.",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "drejs om": {
    "k": "vb",
    "e": "Æ knejte drejs om æ buld.",
    "d": "Drengene toppes om bolden.",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "potte ude": {
    "k": "udtryk",
    "e": "Do æ potte ude!",
    "d": "Du er ude af spillet!",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "blakken": {
    "k": "sb",
    "e": "Vi leche blakken i æ frikvarter.",
    "d": "Vi legede boldfangeleg i frikvarteret.",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "sprang strik": {
    "k": "sb",
    "e": "Æ piche sprang strik ve æ skool.",
    "d": "Pigerne sjippede ved skolen.",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "sukke solt peffe": {
    "k": "udtryk",
    "e": "Sukke, solt, peffe! Nå gæ det stærkt!",
    "d": "Sukker, salt, peber! Nu går det stærkt!",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "tåsk": {
    "k": "sb",
    "e": "Vi fek kogt tåsk.",
    "d": "Vi fik kogt torsk.",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "smach": {
    "k": "vb",
    "e": "Det smach godt!",
    "d": "Det smager godt!",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "borrestu": {
    "k": "sb",
    "e": "Æ karle spiste i æ borrestu.",
    "d": "Karlene spiste i folkestuen.",
-   "s": "os7"
+   "s": "os7",
+   "eg": "Gråsten-egnen"
   },
   "håw": {
    "k": "vb",
@@ -6590,19 +6647,22 @@
    "k": "adj",
    "e": "Det vå en essel blæst.",
    "d": "Det var en forfærdelig blæst.",
-   "s": "os8b"
+   "s": "os8b",
+   "eg": "Als"
   },
   "esselt": {
    "k": "adv",
    "e": "Det koste esselt manne peeng.",
    "d": "Det kostede rigtig mange penge.",
-   "s": "os8b"
+   "s": "os8b",
+   "eg": "Als"
   },
   "fej": {
    "k": "adj",
    "e": "Det vå fej koldt.",
    "d": "Det var slemt koldt.",
-   "s": "os8b"
+   "s": "os8b",
+   "eg": "Als"
   },
   "skraw": {
    "k": "sb",
@@ -6673,7 +6733,8 @@
    "k": "udtryk",
    "e": "De peeng ka do skriw i æ skorsten.",
    "d": "De penge kan du godt glemme.",
-   "s": "os37"
+   "s": "os37",
+   "eg": "Sundeved"
   },
   "skriw det mæ kride å æ ryg": {
    "k": "udtryk",
@@ -6712,13 +6773,15 @@
    "k": "sb",
    "e": "Julmaand kom mæ en sæk gawe.",
    "d": "Julemanden kom med en sæk gaver.",
-   "s": "os40"
+   "s": "os40",
+   "eg": "Als"
   },
   "ulov": {
    "k": "sb",
    "e": "Han kom jem å ulov.",
    "d": "Han kom hjem på orlov.",
-   "s": "os40"
+   "s": "os40",
+   "eg": "Als"
   },
   "snie": {
    "k": "sb",
@@ -6727,31 +6790,36 @@
    "s": "os40",
    "v": [
     "sni"
-   ]
+   ],
+   "eg": "Als"
   },
   "slej": {
    "k": "sb",
    "e": "Æ bøen kørt slej ne a æ bakk.",
    "d": "Børnene kørte på slæde ned ad bakken.",
-   "s": "os40"
+   "s": "os40",
+   "eg": "Als"
   },
   "goa": {
    "k": "sb",
    "e": "Han bor å en goa ue å æ laan.",
    "d": "Han bor på en gård ude på landet.",
-   "s": "os40"
+   "s": "os40",
+   "eg": "Als"
   },
   "knave": {
    "k": "vb",
    "e": "Æ hun knave å æ ben.",
    "d": "Hunden gnaver på benet.",
-   "s": "os40"
+   "s": "os40",
+   "eg": "Als"
   },
   "grønkol": {
    "k": "sb",
    "e": "Tæ juel fek vi grønkol.",
    "d": "Til jul fik vi grønkål.",
-   "s": "os40"
+   "s": "os40",
+   "eg": "Als"
   },
   "slavdes": {
    "k": "vb",
@@ -6763,13 +6831,15 @@
    "k": "sb",
    "e": "I æ mørkning tænn vi æ lamp.",
    "d": "I skumringen tænder vi lampen.",
-   "s": "os40"
+   "s": "os40",
+   "eg": "Als"
   },
   "kri": {
    "k": "sb",
    "e": "Bestefae vå mæ i æ kri.",
    "d": "Bedstefar var med i krigen.",
-   "s": "os40"
+   "s": "os40",
+   "eg": "Als"
   },
   "forbojn": {
    "k": "adj",
@@ -6781,13 +6851,15 @@
    "k": "sb",
    "e": "Æ chendarm hai pikkelhat å.",
    "d": "Gendarmen havde pikkelhue på.",
-   "s": "os40"
+   "s": "os40",
+   "eg": "Als"
   },
   "chendarm": {
    "k": "sb",
    "e": "Æ chendarm gek langs æ græns.",
    "d": "Gendarmen gik langs grænsen.",
-   "s": "os40"
+   "s": "os40",
+   "eg": "Als"
   },
   "kruk": {
    "k": "sb",
@@ -6889,7 +6961,8 @@
    "k": "sb",
    "e": "Luk æ skorstenslug!",
    "d": "Luk skorstenslågen!",
-   "s": "os40"
+   "s": "os40",
+   "eg": "Als"
   },
   "fuu": {
    "k": "sb",
@@ -6901,7 +6974,8 @@
    "k": "sb",
    "e": "Vi sedde ve æ kakluvn om awten.",
    "d": "Vi sidder ved kakkelovnen om aftenen.",
-   "s": "os40"
+   "s": "os40",
+   "eg": "Als"
   },
   "lambe": {
    "k": "sb",
@@ -6913,7 +6987,8 @@
    "k": "sb",
    "e": "Han gek ue i æ stoll mæ en flahemusløjde.",
    "d": "Han gik ud i stalden med en flagermuslygte.",
-   "s": "os40"
+   "s": "os40",
+   "eg": "Als"
   },
   "olmo": {
    "k": "sb",
@@ -6952,25 +7027,29 @@
    "k": "sb",
    "e": "Sæt æ sko i æ frangol.",
    "d": "Sæt skoene i gangen.",
-   "s": "os40"
+   "s": "os40",
+   "eg": "Als"
   },
   "diskdug": {
    "k": "sb",
    "e": "Læ en ren diskdug å.",
    "d": "Læg en ren dug på.",
-   "s": "os40"
+   "s": "os40",
+   "eg": "Als"
   },
   "kadinne": {
    "k": "sb",
    "e": "Træk æ kadinne for.",
    "d": "Træk gardinerne for.",
-   "s": "os40"
+   "s": "os40",
+   "eg": "Als"
   },
   "løggelgaf": {
    "k": "sb",
    "e": "Kik it gjænnem æ løggelgaf!",
    "d": "Kig ikke gennem nøglehullet!",
-   "s": "os40"
+   "s": "os40",
+   "eg": "Als"
   },
   "mis": {
    "k": "sb",
@@ -6982,13 +7061,15 @@
    "k": "sb",
    "e": "Lån mæ di fikkniv.",
    "d": "Lån mig din lommekniv.",
-   "s": "os40"
+   "s": "os40",
+   "eg": "Als"
   },
   "griffel": {
    "k": "sb",
    "e": "Æ knejt glemt sin griffel.",
    "d": "Drengen glemte sin griffel.",
-   "s": "os40"
+   "s": "os40",
+   "eg": "Als"
   },
   "mie tefrejs": {
    "k": "udtryk",
@@ -7403,7 +7484,8 @@
    "s": "os7",
    "v": [
     "sikken køn drææng"
-   ]
+   ],
+   "eg": "Gråsten-egnen"
   },
   "kø'n stuue": {
    "k": "sb",
@@ -7473,7 +7555,8 @@
     "udlænger",
     "ulænge",
     "ujlænge"
-   ]
+   ],
+   "eg": "Gråsten-egnen"
   },
   "straus": {
    "k": "adv",
@@ -7514,7 +7597,7 @@
    "u": "https://tidsskrift.dk/ordogsag/article/download/142201/185900/310099"
   },
   "os7": {
-   "t": "Hans Ohrt: Løst og fast om ord og vendinger fra min sønderjyske hjemstavn, Ord & Sag 7 (1987)",
+   "t": "Hans Ohrt (født i Gråsten): Løst og fast om ord og vendinger fra min sønderjyske hjemstavn, Ord & Sag 7 (1987)",
    "u": "https://tidsskrift.dk/ordogsag/article/download/149543/192381/329058"
   },
   "os39": {
@@ -7554,7 +7637,7 @@
    "u": "https://jysk.au.dk/fileadmin/www.jysk.au.dk/publikationer/centrets_publikationer/ord___sag_26_-/ordsag37.pdf"
   },
   "os40": {
-   "t": "Ord & Sag 40 (2020), bl.a. Kirsten Lyshøjs tekst fra Als",
+   "t": "Ord & Sag 40 (2020), bl.a. Kirsten Lyshøj: Min barndoms jul, tekst fra Als",
    "u": "https://jysk.au.dk/fileadmin/www.jysk.au.dk/publikationer/centrets_publikationer/ord___sag_26_-/ordsag40.pdf"
   },
   "os45": {
