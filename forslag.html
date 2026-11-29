@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Forslag og 👎 – MojnBot og Sønderjysk Ordbog</title>
+<style>
+  :root { --navy:#0b2a4a; --gul:#f2c230; --linje:#e3e6ea; --bg:#f4f5f7; --groen:#2f7d4f; --roed:#a8443a; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif; background:var(--bg); color:#1c1917; }
+  header { background:var(--navy); color:#fff; padding:16px 20px; position:sticky; top:0; z-index:2; }
+  h1 { margin:0 0 10px; font-size:19px; }
+  .bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+  input, select, button { font:inherit; padding:7px 11px; border-radius:7px; border:1px solid var(--linje); background:#fff; color:#1c1917; }
+  button { cursor:pointer; }
+  button.gul { background:var(--gul); border-color:var(--gul); font-weight:600; }
+  .status { font-size:13px; opacity:.85; margin-top:8px; }
+  main { max-width:860px; margin:0 auto; padding:16px 14px 60px; }
+  .post { background:#fff; border:1px solid var(--linje); border-radius:9px; padding:12px 14px; margin-bottom:10px; }
+  .meta { display:flex; gap:8px; flex-wrap:wrap; align-items:center; font-size:12.5px; color:#6b7280; margin-bottom:6px; }
+  .mærke { font-weight:700; padding:2px 8px; border-radius:999px; font-size:11.5px; letter-spacing:.02em; }
+  .m-nyt { background:#e5f4e4; color:var(--groen); } .m-ret { background:#f9eeda; color:#8a5a00; } .m-bot { background:#fbebeb; color:var(--roed); }
+  .bruger { font-weight:600; margin-bottom:4px; white-space:pre-wrap; }
+  .svar { white-space:pre-wrap; color:#374151; }
+  .handl { display:flex; gap:8px; margin-top:10px; }
+  .tom { text-align:center; color:#6b7280; padding:40px 0; }
+  #login { max-width:380px; margin:60px auto; background:#fff; border:1px solid var(--linje); border-radius:10px; padding:20px; }
+  #login p { margin-top:0; }
+  #login input { width:100%; margin-bottom:10px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Forslag og 👎</h1>
+  <div class="bar" id="bar" hidden>
+    <select id="filter">
+      <option value="alle">Alle</option>
+      <option value="nyt">Nye ord fra ordbogen</option>
+      <option value="ret">Rettelser fra ordbogen</option>
+      <option value="bot">👎 fra MojnBot</option>
+    </select>
+    <button type="button" id="opdater">Opdater</button>
+    <button type="button" class="gul" id="kopierAlle">Kopiér de viste til Claude</button>
+    <button type="button" id="logUd">Log ud</button>
+  </div>
+  <div class="status" id="status"></div>
+</header>
+<main>
+  <form id="login">
+    <p>Skriv den adgangskode, du har gemt som <code>ADMIN_KODE</code> i Cloudflare.</p>
+    <input type="password" id="kode" autocomplete="current-password" placeholder="Adgangskode" required>
+    <button type="submit" class="gul">Vis forslag</button>
+  </form>
+  <div id="liste"></div>
+</main>
+<script>
+(function () {
+  const WORKER = "https://mojnbot.folmerfestersen.workers.dev";
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  let kode = "";
+  try { kode = sessionStorage.getItem("forslag-kode") || ""; } catch (_) {}
+  let poster = [];
+
+  const type = p => /^\[ORDBOG NYT\]/.test(p.bruger || "") ? "nyt" : (p.kilde === "ordbog" || /^\[ORDBOG\]/.test(p.bruger || "")) ? "ret" : "bot";
+  const NAVN = { nyt: "Nyt ord", ret: "Rettelse", bot: "👎 MojnBot" };
+  const tid = t => { try { return new Date(t).toLocaleString("da-DK", { dateStyle: "medium", timeStyle: "short" }); } catch (_) { return t || ""; } };
+
+  async function hent() {
+    $("status").textContent = "Henter …";
+    try {
+      const r = await fetch(WORKER + "/forslag", { headers: { "x-admin-kode": kode } });
+      const d = await r.json();
+      if (!d.ok) {
+        const grund = { "forkert-kode": "Forkert adgangskode.", "ingen-admin-kode": "Workeren har ingen ADMIN_KODE endnu. Se vejledningen i worker/README.md.", "ingen-kv-binding": "Workeren mangler KV-bindingen FEEDBACK." }[d.grund] || "Noget gik galt: " + (d.grund || r.status);
+        $("status").textContent = grund;
+        if (d.grund === "forkert-kode") logUd(false);
+        return;
+      }
+      poster = d.poster || [];
+      $("login").hidden = true; $("bar").hidden = false;
+      vis();
+    } catch (e) {
+      $("status").textContent = "Kunne ikke nå workeren. Er den deployet med den nye kode?";
+    }
+  }
+  function udvalg() { const f = $("filter").value; return poster.filter(p => f === "alle" || type(p) === f); }
+  function vis() {
+    const u = udvalg();
+    const antal = { nyt: 0, ret: 0, bot: 0 }; poster.forEach(p => antal[type(p)]++);
+    $("status").textContent = `${poster.length} i alt · ${antal.nyt} nye ord · ${antal.ret} rettelser · ${antal.bot} 👎 fra MojnBot`;
+    $("liste").innerHTML = u.length ? u.map(p => {
+      const ty = type(p);
+      const ord = (p.bruger || "").replace(/^\[ORDBOG( NYT)?\]\s*/, "");
+      return `<div class="post" data-k="${esc(p.noegle)}">
+        <div class="meta"><span class="mærke m-${ty}">${NAVN[ty]}</span><span>${esc(tid(p.tid))}</span>${p.sprog ? `<span>${esc(p.sprog)}</span>` : ""}</div>
+        <div class="bruger">${ty === "bot" ? "Spurgte: " : "Ord: "}${esc(ord)}</div>
+        <div class="svar">${ty === "bot" ? "MojnBot svarede: " : ""}${esc(p.svar)}</div>
+        <div class="handl"><button type="button" data-kopier>Kopiér</button><button type="button" data-slet>Færdig, slet</button></div>
+      </div>`;
+    }).join("") : `<p class="tom">Ingen forslag her.</p>`;
+  }
+  const somTekst = p => {
+    const ty = type(p), ord = (p.bruger || "").replace(/^\[ORDBOG( NYT)?\]\s*/, "");
+    return ty === "bot" ? `👎 MojnBot | spurgte: ${ord} | svarede: ${p.svar}` : `${NAVN[ty]} | ${ord} | ${String(p.svar).replace(/\n+/g, " · ")}`;
+  };
+  async function kopier(tekst, knap) {
+    try { await navigator.clipboard.writeText(tekst); const g = knap.textContent; knap.textContent = "Kopieret!"; setTimeout(() => knap.textContent = g, 1500); }
+    catch (_) { prompt("Kopiér teksten:", tekst); }
+  }
+  function logUd(nulstil = true) {
+    kode = ""; try { sessionStorage.removeItem("forslag-kode"); } catch (_) {}
+    poster = []; $("liste").innerHTML = ""; $("bar").hidden = true; $("login").hidden = false;
+    if (nulstil) $("status").textContent = "";
+  }
+
+  $("login").addEventListener("submit", e => {
+    e.preventDefault();
+    kode = $("kode").value.trim();
+    try { sessionStorage.setItem("forslag-kode", kode); } catch (_) {}
+    hent();
+  });
+  $("filter").addEventListener("change", vis);
+  $("opdater").addEventListener("click", hent);
+  $("logUd").addEventListener("click", () => logUd());
+  $("kopierAlle").addEventListener("click", e => {
+    const u = udvalg();
+    if (!u.length) return;
+    kopier("Forslag fra ordbogen og MojnBot:\n" + u.map(somTekst).join("\n"), e.target);
+  });
+  $("liste").addEventListener("click", async e => {
+    const post = e.target.closest(".post"); if (!post) return;
+    const p = poster.find(x => x.noegle === post.dataset.k); if (!p) return;
+    if (e.target.matches("[data-kopier]")) return kopier(somTekst(p), e.target);
+    if (e.target.matches("[data-slet]")) {
+      if (!confirm("Slet dette forslag for altid?")) return;
+      e.target.disabled = true;
+      try {
+        const r = await fetch(WORKER + "/forslag/slet", { method: "POST", headers: { "content-type": "application/json", "x-admin-kode": kode }, body: JSON.stringify({ noegle: p.noegle }) });
+        const d = await r.json();
+        if (!d.ok) throw new Error(d.grund);
+        poster = poster.filter(x => x !== p); vis();
+      } catch (err) { e.target.disabled = false; alert("Kunne ikke slette: " + err.message); }
+    }
+  });
+  if (kode) hent();
+})();
+</script>
+</body>
+</html>

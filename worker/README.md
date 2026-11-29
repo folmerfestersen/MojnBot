@@ -54,3 +54,17 @@ Når nogen trykker 👎 under et svar, sender siden spørgsmål og svar til `/fe
 4. Tjek at `https://mojnbot.folmerfestersen.workers.dev` viser `"version":3` og `"feedback":true`.
 
 Feedbacken ligger under KV → `mojnbot-feedback`, én post pr. 👎 (nøgle `fb:<tidspunkt>`), og slettes automatisk efter et år. Uden binding virker alt andet som før, og siden gemmer bare de seneste 50 i browserens localStorage (`mojnbot.feedback`).
+
+## Privat oversigt over forslag (forslag.html)
+
+Forslag fra ordbogen ("Foreslå et oe" og "Ret elle foreslå") og 👎 fra MojnBot kan ses samlet på
+`https://folmerfestersen.github.io/MojnBot/forslag.html`. Siden kræver en adgangskode:
+
+1. Indsæt den nye `worker.js` i Cloudflare-editoren og tryk **Deploy**
+   (`https://mojnbot.folmerfestersen.workers.dev` skal nu vise `"version":5`).
+2. Gå til workerens **Settings → Variables and Secrets → Add**.
+   Vælg typen **Secret**, kald den `ADMIN_KODE`, og skriv en lang adgangskode, som kun du kender. Gem og deploy.
+3. Åbn `forslag.html`, og skriv adgangskoden. Den huskes, indtil fanen lukkes.
+
+På siden kan du filtrere mellem nye ord, rettelser og 👎, kopiere dem (fx til Claude) og slette dem, du er færdig med.
+Adgangskoden ligger kun hos Cloudflare og aldrig i koden på GitHub.

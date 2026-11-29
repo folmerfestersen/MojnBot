@@ -66,7 +66,7 @@ function cors(origin) {
   return {
     "Access-Control-Allow-Origin": ok ? origin : TILLADTE_ORIGINS[0],
     "Access-Control-Allow-Methods": "POST, GET, OPTIONS",
-    "Access-Control-Allow-Headers": "content-type",
+    "Access-Control-Allow-Headers": "content-type, x-admin-kode",
     "Access-Control-Max-Age": "86400",
     "Vary": "Origin"
   };
@@ -81,6 +81,14 @@ function rens(tekst) {
     .replace(/<think>[\s\S]*?<\/think>/g, "")
     .replace(/^MojnBot:\s*/i, "")
     .trim();
+}
+
+// Sammenligner adgangskoder uden at afsløre, hvor tidligt de afviger
+function sammeKode(a, b) {
+  if (a.length !== b.length) return false;
+  let r = 0;
+  for (let i = 0; i < a.length; i++) r |= a.charCodeAt(i) ^ b.charCodeAt(i);
+  return r === 0;
 }
 
 function hentTekst(svar) {
@@ -100,6 +108,32 @@ export default {
 
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: h });
     const sti = new URL(request.url).pathname.replace(/\/+$/, "");
+
+    // Privat oversigt over forslag og 👎 (kræver hemmeligheden ADMIN_KODE)
+    if (sti === "/forslag" || sti === "/forslag/slet") {
+      if (!env.FEEDBACK) return json({ ok: false, grund: "ingen-kv-binding" }, 200, h);
+      if (!env.ADMIN_KODE) return json({ ok: false, grund: "ingen-admin-kode" }, 200, h);
+      if (!sammeKode(request.headers.get("x-admin-kode") || "", env.ADMIN_KODE)) return json({ ok: false, grund: "forkert-kode" }, 401, h);
+      if (sti === "/forslag/slet") {
+        if (request.method !== "POST") return json({ ok: false }, 405, h);
+        let b; try { b = await request.json(); } catch (_) { return json({ ok: false, grund: "json" }, 400, h); }
+        const noegler = (Array.isArray(b.noegler) ? b.noegler : [b.noegle]).filter(k => typeof k === "string" && k.startsWith("fb:")).slice(0, 100);
+        await Promise.all(noegler.map(k => env.FEEDBACK.delete(k)));
+        return json({ ok: true, slettet: noegler.length }, 200, h);
+      }
+      const noegler = [];
+      let cursor;
+      do {
+        const side = await env.FEEDBACK.list({ prefix: "fb:", cursor, limit: 1000 });
+        noegler.push(...side.keys.map(k => k.name));
+        cursor = side.list_complete ? null : side.cursor;
+      } while (cursor && noegler.length < 3000);
+      const poster = await Promise.all(noegler.slice(-500).map(async k => {
+        try { return { noegle: k, ...JSON.parse(await env.FEEDBACK.get(k) || "{}") }; } catch (_) { return { noegle: k }; }
+      }));
+      poster.sort((a, b) => String(b.tid || "").localeCompare(String(a.tid || "")));
+      return json({ ok: true, antal: noegler.length, poster }, 200, h);
+    }
 
     // 👎-feedback fra siden gemmes i KV (binding: FEEDBACK)
     if (sti === "/feedback") {
@@ -133,7 +167,7 @@ export default {
       return json({ ok: true, antal }, 200, h);
     }
 
-    if (request.method === "GET") return json({ ok: true, version: 4, model: MODEL, modeller: MODELLER, feedback: !!env.FEEDBACK }, 200, h);
+    if (request.method === "GET") return json({ ok: true, version: 5, model: MODEL, modeller: MODELLER, feedback: !!env.FEEDBACK }, 200, h);
     if (request.method !== "POST") return json({ fallback: true, grund: "metode" }, 405, h);
     if (origin && !TILLADTE_ORIGINS.includes(origin)) return json({ fallback: true, grund: "origin" }, 403, h);
     if (!env.AI) return json({ fallback: true, grund: "ingen-ai-binding" }, 500, h);
