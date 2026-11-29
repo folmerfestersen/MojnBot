@@ -375,9 +375,9 @@ window.VIDEN = {
       ] },
     { id: "ferie", ord: ["ferie", "rejse", "rejser", "fly", "flyve", "sydpå", "spanien", "italien", "tyrkiet", "mallorca", "thailand", "sommerhus", "camping", "campingvogn", "strand", "weekend", "tur", "udflugt", "besøg", "besøge", "hotel", "turist", "turister"],
       svar: [
-        "Ferie? Rømø, Als elle Løjt Land. Hva ska man sydpå ætte, wenn man hæ æ Vadehav? Nå ja, æ sol. Okay, Mallorca. Men tej kach mæ.",
+        "Ferie? Rømø, Als elle Løjt Land. Hva ska man sydpå ætte, wenn man hæ æ Vadehav? Nå ja, æ sol. Okay, Mallorca. Men taj kach mæ.",
         "Kom tæ Synnejylland i æ ferie. Vi hæ strand (Rømø), slot (Gråsten, Synneborre, Schackenborg), kaffeboe å et sproch, do it forstæe. Det æ da eksotisk nok.",
-        "Wenn do rejse, så haus å saj mojn tæ folk dæ nee. De forstæe det it, men det gøe it nau. Å tej en campingvogn, så ka do holl å Rømø å Lakolk Strand mæ æ anne synnejye.",
+        "Wenn do rejse, så haus å saj mojn tæ folk dæ nee. De forstæe det it, men det gøe it nau. Å taj en campingvogn, så ka do holl å Rømø å Lakolk Strand mæ æ anne synnejye.",
         "Turister i Synnejylland æ mest tyskere, dæ køe tæ Rømø, å kjøffenhaunere dæ fare vild å vej tæ Tyskland. Begge dele æ velkomne. Begge dele ska smag en ringrierpøls."
       ] },
     { id: "helbred", ord: ["syg", "sych", "forkølet", "hovedpine", "ondt", "læge", "dochte", "hospital", "sygehus", "medicin", "træt", "amjast", "jamsk", "sove", "søvn", "stress", "feber", "hoste", "influenza"],

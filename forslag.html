@@ -15,6 +15,10 @@
   input, select, button { font:inherit; padding:7px 11px; border-radius:7px; border:1px solid var(--linje); background:#fff; color:#1c1917; }
   button { cursor:pointer; }
   button.gul { background:var(--gul); border-color:var(--gul); font-weight:600; }
+  .faner { display:flex; gap:6px; margin-bottom:12px; }
+  .faner button { background:rgba(255,255,255,.1); color:#fff; border:0; border-radius:8px 8px 0 0; padding:8px 16px; font-weight:600; border-bottom:3px solid transparent; }
+  .faner button[aria-selected="true"] { background:rgba(255,255,255,.2); border-bottom-color:var(--gul); }
+  .faner span { font-weight:400; opacity:.8; }
   .status { font-size:13px; opacity:.85; margin-top:8px; }
   main { max-width:860px; margin:0 auto; padding:16px 14px 60px; }
   .post { background:#fff; border:1px solid var(--linje); border-radius:9px; padding:12px 14px; margin-bottom:10px; }
@@ -33,15 +37,18 @@
 <body>
 <header>
   <h1>Forslag og 👎</h1>
+  <nav class="faner" id="faner" role="tablist" hidden>
+    <button type="button" role="tab" data-fane="ordbog" aria-selected="true">📖 Ordbogen <span id="nOrdbog"></span></button>
+    <button type="button" role="tab" data-fane="bot" aria-selected="false">👎 MojnBot <span id="nBot"></span></button>
+  </nav>
   <div class="bar" id="bar" hidden>
-    <select id="filter">
-      <option value="alle">Alle</option>
-      <option value="nyt">Nye ord fra ordbogen</option>
-      <option value="ret">Rettelser fra ordbogen</option>
-      <option value="bot">👎 fra MojnBot</option>
+    <select id="filter" aria-label="Vis">
+      <option value="alle">Nye ord og rettelser</option>
+      <option value="nyt">Kun nye ord</option>
+      <option value="ret">Kun rettelser</option>
     </select>
     <button type="button" id="opdater">Opdater</button>
-    <button type="button" class="gul" id="kopierAlle">Kopiér de viste til Claude</button>
+    <button type="button" class="gul" id="kopierAlle">Kopiér fanen til Claude</button>
     <button type="button" id="logUd">Log ud</button>
   </div>
   <div class="status" id="status"></div>
@@ -62,6 +69,7 @@
   let kode = "";
   try { kode = sessionStorage.getItem("forslag-kode") || ""; } catch (_) {}
   let poster = [];
+  let fane = "ordbog";
 
   const type = p => /^\[ORDBOG NYT\]/.test(p.bruger || "") ? "nyt" : (p.kilde === "ordbog" || /^\[ORDBOG\]/.test(p.bruger || "")) ? "ret" : "bot";
   const NAVN = { nyt: "Nyt ord", ret: "Rettelse", bot: "👎 MojnBot" };
@@ -79,17 +87,23 @@
         return;
       }
       poster = d.poster || [];
-      $("login").hidden = true; $("bar").hidden = false;
+      $("login").hidden = true; $("bar").hidden = false; $("faner").hidden = false;
       vis();
     } catch (e) {
       $("status").textContent = "Kunne ikke nå workeren. Er den deployet med den nye kode?";
     }
   }
-  function udvalg() { const f = $("filter").value; return poster.filter(p => f === "alle" || type(p) === f); }
+  function udvalg() {
+    if (fane === "bot") return poster.filter(p => type(p) === "bot");
+    const f = $("filter").value;
+    return poster.filter(p => type(p) !== "bot" && (f === "alle" || type(p) === f));
+  }
   function vis() {
     const u = udvalg();
     const antal = { nyt: 0, ret: 0, bot: 0 }; poster.forEach(p => antal[type(p)]++);
-    $("status").textContent = `${poster.length} i alt · ${antal.nyt} nye ord · ${antal.ret} rettelser · ${antal.bot} 👎 fra MojnBot`;
+    $("nOrdbog").textContent = `(${antal.nyt + antal.ret})`; $("nBot").textContent = `(${antal.bot})`;
+    $("filter").hidden = fane === "bot";
+    $("status").textContent = fane === "bot" ? `${antal.bot} 👎 fra MojnBot` : `${antal.nyt} nye ord · ${antal.ret} rettelser`;
     $("liste").innerHTML = u.length ? u.map(p => {
       const ty = type(p);
       const ord = (p.bruger || "").replace(/^\[ORDBOG( NYT)?\]\s*/, "");
@@ -111,7 +125,7 @@
   }
   function logUd(nulstil = true) {
     kode = ""; try { sessionStorage.removeItem("forslag-kode"); } catch (_) {}
-    poster = []; $("liste").innerHTML = ""; $("bar").hidden = true; $("login").hidden = false;
+    poster = []; $("liste").innerHTML = ""; $("bar").hidden = true; $("faner").hidden = true; $("login").hidden = false;
     if (nulstil) $("status").textContent = "";
   }
 
@@ -122,12 +136,17 @@
     hent();
   });
   $("filter").addEventListener("change", vis);
+  document.querySelectorAll("[data-fane]").forEach(b => b.addEventListener("click", () => {
+    fane = b.dataset.fane;
+    document.querySelectorAll("[data-fane]").forEach(x => x.setAttribute("aria-selected", String(x === b)));
+    vis();
+  }));
   $("opdater").addEventListener("click", hent);
   $("logUd").addEventListener("click", () => logUd());
   $("kopierAlle").addEventListener("click", e => {
     const u = udvalg();
     if (!u.length) return;
-    kopier("Forslag fra ordbogen og MojnBot:\n" + u.map(somTekst).join("\n"), e.target);
+    kopier((fane === "bot" ? "👎 fra MojnBot:\n" : "Forslag fra ordbogen:\n") + u.map(somTekst).join("\n"), e.target);
   });
   $("liste").addEventListener("click", async e => {
     const post = e.target.closest(".post"); if (!post) return;

@@ -265,7 +265,7 @@ const MojnBot = (() => {
         const g = gammelNote();
         return pick([
           `Mojn mojn${navn()}! Velkommen tebach. Hva ka æ gøe for dæ?`,
-          `Mojn${navn()}! Sæt dæ nee, tej en kop kaffe å et styk kach. Hva ska vi snak om?`,
+          `Mojn${navn()}! Sæt dæ nee, taj en kop kaffe å et styk kach. Hva ska vi snak om?`,
           `Mojn do! Godt å se dæ hee. ${mem.by ? "Hvodan gæ det i " + mem.by + "?" : "Wo komme do fra?"}`,
           `Mojn${navn()}! Æ hæ lich sat kaffe øwer. Hva hæ do å æ hjært?`,
           g ? `Mojn${navn()}! Sidst snakket vi om ${g.sj}. Hvodan gæ det mæ det?` : `Mojn${navn()}! Hva så?`
@@ -276,7 +276,7 @@ const MojnBot = (() => {
         `Mojn mojn${navn()}! Å haus: ålle veje føe tæ Synnejylland.`,
         "Mojn mojn, å kom godt jem. Hils æ famille!",
         "Så saje vi mojn mojn. Det vå glant å snak mæ dæ.",
-        "Mojn mojn! Å tej en tut bom mæ å æ vej.",
+        "Mojn mojn! Å taj en tut bom mæ å æ vej.",
         mem.sidsteSladder ? "Mojn mojn! Å æ ska nok holl øje mæ nummer 16 imens." : "Mojn mojn! Kom igen, æ sedde hee mæ æ kaffe."
       ]) },
     { samtale: true, re: /^(tak|mange tak|tusind tak|tusin tak|manne tak|takker|tak skal du have|tak for hjælpen)\b/,

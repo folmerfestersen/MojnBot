@@ -166,7 +166,7 @@
   "gjorde": "gjo",
   "gjort": "gjo",
   "tager": "tajer",
-  "tage": "tej",
+  "tage": "taj",
   "tog": "toch",
   "taget": "tajn",
   "giver": "gie",
@@ -836,7 +836,7 @@
   "trist": "kjewt",
   "kedeligt": "kjøvt",
   "tåget": "tåche",
-  "venstrehåndet": "kejhane",
+  "venstrehåndet": "kejthane",
   "undertrøje": "maggotrøje",
   "overfrakke": "øvekjyl",
   "strikkepinde": "pregelstekke",
@@ -1052,7 +1052,6 @@
   "jenn": "alene",
   "jever": "hurtig",
   "joven": "netop",
-  "kejhane": "venstrehåndet",
   "kjøvt": "kedeligt, trist",
   "kukmand": "gøg",
   "kalgo": "have, køkkenhave",
@@ -1519,7 +1518,8 @@
   "læe": "pung (man kan også sige muldvarpskin)",
   "pankaach": "pandekage; også æbleskiver",
   "hæst": "hest (helmus bruges også)",
-  "hææst": "heste"
+  "hææst": "heste",
+  "kejthane": "venstrehåndet"
  },
  "detaljer": {
   "a": {
@@ -3049,14 +3049,6 @@
    "e": "Dæ vå en gammel keel i æ gåe.",
    "d": "Der var en gammel brønd i gården."
   },
-  "kejhane": {
-   "k": "adj",
-   "e": "Æ broe æ kejhane.",
-   "d": "Min bror er venstrehåndet.",
-   "v": [
-    "kejthane"
-   ]
-  },
   "kik": {
    "k": "vb",
    "e": "Kik lich hee!",
@@ -4140,7 +4132,7 @@
   },
   "rutebiil": {
    "k": "sb",
-   "e": "Æ tej æ rutebiil tæ Affenraa.",
+   "e": "Æ taj æ rutebiil tæ Affenraa.",
    "d": "Jeg tager bussen til Aabenraa."
   },
   "ræw": {
@@ -4769,11 +4761,6 @@
    "k": "adv",
    "e": "Æ kommer tebach i morn.",
    "d": "Jeg kommer tilbage i morgen."
-  },
-  "tej": {
-   "k": "vb",
-   "e": "Do ka tej æ biel.",
-   "d": "Du kan tage bilen."
   },
   "teløk": {
    "k": "udbrud",
@@ -7502,6 +7489,22 @@
    "d": "Hesten står i stalden.",
    "v": [
     "helmus"
+   ]
+  },
+  "taj": {
+   "k": "vb",
+   "e": "Do ka taj æ biel.",
+   "d": "Du kan tage bilen.",
+   "v": [
+    "tej"
+   ]
+  },
+  "kejthane": {
+   "k": "adj",
+   "e": "Æ broe æ kejthane.",
+   "d": "Min bror er venstrehåndet.",
+   "v": [
+    "kejhane"
    ]
   }
  },
