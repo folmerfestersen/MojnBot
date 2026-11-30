@@ -3793,7 +3793,8 @@
    "e": "Kyt æ bold hee!",
    "d": "Kast bolden herhen!",
    "v": [
-    "kytt"
+    "kytt",
+    "kütt"
    ]
   },
   "køe": {
@@ -4228,7 +4229,8 @@
    "e": "Dæ æ en muus i æ køøchen!",
    "d": "Der er en mus i køkkenet!",
    "v": [
-    "myss"
+    "myss",
+    "müss"
    ]
   },
   "mæ": {
@@ -4289,7 +4291,8 @@
     "møds",
     "møtz",
     "mötz",
-    "myts"
+    "myts",
+    "müts"
    ]
   },
   "måt": {
@@ -8238,7 +8241,10 @@
   },
   "skye": {
    "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "v": [
+    "sküe"
+   ]
   },
   "lille": {
    "s": "ns"
@@ -8406,7 +8412,10 @@
   },
   "hyllbæ'": {
    "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "v": [
+    "hüllbæ'"
+   ]
   },
   "torre": {
    "s": "ns",
@@ -8437,7 +8446,10 @@
   },
   "kryyf": {
    "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "v": [
+    "krüüf"
+   ]
   },
   "kjærnmælk": {
    "s": "ns",
@@ -8557,7 +8569,10 @@
   },
   "stjynk": {
    "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "v": [
+    "stjünk"
+   ]
   },
   "splejs": {
    "s": "ns",
@@ -8637,7 +8652,10 @@
    "s": "ns"
   },
   "krynkle": {
-   "s": "ns"
+   "s": "ns",
+   "v": [
+    "krünkle"
+   ]
   },
   "traw": {
    "s": "ns",
@@ -8673,7 +8691,10 @@
   },
   "dykk": {
    "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "v": [
+    "dükk"
+   ]
   },
   "faasten": {
    "s": "ns"
@@ -8817,7 +8838,8 @@
   "rysselt": {
    "s": "ns",
    "v": [
-    "grule"
+    "grule",
+    "rüsselt"
    ]
   },
   "listle": {
@@ -8879,11 +8901,17 @@
   },
   "pismye": {
    "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "v": [
+    "pismüe"
+   ]
   },
   "mulwrympel": {
    "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "v": [
+    "mulwrümpel"
+   ]
   },
   "twii": {
    "s": "ns",
@@ -8905,7 +8933,10 @@
    "k": "sb"
   },
   "nysgiere": {
-   "s": "ns"
+   "s": "ns",
+   "v": [
+    "nüsgiere"
+   ]
   },
   "nejsvis": {
    "s": "ns",
@@ -8944,7 +8975,10 @@
    "k": "vb"
   },
   "dyyf": {
-   "s": "ns"
+   "s": "ns",
+   "v": [
+    "düüf"
+   ]
   },
   "søøn": {
    "s": "ns",
@@ -8989,7 +9023,10 @@
    "k": "vb"
   },
   "en hyppet skefuld": {
-   "s": "ns"
+   "s": "ns",
+   "v": [
+    "en hüppet skefuld"
+   ]
   },
   "tussle": {
    "s": "ns"
@@ -9026,7 +9063,8 @@
   "sprychel": {
    "s": "ns",
    "v": [
-    "sprøj"
+    "sprøj",
+    "sprüchel"
    ]
   },
   "renngaff": {
@@ -9053,7 +9091,10 @@
   },
   "lyssen": {
    "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "v": [
+    "lüssen"
+   ]
   },
   "swejn": {
    "s": "ns"
@@ -9201,7 +9242,10 @@
   },
   "gryy": {
    "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "v": [
+    "grüü"
+   ]
   },
   "minneskensbørn": {
    "s": "ns",
