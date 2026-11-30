@@ -877,7 +877,238 @@
   "græstørv": "sajde",
   "træstub": "spolt",
   "køkkenhave": "kalgo",
-  "straks": "straus"
+  "straks": "straus",
+  "støv": "stauw",
+  "sluge": "sluuch",
+  "rose": "roos",
+  "skavank": "skavank",
+  "hente": "hiint",
+  "lap": "læpp",
+  "ellevild": "ellewild",
+  "værsgo!": "wæ'sgo!",
+  "vaklevorn": "wakkelvorn",
+  "missekat": "musch",
+  "kedel": "tékél",
+  "karl": "karl",
+  "blind": "blénd",
+  "måge": "mååch",
+  "dristig": "driste",
+  "kilden": "killere",
+  "ånde": "aan",
+  "hinkeleg": "hinkepot",
+  "skyde": "skye",
+  "sætte": "sett",
+  "snor": "snoe",
+  "bide": "bie",
+  "gulvskrubbe": "føjelstang",
+  "minimere": "minisée",
+  "gæsling": "gjissling",
+  "brøde": "brøe",
+  "horn": "woorn",
+  "vire": "wier",
+  "fortrædelig": "fo'træærle",
+  "vogn": "wuun",
+  "koge-pige": "køks",
+  "-kone": "køks",
+  "levende": "læwenn",
+  "skomager": "skomache",
+  "vanskelig": "wanskle",
+  "koge": "kooch",
+  "kniv": "kniuw",
+  "kurv": "korre",
+  "donnerwetter!\"": "dunnewedde!",
+  "mudder": "murre",
+  "pjattet": "pjadde",
+  "skaldet": "batthooje",
+  "egensindig": "eechensinde",
+  "brud": "bruj",
+  "julemand": "kinken",
+  "indhegne": "rikk",
+  "ivrig": "jæve",
+  "født": "føjt",
+  "tilbageblevet": "bachle",
+  "hyldebær": "hyllbæ'",
+  "tørv": "torre",
+  "tilbage": "tebaach",
+  "arve": "erre",
+  "sommetider": "somsin",
+  "krybe": "kryyf",
+  "kærnemælk": "kjærnmælk",
+  "chemise": "særk",
+  "agerhøne": "achehøøn",
+  "minsandten": "minsanten",
+  "spisekammer": "spiiskamme",
+  "slæbende": "sleechen",
+  "sløj": "sleechen",
+  "drive": "driuw",
+  "blad": "blaaj",
+  "blade": "blaaj",
+  "busseronne": "busserundt",
+  "vammel": "wammel",
+  "fagter": "fachte",
+  "læns": "læns",
+  "fornylig": "den and' Dau",
+  "bundløs": "bundlois",
+  "sagte": "sawt",
+  "dusin": "dus",
+  "bukke": "bukkeneje",
+  "maddike": "maik",
+  "smadder": "smarre/Smaer",
+  "døgenigt": "filehankat",
+  "løg": "løch",
+  "stinke": "stjynk",
+  "splejse": "splejs",
+  "halmballer": "klapninge",
+  "okse": "stue",
+  "stude": "stue",
+  "slåentjørn": "slåentwoorn",
+  "fidus": "fidus",
+  "pege": "preech",
+  "bøsning": "bøssning",
+  "misundelig": "misundle",
+  "afslag": "aslaw",
+  "smedie": "smirre",
+  "knebent": "kniffen",
+  "treben": "treben",
+  "gab": "gaff",
+  "vindueskarm": "winnebænk",
+  "vrippen": "wringle",
+  "værd": "watt",
+  "krøllet": "krynkle",
+  "trav": "traw",
+  "kvæle": "kwiirk",
+  "grime": "griim",
+  "ligedan": "lidann",
+  "håndklæde": "handtø'",
+  "skæv": "skjæv",
+  "dykke": "dykk",
+  "nøgtern": "faasten",
+  "kanske": "kanske",
+  "solbær": "solbæ'",
+  "mangle": "want",
+  "lig": "liich",
+  "daske": "dask",
+  "knop": "knupp",
+  "snog": "snooch",
+  "rysthåndet": "risthaande",
+  "kæruld": "føøn",
+  "lægte": "latt",
+  "bloster": "bloster",
+  "pukkel": "pukkel",
+  "drøj": "drøj",
+  "tabe": "taaf",
+  "indhente": "holk",
+  "sjap": "sjapp",
+  "ryste": "rist",
+  "boghvedegrød": "tarregrøe",
+  "rug": "row",
+  "ligeud": "liich-ue",
+  "rod": "roe",
+  "fed": "fee",
+  "høstak": "hejse",
+  "kodriver": "téblumme",
+  "kæde": "kæe",
+  "brøle": "bråål",
+  "stamme": "stamm",
+  "gruelig": "rysselt",
+  "gyselig": "rysselt",
+  "listelig": "listle",
+  "nok": "nok",
+  "slubbert": "slubbert",
+  "spektakel": "spetakkel",
+  "løjerlig": "lojle",
+  "egern": "échern",
+  "bagefter": "bachedde",
+  "sjat": "sjatt",
+  "slat": "sjatt",
+  "grov": "grauw",
+  "løbsk": "lååsk",
+  "overtale": "krå",
+  "tilbyde": "krå",
+  "forslag": "fo'slaw",
+  "myrer": "pismye",
+  "muldvarpeskud": "mulwrympel",
+  "tvivle": "twii",
+  "klæbrig": "klése",
+  "tidsel": "tissel",
+  "plov": "plauw",
+  "nysgerrig": "nysgiere",
+  "slumpe": "slump",
+  "alligevel": "elliuwell",
+  "knast": "knast",
+  "hjerter": "hjaart",
+  "bug": "buddeliuw",
+  "underliv": "buddeliuw",
+  "skipper": "skipper",
+  "løfte": "løjt",
+  "dyb": "dyyf",
+  "synd": "søøn",
+  "kagle": "kachel",
+  "bræge": "brææch",
+  "ligestraks": "geliks",
+  "forslugen": "fo'sløchen",
+  "grådig": "fo'sløchen",
+  "tøve": "tøw'",
+  "uredt": "tussle",
+  "jumbe": "jumbe",
+  "lummer": "lummer",
+  "pote": "poot",
+  "mødding": "mørng",
+  "børste": "boost",
+  "sprød": "sprychel",
+  "afløb": "renngaff",
+  "rendesten": "renngaff",
+  "vorte": "woot",
+  "agt": "awt",
+  "barsel": "bassel",
+  "lyn": "lyssen",
+  "sveden": "swejn",
+  "ligtorn": "liichtwoorn",
+  "høg": "høøch",
+  "kabuff": "kabuff",
+  "kabakke": "kabuff",
+  "„årle": "morn'al",
+  "bagved": "e'bach",
+  "led": "lej",
+  "pakkenelliker": "pakkenellkene",
+  "slags": "slauw",
+  "besøgende": "besøch",
+  "gynge": "sweenk",
+  "skubbe": "skubb",
+  "kalkun": "kallekut",
+  "smidig": "linne",
+  "filur": "lorbass",
+  "lurifaks": "lorbass",
+  "sommerfugl": "summefawl",
+  "ragelse": "raachels",
+  "godhjertet": "gild",
+  "vove": "wow",
+  "græsselig": "græsle",
+  "tåge": "tååch",
+  "gran": "graan",
+  "smule": "graan",
+  "omsinde": "omsinds",
+  "gærdesmutte": "tammes-i-e-Gjæe",
+  "korn": "kwoorn",
+  "møl": "mett",
+  "lavvande": "laaw-Vand",
+  "knække": "knæpp",
+  "foranstaltninger": "anstalde",
+  "menneskensbørn": "minneskensbørn",
+  "bæger": "muk",
+  "redelig": "re'le",
+  "gnide": "gnii",
+  "kluns": "kluns",
+  "farve": "farre",
+  "ligetil": "liich-te",
+  "lagen": "laachen",
+  "klatre": "klaer",
+  "pind": "pind",
+  "opvaskevand": "tovand",
+  "fjer": "fe'e",
+  "klage": "klaaw",
+  "bleg": "bléch",
+  "skrøbelig": "skrøffle"
  },
  "gloser": {
   "mojn": "hej (og farvel: mojn mojn). Sønderjyllands vigtigste ord.",
@@ -913,7 +1144,7 @@
   "unnen": "middagsmad, det varme måltid midt på dagen (ældgammel måltidsbetegnelse)",
   "narre": "aftensmad",
   "kaffeboe": "kaffebord. Det sønderjyske kaffebord med mindst 7 slags kager",
-  "glant": "dejlig, rar, hyggelig (fra fransk galant)",
+  "glant": "dejlig, rar, hyggelig (fra fransk galant); kan også betyde godt eller dejligt",
   "gemytle": "hyggelig",
   "amjast": "helt udkørt, træt",
   "jamsk": "træt, sløj",
@@ -1519,7 +1750,293 @@
   "pankaach": "pandekage; også æbleskiver",
   "hæst": "hest (helmus bruges også)",
   "hææst": "heste",
-  "kejthane": "venstrehåndet"
+  "kejthane": "venstrehåndet",
+  "kuun": "kone",
+  "te staajs": "til staden",
+  "stauw": "støv",
+  "sluuch": "at sluge",
+  "roos": "rose",
+  "skavank": "skavank",
+  "hiint": "at hente",
+  "øøm": "øm",
+  "læpp": "lap",
+  "ellewild": "ellevild",
+  "wæ'sgo!": "værsgo!",
+  "helle iit": "heller ikke",
+  "hungre": "sulten",
+  "wakkelvorn": "vaklevorn",
+  "musch": "missekat",
+  "tékél": "kedel",
+  "karl": "karl",
+  "mærre": "middag",
+  "døø": "død",
+  "blénd": "blind",
+  "mååch": "måge",
+  "driste": "dristig",
+  "killere": "kilden",
+  "aan": "at ånde",
+  "mulwarp": "muldvarp",
+  "hinkepot": "hinkeleg",
+  "åljenn": "alene",
+  "wæe": "at være",
+  "skye": "at skyde",
+  "lille": "lille",
+  "sett": "at sætte",
+  "snoe": "snor",
+  "bie": "at bide",
+  "røe sæ": "at røre sig",
+  "føjelstang": "gulvskrubbe",
+  "minisée": "minimere",
+  "gjissling": "gæsling",
+  "brøe": "brøde",
+  "woorn": "horn",
+  "wier": "vire",
+  "fo'træærle": "fortrædelig",
+  "wuun": "vogn",
+  "køks": "koge-pige, -kone",
+  "læwenn": "levende",
+  "skomache": "skomager",
+  "dje Far": "deres far",
+  "wanskle": "vanskelig",
+  "kooch": "at koge",
+  "kniuw": "kniv",
+  "korre": "kurv",
+  "haaw": "have",
+  "dunnewedde!": "donnerwetter!\" (udråb af forbavselse)",
+  "murre": "mudder",
+  "gå": "at gå, jeg går",
+  "krittbar": "trillebør",
+  "sej": "at sige",
+  "lærken": "tallerken",
+  "pjadde": "pjattet",
+  "batthooje": "skaldet",
+  "hvonæe": "hvornår",
+  "eechensinde": "egensindig",
+  "bruj": "brud",
+  "kinken": "julemand",
+  "rikk": "at indhegne",
+  "no'": "nu",
+  "jæve": "ivrig",
+  "føjt": "født",
+  "bachle": "tilbageblevet",
+  "løøf": "at løbe",
+  "hyllbæ'": "hyldebær",
+  "torre": "tørv",
+  "tebaach": "tilbage",
+  "få": "at få, jeg får",
+  "erre": "at arve",
+  "somsin": "sommetider",
+  "kryyf": "at krybe",
+  "kjærnmælk": "kærnemælk",
+  "særk": "chemise",
+  "det hauwe mæ iit": "det huer mig ikke",
+  "achehøøn": "agerhøne",
+  "ko": "ko",
+  "minsanten": "minsandten",
+  "naas": "at smøre m. vand, at leve på nas",
+  "ham": "Ikke pille ved!",
+  "spiiskamme": "spisekammer",
+  "sleechen": "slæbende, sløj",
+  "driuw": "at drive",
+  "jaame": "langsom i tale",
+  "blaaj": "blad, blade (flertal: blaaj)",
+  "schau": "sjov",
+  "busserundt": "busseronne",
+  "wammel": "vammel",
+  "fachte": "fagter",
+  "mée": "mere",
+  "læns": "læns",
+  "den and' Dau": "fornylig",
+  "bundlois": "bundløs",
+  "sawt": "sagte",
+  "dus": "dusin",
+  "bukkeneje": "at bukke",
+  "maik": "maddike",
+  "smarre/Smaer": "smadder",
+  "baache": "bager",
+  "filehankat": "døgenigt",
+  "løch": "løg",
+  "stjynk": "at stinke",
+  "splejs": "at splejse",
+  "klapninge": "halmballer",
+  "stue": "okse, stude (dyr m. stumpe horn)",
+  "slåentwoorn": "slåentjørn",
+  "fidus": "fidus",
+  "preech": "at pege",
+  "bøssning": "bøsning",
+  "fajtong": "(let kusk- og arbejdsvogn, „phaëton\")",
+  "misundle": "misundelig",
+  "aslaw": "afslag",
+  "flæsk": "flæsk",
+  "smirre": "smedie",
+  "kniffen": "knebent",
+  "ditten o' datten": "det ene og det andet",
+  "treben": "treben",
+  "gaff": "gab, hul",
+  "winnebænk": "vindueskarm",
+  "wringle": "vrippen",
+  "watt": "værd",
+  "krynkle": "krøllet",
+  "traw": "trav",
+  "katt": "kat",
+  "kwiirk": "at kvæle",
+  "griim": "grime",
+  "lidann": "ligedan",
+  "handtø'": "håndklæde",
+  "skjæv": "skæv",
+  "dykk": "at dykke",
+  "faasten": "nøgtern",
+  "kanske": "kanske, måske",
+  "solbæ'": "solbær",
+  "want": "at mangle",
+  "liich": "lig",
+  "åll Daw": "altid",
+  "dask": "at daske",
+  "knupp": "knop",
+  "snooch": "snog",
+  "risthaande": "rysthåndet",
+  "føøn": "kæruld",
+  "latt": "lægte",
+  "bloster": "bloster",
+  "pukkel": "pukkel",
+  "drøj": "drøj",
+  "taaf": "at tabe",
+  "snupduk": "lommetørklæde",
+  "holk": "at indhente",
+  "sjapp": "sjap",
+  "rist": "at ryste",
+  "tarregrøe": "boghvedegrød",
+  "row": "rug",
+  "liich-ue": "ligeud",
+  "roe": "rod",
+  "fatte": "fattig",
+  "fee": "fed",
+  "hejse": "høstak",
+  "ærchen sæ": "at ærgre sig",
+  "e-lidde-widde": "en lille smule",
+  "bennek a'": "at bene af",
+  "téblumme": "kodriver",
+  "kæe": "kæde",
+  "bråål": "at brøle",
+  "stamm": "at stamme",
+  "naue": "noget",
+  "rysselt": "gruelig, gyselig",
+  "listle": "listelig",
+  "wiint": "at vente",
+  "nok": "nok (vel)",
+  "slubbert": "slubbert",
+  "spetakkel": "spektakel",
+  "kissbæ'": "kirsebær",
+  "lojle": "løjerlig",
+  "échern": "egern",
+  "bachedde": "bagefter",
+  "sjatt": "sjat, slat",
+  "fawl": "fugl",
+  "grauw": "grov",
+  "lååsk": "løbsk",
+  "krå": "overtale, tilbyde",
+  "fo'slaw": "forslag",
+  "pismye": "myrer",
+  "mulwrympel": "muldvarpeskud",
+  "twii": "at tvivle",
+  "klése": "klæbrig",
+  "tissel": "tidsel",
+  "plauw": "plov",
+  "snaps": "snaps",
+  "nysgiere": "nysgerrig",
+  "nejsvis": "næsvis",
+  "slump": "at slumpe / på slump",
+  "elliuwell": "alligevel",
+  "knast": "knast",
+  "hjaart": "hjerte (flertal: hjarte)",
+  "buddeliuw": "bug, underliv, mave",
+  "skipper": "skipper",
+  "løjt": "at løfte",
+  "dyyf": "dyb",
+  "søøn": "synd",
+  "glaaj": "glad",
+  "winne": "vindue",
+  "kachel": "at kagle",
+  "nære": "nærig",
+  "brææch": "at bræge",
+  "wild'": "at ville, jeg vil",
+  "geliks": "ligestraks",
+  "fo'sløchen": "forslugen, grådig",
+  "tøw'": "at tøve, at vente",
+  "en hyppet skefuld": "en skefuld med top på",
+  "tussle": "uredt",
+  "jumbe": "jumbe, tohjulet enspænder køretøj",
+  "lich'": "at ligge",
+  "frej fo' mæ!": "at frigøre sig (gemmeleg)",
+  "lummer": "lummer",
+  "poot": "pote",
+  "mørng": "mødding",
+  "boost": "børste",
+  "sprychel": "sprød",
+  "renngaff": "afløb, rendesten",
+  "woot": "vorte",
+  "awt": "agt",
+  "bassel": "barsel",
+  "det jenn mè det andt": "det ene med det andet",
+  "lyssen": "lyn",
+  "swejn": "sveden",
+  "liichtwoorn": "ligtorn",
+  "wunne": "under",
+  "høøch": "høg",
+  "kabuff": "kabuff, kabakke, usselt kammer",
+  "morn'al": "i morgen tidlig, „årle",
+  "e'bach": "bagved",
+  "lej": "led (lem)",
+  "pakkenellkene": "pakkenelliker",
+  "slauw": "slags",
+  "besøch": "besøgende",
+  "sweenk": "gynge",
+  "skubb": "at skubbe",
+  "kallekut": "kalkun",
+  "linne": "smidig",
+  "lorbass": "filur, lurifaks",
+  "summefawl": "sommerfugl",
+  "raachels": "ragelse",
+  "gild": "godhjertet",
+  "edde": "efter",
+  "wow": "at vove",
+  "sol": "sol",
+  "græsle": "græsselig",
+  "tååch": "tåge",
+  "graan": "gran, smule",
+  "omsinds": "omsinde",
+  "trollblumme": "fandens mælkebøtte",
+  "tammes-i-e-Gjæe": "gærdesmutte",
+  "kwoorn": "korn",
+  "mett": "møl",
+  "fikkduk": "lommetørklæde",
+  "laaw-Vand": "lavvande",
+  "stol": "stol",
+  "knæpp": "at knække",
+  "anstalde": "foranstaltninger",
+  "gryy": "gryde",
+  "minneskensbørn": "menneskensbørn",
+  "uldgrejs": "kæruld",
+  "muk": "bæger",
+  "re'le": "redelig",
+  "dwalle (?)": "vammel",
+  "gnii": "at gnide",
+  "kluns": "kluns",
+  "hammel up mè": "at hamle op med",
+  "farre": "farve",
+  "liich-te": "ligetil",
+  "laachen": "lagen",
+  "gooj": "god",
+  "hansbæ'": "ribs",
+  "klaer": "at klatre",
+  "pind": "pind",
+  "tovand": "opvaskevand",
+  "fe'e": "fjer",
+  "klaaw": "at klage",
+  "høkk": "at flytte sig",
+  "bléch": "bleg",
+  "skrøffle": "skrøbelig",
+  "disk": "disk, bord"
  },
  "detaljer": {
   "a": {
@@ -1737,7 +2254,8 @@
    "v": [
     "bonbon",
     "bom-bom",
-    "bum"
+    "bum",
+    "bumm"
    ]
   },
   "bomtulle": {
@@ -2087,7 +2605,8 @@
    "e": "Do ska kom nå, essen bliw æ kaffe kold.",
    "d": "Du skal komme nu, ellers bliver kaffen kold.",
    "v": [
-    "æssen"
+    "æssen",
+    "ejsen"
    ]
   },
   "eteråe": {
@@ -2847,7 +3366,8 @@
    "e": "Gi mæ di hån.",
    "d": "Giv mig din hånd.",
    "v": [
-    "ha'n"
+    "ha'n",
+    "haand"
    ],
    "eg": "Aabenraa: han"
   },
@@ -3593,7 +4113,8 @@
    "e": "Æ moe kalle!",
    "d": "Min mor kalder!",
    "v": [
-    "mu"
+    "mu",
+    "mudder"
    ]
   },
   "moelwrambel": {
@@ -3705,7 +4226,10 @@
   "muus": {
    "k": "sb",
    "e": "Dæ æ en muus i æ køøchen!",
-   "d": "Der er en mus i køkkenet!"
+   "d": "Der er en mus i køkkenet!",
+   "v": [
+    "myss"
+   ]
   },
   "mæ": {
    "k": "pron",
@@ -3764,7 +4288,8 @@
     "lue",
     "møds",
     "møtz",
-    "mötz"
+    "mötz",
+    "myts"
    ]
   },
   "måt": {
@@ -5436,7 +5961,11 @@
   "dochens": {
    "k": "adv",
    "e": "Dochens kom han.",
-   "d": "Og dog kom han."
+   "d": "Og dog kom han.",
+   "v": [
+    "doch",
+    "dog"
+   ]
   },
   "draun": {
    "k": "vb",
@@ -6126,7 +6655,8 @@
    "e": "Æ fowl taw en vorm.",
    "d": "Fuglen tog en orm.",
    "v": [
-    "worm"
+    "worm",
+    "wurm"
    ]
   },
   "vrejn unger": {
@@ -6686,7 +7216,10 @@
    "k": "sb",
    "e": "Hurra for æ basse!",
    "d": "Hurra for kæmpeneget!",
-   "s": "os44"
+   "s": "os44",
+   "v": [
+    "fokk"
+   ]
   },
   "høsthave": {
    "k": "sb",
@@ -7589,6 +8122,1168 @@
    "v": [
     "kejhane"
    ]
+  },
+  "kuun": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "te staajs": {
+   "s": "ns"
+  },
+  "stauw": {
+   "s": "ns",
+   "k": "sb",
+   "v": [
+    "støw"
+   ]
+  },
+  "sluuch": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "roos": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "skavank": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "hiint": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "øøm": {
+   "s": "ns"
+  },
+  "læpp": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "ellewild": {
+   "s": "ns"
+  },
+  "wæ'sgo!": {
+   "s": "ns"
+  },
+  "helle iit": {
+   "s": "ns"
+  },
+  "hungre": {
+   "s": "ns"
+  },
+  "wakkelvorn": {
+   "s": "ns"
+  },
+  "musch": {
+   "s": "ns",
+   "k": "sb",
+   "v": [
+    "mune",
+    "mussekat"
+   ]
+  },
+  "tékél": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "karl": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "mærre": {
+   "s": "ns",
+   "k": "sb",
+   "v": [
+    "mirre"
+   ]
+  },
+  "døø": {
+   "s": "ns"
+  },
+  "blénd": {
+   "s": "ns"
+  },
+  "mååch": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "driste": {
+   "s": "ns"
+  },
+  "killere": {
+   "s": "ns"
+  },
+  "aan": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "mulwarp": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "hinkepot": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "åljenn": {
+   "s": "ns",
+   "v": [
+    "alen"
+   ]
+  },
+  "wæe": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "skye": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "lille": {
+   "s": "ns"
+  },
+  "sett": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "snoe": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "bie": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "røe sæ": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "føjelstang": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "minisée": {
+   "s": "ns"
+  },
+  "gjissling": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "brøe": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "woorn": {
+   "s": "ns",
+   "k": "sb",
+   "v": [
+    "horn"
+   ]
+  },
+  "wier": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "fo'træærle": {
+   "s": "ns"
+  },
+  "wuun": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "køks": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "læwenn": {
+   "s": "ns"
+  },
+  "skomache": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "dje Far": {
+   "s": "ns"
+  },
+  "wanskle": {
+   "s": "ns"
+  },
+  "kooch": {
+   "s": "ns",
+   "k": "vb",
+   "v": [
+    "kææch"
+   ]
+  },
+  "kniuw": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "korre": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "haaw": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "dunnewedde!": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "murre": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "gå": {
+   "s": "ns",
+   "k": "vb",
+   "v": [
+    "æ gæe"
+   ]
+  },
+  "krittbar": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "sej": {
+   "s": "ns",
+   "k": "vb",
+   "v": [
+    "si'"
+   ]
+  },
+  "lærken": {
+   "s": "ns",
+   "k": "sb",
+   "v": [
+    "teller"
+   ]
+  },
+  "pjadde": {
+   "s": "ns"
+  },
+  "batthooje": {
+   "s": "ns"
+  },
+  "hvonæe": {
+   "s": "ns"
+  },
+  "eechensinde": {
+   "s": "ns"
+  },
+  "bruj": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "kinken": {
+   "s": "ns",
+   "k": "sb",
+   "v": [
+    "juulman"
+   ]
+  },
+  "rikk": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "no'": {
+   "s": "ns"
+  },
+  "jæve": {
+   "s": "ns"
+  },
+  "føjt": {
+   "s": "ns"
+  },
+  "bachle": {
+   "s": "ns"
+  },
+  "løøf": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "hyllbæ'": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "torre": {
+   "s": "ns",
+   "k": "sb",
+   "v": [
+    "tør"
+   ]
+  },
+  "tebaach": {
+   "s": "ns"
+  },
+  "få": {
+   "s": "ns",
+   "k": "vb",
+   "v": [
+    "æ fæe"
+   ]
+  },
+  "erre": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "somsin": {
+   "s": "ns",
+   "v": [
+    "somti'"
+   ]
+  },
+  "kryyf": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "kjærnmælk": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "særk": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "det hauwe mæ iit": {
+   "s": "ns"
+  },
+  "achehøøn": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "ko": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "minsanten": {
+   "s": "ns"
+  },
+  "naas": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "ham": {
+   "s": "ns",
+   "k": "sb",
+   "v": [
+    "ham!"
+   ]
+  },
+  "spiiskamme": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "sleechen": {
+   "s": "ns"
+  },
+  "driuw": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "jaame": {
+   "s": "ns"
+  },
+  "blaaj": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "schau": {
+   "s": "ns",
+   "k": "sb",
+   "v": [
+    "sjøw",
+    "sjaw"
+   ]
+  },
+  "busserundt": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "wammel": {
+   "s": "ns"
+  },
+  "fachte": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "mée": {
+   "s": "ns"
+  },
+  "læns": {
+   "s": "ns"
+  },
+  "den and' Dau": {
+   "s": "ns"
+  },
+  "bundlois": {
+   "s": "ns"
+  },
+  "sawt": {
+   "s": "ns"
+  },
+  "dus": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "bukkeneje": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "maik": {
+   "s": "ns",
+   "k": "sb",
+   "v": [
+    "ma'ik"
+   ]
+  },
+  "smarre/Smaer": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "baache": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "filehankat": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "løch": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "stjynk": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "splejs": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "klapninge": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "stue": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "slåentwoorn": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "fidus": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "preech": {
+   "s": "ns",
+   "k": "vb",
+   "v": [
+    "peech"
+   ]
+  },
+  "bøssning": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "fajtong": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "misundle": {
+   "s": "ns"
+  },
+  "aslaw": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "flæsk": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "smirre": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "kniffen": {
+   "s": "ns",
+   "v": [
+    "kneffen"
+   ]
+  },
+  "ditten o' datten": {
+   "s": "ns"
+  },
+  "treben": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "gaff": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "winnebænk": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "wringle": {
+   "s": "ns"
+  },
+  "watt": {
+   "s": "ns"
+  },
+  "krynkle": {
+   "s": "ns"
+  },
+  "traw": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "katt": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "kwiirk": {
+   "s": "ns",
+   "k": "vb",
+   "v": [
+    "kværk"
+   ]
+  },
+  "griim": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "lidann": {
+   "s": "ns",
+   "v": [
+    "lichdan"
+   ]
+  },
+  "handtø'": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "skjæv": {
+   "s": "ns"
+  },
+  "dykk": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "faasten": {
+   "s": "ns"
+  },
+  "kanske": {
+   "s": "ns"
+  },
+  "solbæ'": {
+   "s": "ns",
+   "k": "sb",
+   "v": [
+    "sålbæ"
+   ]
+  },
+  "want": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "liich": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "åll Daw": {
+   "s": "ns"
+  },
+  "dask": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "knupp": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "snooch": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "risthaande": {
+   "s": "ns"
+  },
+  "føøn": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "latt": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "bloster": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "pukkel": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "drøj": {
+   "s": "ns"
+  },
+  "taaf": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "snupduk": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "holk": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "sjapp": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "rist": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "tarregrøe": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "row": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "liich-ue": {
+   "s": "ns"
+  },
+  "roe": {
+   "s": "ns",
+   "k": "sb",
+   "v": [
+    "roj"
+   ]
+  },
+  "fatte": {
+   "s": "ns"
+  },
+  "fee": {
+   "s": "ns"
+  },
+  "hejse": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "ærchen sæ": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "e-lidde-widde": {
+   "s": "ns"
+  },
+  "bennek a'": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "téblumme": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "kæe": {
+   "s": "ns",
+   "k": "sb",
+   "v": [
+    "halskæe"
+   ]
+  },
+  "bråål": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "stamm": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "naue": {
+   "s": "ns"
+  },
+  "rysselt": {
+   "s": "ns",
+   "v": [
+    "grule"
+   ]
+  },
+  "listle": {
+   "s": "ns"
+  },
+  "wiint": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "nok": {
+   "s": "ns"
+  },
+  "slubbert": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "spetakkel": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "kissbæ'": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "lojle": {
+   "s": "ns"
+  },
+  "échern": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "bachedde": {
+   "s": "ns"
+  },
+  "sjatt": {
+   "s": "ns",
+   "k": "sb",
+   "v": [
+    "slatt"
+   ]
+  },
+  "fawl": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "grauw": {
+   "s": "ns"
+  },
+  "lååsk": {
+   "s": "ns"
+  },
+  "krå": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "fo'slaw": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "pismye": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "mulwrympel": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "twii": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "klése": {
+   "s": "ns"
+  },
+  "tissel": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "plauw": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "snaps": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "nysgiere": {
+   "s": "ns"
+  },
+  "nejsvis": {
+   "s": "ns",
+   "v": [
+    "najsvis"
+   ]
+  },
+  "slump": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "elliuwell": {
+   "s": "ns"
+  },
+  "knast": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "hjaart": {
+   "s": "ns",
+   "k": "sb",
+   "v": [
+    "hjæært"
+   ]
+  },
+  "buddeliuw": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "skipper": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "løjt": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "dyyf": {
+   "s": "ns"
+  },
+  "søøn": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "glaaj": {
+   "s": "ns"
+  },
+  "winne": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "kachel": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "nære": {
+   "s": "ns"
+  },
+  "brææch": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "wild'": {
+   "s": "ns",
+   "k": "vb",
+   "v": [
+    "æ well"
+   ]
+  },
+  "geliks": {
+   "s": "ns"
+  },
+  "fo'sløchen": {
+   "s": "ns",
+   "v": [
+    "fo'slucht"
+   ]
+  },
+  "tøw'": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "en hyppet skefuld": {
+   "s": "ns"
+  },
+  "tussle": {
+   "s": "ns"
+  },
+  "jumbe": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "lich'": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "frej fo' mæ!": {
+   "s": "ns"
+  },
+  "lummer": {
+   "s": "ns",
+   "v": [
+    "lumme"
+   ]
+  },
+  "poot": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "mørng": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "boost": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "sprychel": {
+   "s": "ns",
+   "v": [
+    "sprøj"
+   ]
+  },
+  "renngaff": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "woot": {
+   "s": "ns",
+   "k": "sb",
+   "v": [
+    "oot"
+   ]
+  },
+  "awt": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "bassel": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "det jenn mè det andt": {
+   "s": "ns"
+  },
+  "lyssen": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "swejn": {
+   "s": "ns"
+  },
+  "liichtwoorn": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "wunne": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "høøch": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "kabuff": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "morn'al": {
+   "s": "ns"
+  },
+  "e'bach": {
+   "s": "ns"
+  },
+  "lej": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "pakkenellkene": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "slauw": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "besøch": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "sweenk": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "skubb": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "kallekut": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "linne": {
+   "s": "ns"
+  },
+  "lorbass": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "summefawl": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "raachels": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "gild": {
+   "s": "ns"
+  },
+  "edde": {
+   "s": "ns",
+   "v": [
+    "ette"
+   ]
+  },
+  "wow": {
+   "s": "ns",
+   "k": "vb",
+   "v": [
+    "vow"
+   ]
+  },
+  "sol": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "græsle": {
+   "s": "ns"
+  },
+  "tååch": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "graan": {
+   "s": "ns",
+   "k": "sb",
+   "v": [
+    "et lille Graan"
+   ]
+  },
+  "omsinds": {
+   "s": "ns"
+  },
+  "trollblumme": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "tammes-i-e-Gjæe": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "kwoorn": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "mett": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "fikkduk": {
+   "s": "ns",
+   "k": "sb",
+   "v": [
+    "snuppduk"
+   ]
+  },
+  "laaw-Vand": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "stol": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "knæpp": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "anstalde": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "gryy": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "minneskensbørn": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "uldgrejs": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "muk": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "re'le": {
+   "s": "ns"
+  },
+  "dwalle (?)": {
+   "s": "ns"
+  },
+  "gnii": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "kluns": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "hammel up mè": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "farre": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "liich-te": {
+   "s": "ns"
+  },
+  "laachen": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "gooj": {
+   "s": "ns"
+  },
+  "hansbæ'": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "klaer": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "pind": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "tovand": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "fe'e": {
+   "s": "ns",
+   "k": "sb"
+  },
+  "klaaw": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "høkk": {
+   "s": "ns",
+   "k": "vb"
+  },
+  "bléch": {
+   "s": "ns"
+  },
+  "skrøffle": {
+   "s": "ns"
+  },
+  "disk": {
+   "k": "sb",
+   "s": "ns"
   }
  },
  "kilder": {
@@ -7647,6 +9342,10 @@
   "os36": {
    "t": "Ord & Sag 36 (2016)",
    "u": "https://jysk.au.dk/fileadmin/www.jysk.au.dk/publikationer/centrets_publikationer/ord___sag_26_-/ordsag36.pdf"
+  },
+  "ns": {
+   "t": "Gertrud Nordmann-Stabenow: 1000 Wörter Plattdänisch / 1000 ord sønderjysk sammenlignet med plattysk, højtysk og rigsdansk (Husum Druck- und Verlagsgesellschaft, 1994). Brugt med tilladelse fra forlaget.",
+   "u": ""
   }
  }
 }
