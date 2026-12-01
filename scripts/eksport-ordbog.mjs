@@ -27,7 +27,9 @@ const [kilder, ord, oversaet] = await Promise.all([
   hentAlle("oversaet", "da,sj", "nr.asc,da.asc")
 ]);
 
-// Sikkerhedsnet: en tom eller halv database må aldrig overskrive ordbogen
+// Før den første import i dashboardet er databasen tom: så gør vi ingenting
+if (ord.length === 0) { console.log("Databasen er tom endnu (ordbogen er ikke importeret). Springer over."); process.exit(0); }
+// Sikkerhedsnet: en halv database må aldrig overskrive ordbogen
 if (ord.length < 500 || oversaet.length < 500) {
   console.error(`Stopper: databasen ser tom ud (${ord.length} ord, ${oversaet.length} oversættelser).`);
   process.exit(1);

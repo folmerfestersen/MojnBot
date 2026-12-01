@@ -1,0 +1,45 @@
+# Henter ordbogen fra databasen bag sønderjyskordbog.dk/admin og opdaterer data/ordbog.json,
+# som både Sønderjysk Ordbog og MojnBot læser. Kører hvert 15. minut og kan startes i hånden under Actions.
+name: Hent ordbogen fra databasen
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: ordbog-eksport
+  cancel-in-progress: false
+
+jobs:
+  eksport:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Hent fra databasen
+        env:
+          # Offentlig adresse og nøgle: de giver kun lov til at læse ordbogen
+          SUPABASE_URL: https://dwpjsxfyigthwjjvcnlt.supabase.co
+          SUPABASE_KEY: sb_publishable_tJ9HX5wMCWvPJI0vR-3vCg_5R7ExdxT
+        run: node scripts/eksport-ordbog.mjs
+      - name: Gem ændringer
+        run: |
+          git config user.name "ordbog-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ordbog.json
+          if git diff --cached --quiet; then echo "Ingen ændringer"; exit 0; fi
+          git commit -m "Ordbog: opdateret fra databasen"
+          git pull --rebase --quiet
+          git push
+          # Pushes fra GITHUB_TOKEN starter ikke GitHub Pages af sig selv, så vi beder om en ny udgivelse
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" --silent || echo "Kunne ikke starte Pages-udgivelse"
+        env:
+          GH_TOKEN: ${{ github.token }}
