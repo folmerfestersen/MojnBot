@@ -1215,7 +1215,21 @@
   "strejfe": "strøjf",
   "nar": "nar",
   "flagermus": "flachemuus",
-  "melboller": "klytkene"
+  "melboller": "klytkene",
+  "bønne": "bøøn",
+  "brædder": "brætt",
+  "dunhammer": "dunnehamme",
+  "gabe": "gaaf",
+  "kæppeleg": "kipsel-kapsel",
+  "knude": "knuu",
+  "liggeglad": "skruk",
+  "skaberak": "skabelken",
+  "slette": "sleet",
+  "smage": "smaach",
+  "snæver": "snojde",
+  "svigersøn": "swiechesøn",
+  "toft": "towt",
+  "værksted": "wærkstej"
  },
  "gloser": {
   "mojn": "hej (og farvel: mojn mojn). Sønderjyllands vigtigste ord.",
@@ -1528,9 +1542,9 @@
   "fichel": "flirte",
   "fisepatentle": "pertentlig, pernittengryn",
   "flager": "havelåger",
-  "flau": "sulten (som i brødflov)",
+  "flau": "sulten",
   "frejle": "fredeligt",
-  "fremmed": "gæster (sagt med hårdt d)",
+  "fremmed": "gæster. Udtales med hårdt d",
   "fuchte": "fugtig",
   "fåsichte": "forsigtigt",
   "gast ve'e": "gad vide",
@@ -1544,26 +1558,26 @@
   "gråsse": "gråspurv",
   "hai'j": "havde, haft",
   "handtør": "håndklæde",
-  "hankat-kjafe": "tykke kinder (hankattekæber)",
+  "hankat-kjafe": "buttede kinder, hankattekæber",
   "haueflokke": "havregryn",
   "hæen": "skete; det hæen = det skete",
   "hjule": "hjulmager, karetmager",
   "hold'snut": "tie stille, holde mund",
-  "humble": "ujævn, hullet",
+  "humble": "hullet og ujævn, fx om en vej",
   "hånne": "honning",
   "i æ måned": "om måneden",
   "jauen": "netop; også: jævnligt",
   "jaut": "jagt",
   "jæwwer": "hastigt, ivrigt",
-  "kissel": "kilden (af tysk kitzlig)",
+  "kissel": "kilden, let at kilde",
   "kjafe": "kinder, kæber",
-  "kjæv": "bedrøvet, sørgelig",
+  "kjæv": "ked af det, trist til mode",
   "klæpper": "klapre, smække (fx med en dør)",
   "komfolut": "konvolut",
   "komme for": "blive ekspederet, få en chance",
   "kre": "kreatur, husdyr",
   "kuje": "ålekvabbe",
-  "kvitte": "kvæde (frugten, af tysk Quitte)",
+  "kvitte": "kvæde, frugten der bruges til gelé (af tysk Quitte)",
   "lachen": "lagen",
   "laj": "lade",
   "langs": "afsted, hen ad; komme langs = komme afsted",
@@ -1581,19 +1595,19 @@
   "olt æ lau": "alt imens",
   "pakbære": "bagagebærer",
   "passee": "passeret, sket",
-  "pernippen": "pillen, nippen",
+  "pernippen": "1) pillen, nippen 2) pernitten, pertentlig",
   "piif": "pibe",
   "pikk'o": "banke på",
   "plajde": "fallit",
   "plomme": "blommer",
   "poppe": "dukke (af tysk Puppe)",
   "pussworm": "lodden larve",
-  "pustle": "vabler, blærer",
+  "pustle": "vabler, fx på fødderne",
   "raj": "bange",
   "reef": "reb",
   "rolle": "rolig",
   "russ": "rutsje",
-  "ryd'le": "ryddeligt, ryddet op",
+  "ryd'le": "ryddeligt, pænt og ordentligt",
   "sammel": "samle sammen",
   "saupos": "sovepose",
   "seef": "sæbe",
@@ -1607,7 +1621,7 @@
   "skåhat": "paddehat",
   "smatte": "mudder, smattet",
   "snafel": "snabel",
-  "snaphaan": "en der tror, han er noget",
+  "snaphaan": "en der går og spiller vigtig, en der tror han er noget",
   "snært o": "tæt på",
   "snøkk op": "1) snøfte  2) så ka do snøkk op = så må du sulte til næste måltid",
   "spi'el": "spiller",
@@ -1618,7 +1632,7 @@
   "staas": "stads, pynt",
   "stræue": "skynde sig",
   "strik": "sejlgarn",
-  "svejn": "sveden, brændt på",
+  "svejn": "brændt på, fx om mad i gryden",
   "sychbil": "ambulance",
   "sølle": "ussel, sølle",
   "søte": "artig, sød, køn",
@@ -1955,7 +1969,7 @@
   "læns": "læns",
   "den and' Dau": "fornylig",
   "bundlois": "bundløs",
-  "sawt": "sagte",
+  "sawt": "1) sagte 2) sagtens",
   "dus": "dusin",
   "bukkeneje": "at bukke",
   "maik": "maddike",
@@ -2093,7 +2107,7 @@
   "kabuff": "kabuff, kabakke, usselt kammer",
   "morn'al": "i morgen tidlig, „årle",
   "e'bach": "bagved",
-  "lej": "led (lem)",
+  "lej": "1) led (lem) 2) led, låge (også lejgaff)",
   "pakkenellkene": "pakkenelliker",
   "slauw": "slags",
   "besøch": "besøgende",
@@ -2281,7 +2295,27 @@
   "laut": "1) lavet 2) at lugte",
   "møe": "1) møde, møder 2) mør",
   "fakkelout": "at drive rundt (usikker betydning)",
-  "skrøfle": "skrøbelig"
+  "skrøfle": "skrøbelig",
+  "bøøn": "bønne",
+  "brætt": "bræt, brædder (flertal: brædde)",
+  "dunnehamme": "dunhammer",
+  "føjelstykk": "gulvklud",
+  "gaaf": "at gabe",
+  "gywt sæ": "at gifte sig",
+  "kanut": "kanut, lystig fyr",
+  "kipsel-kapsel": "kæppeleg",
+  "knuu": "knude",
+  "mærchle": "mærkelig",
+  "peffe": "peber",
+  "skabelken": "skaberak",
+  "skruk": "liggeglad, skruk",
+  "sleet": "at slette",
+  "smaach": "at smage",
+  "sniksnak": "sniksnak",
+  "snojde": "snæver",
+  "swiechesøn": "svigersøn",
+  "towt": "toft (det til bebyggelse bestemte område)",
+  "wærkstej": "værksted"
  },
  "detaljer": {
   "a": {
@@ -4693,7 +4727,11 @@
   "peffe": {
    "k": "sb",
    "e": "Gi mæ lich æ peffe.",
-   "d": "Giv mig lige peberet."
+   "d": "Giv mig lige peberet.",
+   "v": [
+    "piffe"
+   ],
+   "s": "ns"
   },
   "pekkel a": {
    "k": "udtryk",
@@ -5654,7 +5692,8 @@
    "e": "Vi vå tæ festival i Tynne.",
    "d": "Vi var til festival i Tønder.",
    "v": [
-    "tynner"
+    "tynner",
+    "Tünne"
    ]
   },
   "tyyw": {
@@ -6576,7 +6615,10 @@
   "pernippen": {
    "k": "vb",
    "e": "Hun sedde å pernippen ve æ ma.",
-   "d": "Hun sidder og piller ved maden."
+   "d": "Hun sidder og piller ved maden.",
+   "v": [
+    "perniffen"
+   ]
   },
   "piif": {
    "k": "sb",
@@ -9384,6 +9426,9 @@
   },
   "lej": {
    "k": "sb",
+   "v": [
+    "lejgaff"
+   ],
    "s": "ns"
   },
   "pakkenellkene": {
@@ -10165,6 +10210,84 @@
    "s": "ns"
   },
   "skrøfle": {
+   "s": "ns"
+  },
+  "bøøn": {
+   "k": "sb",
+   "s": "ns"
+  },
+  "brætt": {
+   "k": "sb",
+   "s": "ns"
+  },
+  "dunnehamme": {
+   "k": "sb",
+   "s": "ns"
+  },
+  "føjelstykk": {
+   "k": "sb",
+   "v": [
+    "føjelstükk"
+   ],
+   "s": "ns"
+  },
+  "gaaf": {
+   "k": "vb",
+   "s": "ns"
+  },
+  "gywt sæ": {
+   "k": "vb",
+   "v": [
+    "güwt sæ"
+   ],
+   "s": "ns"
+  },
+  "kanut": {
+   "s": "ns"
+  },
+  "kipsel-kapsel": {
+   "k": "sb",
+   "s": "ns"
+  },
+  "knuu": {
+   "k": "sb",
+   "s": "ns"
+  },
+  "mærchle": {
+   "s": "ns"
+  },
+  "skabelken": {
+   "k": "sb",
+   "s": "ns"
+  },
+  "skruk": {
+   "s": "ns"
+  },
+  "sleet": {
+   "k": "vb",
+   "s": "ns"
+  },
+  "smaach": {
+   "k": "vb",
+   "s": "ns"
+  },
+  "sniksnak": {
+   "k": "sb",
+   "s": "ns"
+  },
+  "snojde": {
+   "s": "ns"
+  },
+  "swiechesøn": {
+   "k": "sb",
+   "s": "ns"
+  },
+  "towt": {
+   "k": "sb",
+   "s": "ns"
+  },
+  "wærkstej": {
+   "k": "sb",
    "s": "ns"
   }
  },
