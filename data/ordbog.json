@@ -2316,7 +2316,9 @@
   "swiechesøn": "svigersøn",
   "towt": "toft (det til bebyggelse bestemte område)",
   "wærkstej": "værksted",
-  "ant": "andet"
+  "ant": "andet",
+  "anne": "andre, anden",
+  "a": "af"
  },
  "detaljer": {
   "a": {
@@ -2351,8 +2353,8 @@
   },
   "anne": {
    "k": "pron",
-   "e": "Den anne knejt vå ås mæ.",
-   "d": "Den anden dreng var også med."
+   "e": "De anne knejte vå ås mæ.",
+   "d": "De andre drenge var også med."
   },
   "ant": {
    "k": "pron",
