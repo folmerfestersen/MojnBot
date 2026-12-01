@@ -1,0 +1,59 @@
+# Lægger rettelser til ordbogen ind i databasen. Claude (eller Mikkel) lægger en .sql-fil i mappen rettelser/,
+# og så kører denne workflow den mod databasen, flytter den til rettelser/udfoert/ og opdaterer data/ordbog.json.
+# Kræver hemmeligheden SUPABASE_DB_URL (Settings -> Secrets and variables -> Actions).
+name: Læg rettelser ind i ordbogen
+
+on:
+  push:
+    branches: [main]
+    paths: ["rettelser/*.sql"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: ordbog-eksport
+  cancel-in-progress: false
+
+jobs:
+  rettelser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Kør nye rettelser
+        env:
+          DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+        run: |
+          if [ -z "$DB_URL" ]; then echo "Mangler hemmeligheden SUPABASE_DB_URL"; exit 1; fi
+          shopt -s nullglob
+          for f in rettelser/*.sql; do
+            echo "== $f"
+            # Ændringerne logges som "Claude" i dashboardets log
+            { echo "begin;"; echo "select set_config('request.jwt.claims', '{\"email\":\"claude@sonderjyskordbog.dk\"}', true);";
+              grep -viE '^\s*(begin|commit)\s*;\s*$' "$f"; echo "commit;"; } > /tmp/kør.sql
+            psql "$DB_URL" -v ON_ERROR_STOP=1 -q -f /tmp/kør.sql
+            git mv "$f" "rettelser/udfoert/$(date -u +%Y%m%d-%H%M)-$(basename "$f")"
+          done
+      - name: Hent ordbogen fra databasen
+        env:
+          SUPABASE_URL: https://dwpjsxfyigthwjjvcnlt.supabase.co
+          SUPABASE_KEY: sb_publishable_tJ9HX5wMCWvPJI0vR-3vCg_5R7ExdxT
+        run: node scripts/eksport-ordbog.mjs
+      - name: Gem
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "ordbog-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A rettelser data/ordbog.json
+          if git diff --cached --quiet; then echo "Ingen ændringer"; exit 0; fi
+          git commit -m "Ordbog: rettelser lagt ind i databasen"
+          git pull --rebase --quiet
+          git push
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" --silent || echo "Kunne ikke starte Pages-udgivelse"
