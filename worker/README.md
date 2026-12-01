@@ -68,3 +68,14 @@ Forslag fra ordbogen ("Foreslå et oe" og "Ret elle foreslå") og 👎 fra MojnB
 
 På siden kan du filtrere mellem nye ord, rettelser og 👎, kopiere dem (fx til Claude) og slette dem, du er færdig med.
 Adgangskoden ligger kun hos Cloudflare og aldrig i koden på GitHub.
+
+
+## Flere admin-logins
+
+Ud over `ADMIN_KODE` (Mikkel) kan workeren have flere koder. Opret en hemmelighed (Secret) med navnet `ADMIN_KODE_<NAVN>`, fx `ADMIN_KODE_TOBIAS`. Navnet vises som "logget ind som Tobias" i admin-siden.
+
+## Besøgstal (version 6)
+
+Ordbogen sender `POST /tael` én gang pr. sidevisning. Workeren lægger 1 til nøglen `tael:ordbog:ÅÅÅÅ-MM-DD` i KV. Der bruges ingen cookies, og der gemmes intet om den besøgende. Fanen 📊 Besøg i forslag.html henter tallene via `GET /statistik`.
+
+Bemærk: Cloudflares gratis KV tillader ca. 1.000 skrivninger om dagen i alt. Bliver det for lidt, tæller workeren bare ikke resten af dagen (siden virker stadig).

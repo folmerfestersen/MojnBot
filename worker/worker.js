@@ -85,6 +85,20 @@ function rens(tekst) {
     .trim();
 }
 
+// Finder hvem en adgangskode tilhører: ADMIN_KODE (Mikkel) eller ADMIN_KODE_<NAVN>, fx ADMIN_KODE_TOBIAS
+function adminNavn(env, kode) {
+  if (!kode) return null;
+  let fundet = null;
+  for (const [n, v] of Object.entries(env)) {
+    if (typeof v !== "string" || !/^ADMIN_KODE(_[A-Z0-9]+)?$/.test(n)) continue;
+    if (sammeKode(kode, v)) fundet = n === "ADMIN_KODE" ? "Mikkel" : n.slice(11).charAt(0) + n.slice(12).toLowerCase();
+  }
+  return fundet;
+}
+
+// Dato i dansk tid, fx 2026-12-01
+const dagDK = (d = new Date()) => new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Copenhagen" }).format(d);
+
 // Sammenligner adgangskoder uden at afsløre, hvor tidligt de afviger
 function sammeKode(a, b) {
   if (a.length !== b.length) return false;
@@ -112,10 +126,25 @@ export default {
     const sti = new URL(request.url).pathname.replace(/\/+$/, "");
 
     // Privat oversigt over forslag og 👎 (kræver hemmeligheden ADMIN_KODE)
-    if (sti === "/forslag" || sti === "/forslag/slet") {
+    if (sti === "/forslag" || sti === "/forslag/slet" || sti === "/statistik") {
       if (!env.FEEDBACK) return json({ ok: false, grund: "ingen-kv-binding" }, 200, h);
       if (!env.ADMIN_KODE) return json({ ok: false, grund: "ingen-admin-kode" }, 200, h);
-      if (!sammeKode(request.headers.get("x-admin-kode") || "", env.ADMIN_KODE)) return json({ ok: false, grund: "forkert-kode" }, 401, h);
+      const navn = adminNavn(env, request.headers.get("x-admin-kode") || "");
+      if (!navn) return json({ ok: false, grund: "forkert-kode" }, 401, h);
+      if (sti === "/statistik") {
+        // Besøg pr. dag på ordbogen (nøgler tael:ordbog:ÅÅÅÅ-MM-DD)
+        const noegler = [];
+        let cursor;
+        do {
+          const side = await env.FEEDBACK.list({ prefix: "tael:ordbog:", cursor, limit: 1000 });
+          noegler.push(...side.keys.map(k => k.name));
+          cursor = side.list_complete ? null : side.cursor;
+        } while (cursor);
+        const dage = {};
+        await Promise.all(noegler.map(async k => { dage[k.slice(12)] = parseInt(await env.FEEDBACK.get(k) || "0", 10) || 0; }));
+        const mojnbot = parseInt(await env.FEEDBACK.get("taeller:besog") || "0", 10) || 0;
+        return json({ ok: true, navn, idag: dagDK(), ordbog: dage, mojnbot }, 200, h);
+      }
       if (sti === "/forslag/slet") {
         if (request.method !== "POST") return json({ ok: false }, 405, h);
         let b; try { b = await request.json(); } catch (_) { return json({ ok: false, grund: "json" }, 400, h); }
@@ -134,7 +163,7 @@ export default {
         try { return { noegle: k, ...JSON.parse(await env.FEEDBACK.get(k) || "{}") }; } catch (_) { return { noegle: k }; }
       }));
       poster.sort((a, b) => String(b.tid || "").localeCompare(String(a.tid || "")));
-      return json({ ok: true, antal: noegler.length, poster }, 200, h);
+      return json({ ok: true, navn, antal: noegler.length, poster }, 200, h);
     }
 
     // 👎-feedback fra siden gemmes i KV (binding: FEEDBACK)
@@ -157,6 +186,22 @@ export default {
       return json({ ok: true }, 200, h);
     }
 
+    // Besøgstæller for ordbogen: ét tal pr. dag, ingen cookies og ingen personoplysninger
+    if (sti === "/tael") {
+      if (request.method !== "POST") return json({ ok: false }, 405, h);
+      if (!TILLADTE_ORIGINS.includes(origin) || origin.startsWith("http://")) return json({ ok: false, grund: "origin" }, 403, h);
+      if (/bot|crawl|spider|preview|headless/i.test(request.headers.get("user-agent") || "")) return json({ ok: true, talt: false }, 200, h);
+      if (!env.FEEDBACK) return json({ ok: false, grund: "ingen-kv-binding" }, 200, h);
+      const noegle = "tael:ordbog:" + dagDK();
+      try {
+        const antal = (parseInt(await env.FEEDBACK.get(noegle) || "0", 10) || 0) + 1;
+        await env.FEEDBACK.put(noegle, String(antal), { expirationTtl: 60 * 60 * 24 * 800 });
+        return json({ ok: true }, 200, h);
+      } catch (_) {
+        return json({ ok: false, grund: "kv-graense" }, 200, h);   // fx hvis dagens gratis skrivninger er brugt
+      }
+    }
+
     // Besøgstæller: "hvor mange hæ væt tæ kaffe" (gemmes i samme KV)
     if (sti === "/besog") {
       if (!env.FEEDBACK) return json({ ok: false, grund: "ingen-kv-binding" }, 200, h);
@@ -169,7 +214,7 @@ export default {
       return json({ ok: true, antal }, 200, h);
     }
 
-    if (request.method === "GET") return json({ ok: true, version: 5, model: MODEL, modeller: MODELLER, feedback: !!env.FEEDBACK }, 200, h);
+    if (request.method === "GET") return json({ ok: true, version: 6, model: MODEL, modeller: MODELLER, feedback: !!env.FEEDBACK }, 200, h);
     if (request.method !== "POST") return json({ fallback: true, grund: "metode" }, 405, h);
     if (origin && !TILLADTE_ORIGINS.includes(origin)) return json({ fallback: true, grund: "origin" }, 403, h);
     if (!env.AI) return json({ fallback: true, grund: "ingen-ai-binding" }, 500, h);

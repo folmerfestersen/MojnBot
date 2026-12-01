@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Forslag og 👎 – MojnBot og Sønderjysk Ordbog</title>
+<title>Admin – MojnBot og Sønderjysk Ordbog</title>
 <style>
   :root { --navy:#0b2a4a; --gul:#f2c230; --linje:#e3e6ea; --bg:#f4f5f7; --groen:#2f7d4f; --roed:#a8443a; }
   * { box-sizing:border-box; }
@@ -32,14 +32,27 @@
   #login { max-width:380px; margin:60px auto; background:#fff; border:1px solid var(--linje); border-radius:10px; padding:20px; }
   #login p { margin-top:0; }
   #login input { width:100%; margin-bottom:10px; }
+  .kort { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin-bottom:14px; }
+  .kort div { background:#fff; border:1px solid var(--linje); border-radius:9px; padding:12px 14px; }
+  .kort b { display:block; font-size:26px; color:var(--navy); }
+  .kort span { font-size:13px; color:#6b7280; }
+  .graf { background:#fff; border:1px solid var(--linje); border-radius:9px; padding:14px; }
+  .graf h2 { font-size:15px; margin:0 0 10px; }
+  .soejler { display:flex; align-items:flex-end; gap:3px; height:140px; border-bottom:1px solid var(--linje); }
+  .soejler div { flex:1; background:var(--navy); border-radius:3px 3px 0 0; min-height:2px; position:relative; }
+  .soejler div.idag { background:var(--gul); }
+  .soejler div:hover::after { content:attr(data-t); position:absolute; bottom:100%; left:50%; transform:translateX(-50%); background:#1c1917; color:#fff; font-size:12px; padding:3px 7px; border-radius:5px; white-space:nowrap; margin-bottom:4px; }
+  .akse { display:flex; justify-content:space-between; font-size:12px; color:#6b7280; margin-top:4px; }
+  .note { font-size:13px; color:#6b7280; margin-top:12px; }
 </style>
 </head>
 <body>
 <header>
-  <h1>Forslag og 👎</h1>
+  <h1>Admin <span id="hvem" style="font-weight:400;font-size:14px;opacity:.8"></span></h1>
   <nav class="faner" id="faner" role="tablist" hidden>
     <button type="button" role="tab" data-fane="ordbog" aria-selected="true">📖 Ordbogen <span id="nOrdbog"></span></button>
     <button type="button" role="tab" data-fane="bot" aria-selected="false">👎 MojnBot <span id="nBot"></span></button>
+    <button type="button" role="tab" data-fane="tal" aria-selected="false">📊 Besøg</button>
   </nav>
   <div class="bar" id="bar" hidden>
     <select id="filter" aria-label="Vis">
@@ -55,9 +68,9 @@
 </header>
 <main>
   <form id="login">
-    <p>Skriv den adgangskode, du har gemt som <code>ADMIN_KODE</code> i Cloudflare.</p>
+    <p>Skriv din adgangskode.</p>
     <input type="password" id="kode" autocomplete="current-password" placeholder="Adgangskode" required>
-    <button type="submit" class="gul">Vis forslag</button>
+    <button type="submit" class="gul">Log ind</button>
   </form>
   <div id="liste"></div>
 </main>
@@ -70,6 +83,34 @@
   try { kode = sessionStorage.getItem("forslag-kode") || ""; } catch (_) {}
   let poster = [];
   let fane = "ordbog";
+  let stat = null;
+  const fmt = n => n.toLocaleString("da-DK");
+  function visTal() {
+    $("filter").hidden = true; $("kopierAlle").hidden = true;
+    if (!stat) { $("status").textContent = ""; $("liste").innerHTML = `<p class="tom">Ingen tal endnu. Er workeren opdateret til version 6?</p>`; return; }
+    const dage = stat.ordbog || {};
+    const idag = stat.idag;
+    const dato = n => { const d = new Date(idag + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() - n); return d.toISOString().slice(0, 10); };
+    const sum = n => { let s = 0; for (let i = 0; i < n; i++) s += dage[dato(i)] || 0; return s; };
+    const ialt = Object.values(dage).reduce((a, b) => a + b, 0);
+    const start = Object.keys(dage).sort()[0];
+    const r30 = []; for (let i = 29; i >= 0; i--) r30.push([dato(i), dage[dato(i)] || 0]);
+    const maks = Math.max(1, ...r30.map(x => x[1]));
+    const kort = d => new Date(d + "T12:00:00Z").toLocaleDateString("da-DK", { day: "numeric", month: "short" });
+    $("status").textContent = "Besøg på sønderjyskordbog.dk";
+    $("liste").innerHTML = `
+      <div class="kort">
+        <div><b>${fmt(dage[idag] || 0)}</b><span>i dag</span></div>
+        <div><b>${fmt(sum(7))}</b><span>sidste 7 dage</span></div>
+        <div><b>${fmt(sum(30))}</b><span>sidste 30 dage</span></div>
+        <div><b>${fmt(ialt)}</b><span>i alt${start ? " siden " + kort(start) : ""}</span></div>
+      </div>
+      <div class="graf"><h2>Sidste 30 dage</h2>
+        <div class="soejler">${r30.map(([d, n]) => `<div class="${d === idag ? "idag" : ""}" style="height:${Math.round(n / maks * 100)}%" data-t="${kort(d)}: ${fmt(n)}"></div>`).join("")}</div>
+        <div class="akse"><span>${kort(r30[0][0])}</span><span>i dag</span></div>
+      </div>
+      <p class="note">Et besøg tælles hver gang nogen åbner ordbogen. Der bruges ingen cookies, og der gemmes ingen oplysninger om de besøgende, kun et tal pr. dag. MojnBot har haft ${fmt(stat.mojnbot || 0)} besøg i alt.</p>`;
+  }
 
   const type = p => /^\[ORDBOG NYT\]/.test(p.bruger || "") ? "nyt" : (p.kilde === "ordbog" || /^\[ORDBOG\]/.test(p.bruger || "")) ? "ret" : "bot";
   const NAVN = { nyt: "Nyt ord", ret: "Rettelse", bot: "👎 MojnBot" };
@@ -87,6 +128,8 @@
         return;
       }
       poster = d.poster || [];
+      $("hvem").textContent = d.navn ? "· logget ind som " + d.navn : "";
+      try { const s = await (await fetch(WORKER + "/statistik", { headers: { "x-admin-kode": kode } })).json(); if (s.ok) stat = s; } catch (_) {}
       $("login").hidden = true; $("bar").hidden = false; $("faner").hidden = false;
       vis();
     } catch (e) {
@@ -99,6 +142,8 @@
     return poster.filter(p => type(p) !== "bot" && (f === "alle" || type(p) === f));
   }
   function vis() {
+    if (fane === "tal") return visTal();
+    $("kopierAlle").hidden = false;
     const u = udvalg();
     const antal = { nyt: 0, ret: 0, bot: 0 }; poster.forEach(p => antal[type(p)]++);
     $("nOrdbog").textContent = `(${antal.nyt + antal.ret})`; $("nBot").textContent = `(${antal.bot})`;
@@ -125,7 +170,7 @@
   }
   function logUd(nulstil = true) {
     kode = ""; try { sessionStorage.removeItem("forslag-kode"); } catch (_) {}
-    poster = []; $("liste").innerHTML = ""; $("bar").hidden = true; $("faner").hidden = true; $("login").hidden = false;
+    poster = []; stat = null; $("hvem").textContent = ""; $("liste").innerHTML = ""; $("bar").hidden = true; $("faner").hidden = true; $("login").hidden = false;
     if (nulstil) $("status").textContent = "";
   }
 
