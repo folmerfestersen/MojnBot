@@ -4556,12 +4556,12 @@
    "k": "sb",
    "e": "Hva ska vi ha tæ naer?",
    "d": "Hvad skal vi have til aftensmad?",
-   "s": "os23",
    "v": [
     "na'r",
     "narre",
     "nare"
-   ]
+   ],
+   "s": "os23"
   },
   "naj": {
    "k": "udbrud",
@@ -4919,8 +4919,7 @@
   "ræw": {
    "k": "sb",
    "e": "Æ ræw taw æ høøn.",
-   "d": "Ræven tog hønen.",
-   "v": []
+   "d": "Ræven tog hønen."
   },
   "røj": {
    "k": "adj",
@@ -5331,8 +5330,7 @@
   "stjaf": {
    "k": "sb",
    "e": "Han æ en stjaf.",
-   "d": "Han er et fjollehoved.",
-   "v": []
+   "d": "Han er et fjollehoved."
   },
   "sto": {
    "k": "vb",
@@ -6603,8 +6601,7 @@
   "poppe": {
    "k": "sb",
    "e": "Æ piich leche mæ æ poppe.",
-   "d": "Pigen leger med dukken.",
-   "v": []
+   "d": "Pigen leger med dukken."
   },
   "pussworm": {
    "k": "sb",
@@ -6989,20 +6986,20 @@
    "k": "sb",
    "e": "Æ ska ne tæ æ skuster mæ mi støwle.",
    "d": "Jeg skal ned til skomageren med mine støvler.",
-   "s": "os27",
    "v": [
     "skoste"
-   ]
+   ],
+   "s": "os27"
   },
   "buddike": {
    "k": "sb",
    "e": "Han hæ æ mellemmad i en buddike.",
    "d": "Han har madpakken i en madkasse.",
-   "s": "os27",
    "v": [
     "bojek",
     "bork"
-   ]
+   ],
+   "s": "os27"
   },
   "læddike": {
    "k": "sb",
@@ -7035,10 +7032,10 @@
    "k": "sb",
    "e": "Do æ en stjamp!",
    "d": "Du er et fjols!",
-   "s": "os7",
    "v": [
     "e stjamp"
    ],
+   "s": "os7",
    "eg": "Gråsten-egnen"
   },
   "gjaffet": {
@@ -7087,20 +7084,20 @@
    "k": "sb",
    "e": "Vi bache knæpnørre tæ juel.",
    "d": "Vi bager pebernødder til jul.",
-   "s": "os7",
    "v": [
     "knepnørre"
    ],
+   "s": "os7",
    "eg": "Gråsten-egnen"
   },
   "knæpkach": {
    "k": "sb",
    "e": "Knæpkach o ø telle?",
    "d": "Skal du have småkager?",
-   "s": "os7",
    "v": [
     "knæpkaach"
    ],
+   "s": "os7",
    "eg": "Gråsten-egnen"
   },
   "knæppesukker": {
@@ -7121,10 +7118,10 @@
    "k": "sb",
    "e": "Vi leche klabunius til det blew mørk.",
    "d": "Vi legede gemmeleg, til det blev mørkt.",
-   "s": "os7",
    "v": [
     "klabuni"
    ],
+   "s": "os7",
    "eg": "Gråsten-egnen"
   },
   "gååsaws": {
@@ -7179,10 +7176,10 @@
    "k": "sb",
    "e": "Vi vå tæ polte awden hos Birgit.",
    "d": "Vi var til polterabend hos Birgit.",
-   "s": "os7",
    "v": [
     "polte"
    ],
+   "s": "os7",
    "eg": "Gråsten-egnen"
   },
   "gæ ue a ena'n": {
@@ -7196,10 +7193,10 @@
    "k": "udtryk",
    "e": "Di snakke mæ ena'n.",
    "d": "De snakker med hinanden.",
-   "s": "os7",
    "v": [
     "mæ æ nan"
    ],
+   "s": "os7",
    "eg": "Gråsten-egnen"
   },
   "et vælp": {
@@ -7423,10 +7420,10 @@
    "k": "vb",
    "e": "Det howwer mæ it.",
    "d": "Det huer mig ikke.",
-   "s": "os8",
    "v": [
     "howwer"
-   ]
+   ],
+   "s": "os8"
   },
   "gist li": {
    "k": "udtryk",
@@ -7483,10 +7480,10 @@
    "k": "sb",
    "e": "Hurra for æ basse!",
    "d": "Hurra for kæmpeneget!",
-   "s": "os44",
    "v": [
     "fokk"
-   ]
+   ],
+   "s": "os44"
   },
   "høsthave": {
    "k": "sb",
@@ -7498,12 +7495,12 @@
    "k": "sb",
    "e": "Æ køe stæe i æ kostald.",
    "d": "Køerne står i kostalden.",
-   "s": "os23",
    "v": [
     "kræstald",
     "kobås",
     "kostold"
-   ]
+   ],
+   "s": "os23"
   },
   "krims": {
    "k": "sb",
@@ -7552,10 +7549,10 @@
    "k": "sb",
    "e": "Æ cykel stæe i æ høsken.",
    "d": "Cyklen står i skuret.",
-   "s": "os37",
    "v": [
     "hysken"
-   ]
+   ],
+   "s": "os37"
   },
   "vakkert": {
    "k": "adv",
@@ -7587,10 +7584,10 @@
    "k": "sb",
    "e": "Dæ ligge snie å æ mark.",
    "d": "Der ligger sne på marken.",
-   "s": "os40",
    "v": [
     "sni"
    ],
+   "s": "os40",
    "eg": "Als"
   },
   "slej": {
@@ -7800,10 +7797,10 @@
    "k": "sb",
    "e": "Bestefae lev å ovtæjt.",
    "d": "Bedstefar lever på aftægt.",
-   "s": "os40",
    "v": [
     "awtejt"
-   ]
+   ],
+   "s": "os40"
   },
   "jask": {
    "k": "sb",
@@ -7899,10 +7896,10 @@
    "k": "sb",
    "e": "Vi bytted stammeser i frikvarteret.",
    "d": "Vi byttede glansbilleder i frikvarteret.",
-   "s": "os36",
    "v": [
     "stammese"
-   ]
+   ],
+   "s": "os36"
   },
   "skrabalder": {
    "k": "sb",
@@ -8136,11 +8133,11 @@
   },
   "sajde": {
    "k": "sb",
+   "e": "Æ hæ væn ue å skæe sejde å æ græjsplæne.",
+   "d": "Jeg har været ude at skære græstørv på græsplænen.",
    "v": [
     "sejde"
-   ],
-   "e": "Æ hæ væn ue å skæe sejde å æ græjsplæne.",
-   "d": "Jeg har været ude at skære græstørv på græsplænen."
+   ]
   },
   "grajsplæn": {
    "k": "sb",
@@ -8154,10 +8151,10 @@
    "k": "udtryk",
    "e": "Hæ do moch i æ øjn? Æ soj jo nej!",
    "d": "Så hør dog efter! Jeg sagde jo nej!",
-   "s": "tvsyd",
    "v": [
     "hai do moch i æ øje"
-   ]
+   ],
+   "s": "tvsyd"
   },
   "hawlåch": {
    "k": "sb",
@@ -8184,10 +8181,10 @@
    "k": "vb",
    "e": "Do ska hils fra mæ.",
    "d": "Du skal hilse fra mig.",
-   "s": "os39",
    "v": [
     "jåls"
-   ]
+   ],
+   "s": "os39"
   },
   "kalgolåch": {
    "k": "sb",
@@ -8281,10 +8278,10 @@
    "k": "udtryk",
    "e": "Sikken køn knejt do hæ!",
    "d": "Sikke en pæn dreng, du har!",
-   "s": "os7",
    "v": [
     "sikken køn drææng"
    ],
+   "s": "os7",
    "eg": "Gråsten-egnen"
   },
   "kø'n stuue": {
@@ -8350,12 +8347,12 @@
    "k": "sb",
    "e": "Æ kat bor i æ udlænge.",
    "d": "Katten bor i udhusene.",
-   "s": "os7",
    "v": [
     "udlænger",
     "ulænge",
     "ujlænge"
    ],
+   "s": "os7",
    "eg": "Gråsten-egnen"
   },
   "straus": {
@@ -8391,41 +8388,41 @@
    ]
   },
   "kuun": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "te staajs": {
    "s": "ns"
   },
   "stauw": {
-   "s": "ns",
    "k": "sb",
    "v": [
     "støw"
-   ]
+   ],
+   "s": "ns"
   },
   "sluuch": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "roos": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "skavank": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "hiint": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "øøm": {
    "s": "ns"
   },
   "læpp": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "ellewild": {
    "s": "ns"
@@ -8443,27 +8440,27 @@
    "s": "ns"
   },
   "musch": {
-   "s": "ns",
    "k": "sb",
    "v": [
     "mune",
     "mussekat"
-   ]
+   ],
+   "s": "ns"
   },
   "tékél": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "karl": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "mærre": {
-   "s": "ns",
    "k": "sb",
    "v": [
     "mirre"
-   ]
+   ],
+   "s": "ns"
   },
   "døø": {
    "s": "ns"
@@ -8472,8 +8469,8 @@
    "s": "ns"
   },
   "mååch": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "driste": {
    "s": "ns"
@@ -8482,96 +8479,96 @@
    "s": "ns"
   },
   "aan": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "mulwarp": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "hinkepot": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "åljenn": {
-   "s": "ns",
    "v": [
     "alen"
-   ]
+   ],
+   "s": "ns"
   },
   "wæe": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "skye": {
-   "s": "ns",
    "k": "vb",
    "v": [
     "sküe"
-   ]
+   ],
+   "s": "ns"
   },
   "lille": {
    "s": "ns"
   },
   "sett": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "snoe": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "bie": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "røe sæ": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "føjelstang": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "minisée": {
    "s": "ns"
   },
   "gjissling": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "brøe": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "woorn": {
-   "s": "ns",
    "k": "sb",
    "v": [
     "horn"
-   ]
+   ],
+   "s": "ns"
   },
   "wier": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "fo'træærle": {
    "s": "ns"
   },
   "wuun": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "køks": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "læwenn": {
    "s": "ns"
   },
   "skomache": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "dje Far": {
    "s": "ns"
@@ -8580,56 +8577,56 @@
    "s": "ns"
   },
   "kooch": {
-   "s": "ns",
    "k": "vb",
    "v": [
     "kææch"
-   ]
+   ],
+   "s": "ns"
   },
   "kniuw": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "korre": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "haaw": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "dunnewedde!": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "murre": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "gå": {
-   "s": "ns",
    "k": "vb",
    "v": [
     "æ gæe"
-   ]
+   ],
+   "s": "ns"
   },
   "krittbar": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "sej": {
-   "s": "ns",
    "k": "vb",
    "v": [
     "si'"
-   ]
+   ],
+   "s": "ns"
   },
   "lærken": {
-   "s": "ns",
    "k": "sb",
    "v": [
     "teller"
-   ]
+   ],
+   "s": "ns"
   },
   "pjadde": {
    "s": "ns"
@@ -8644,19 +8641,19 @@
    "s": "ns"
   },
   "bruj": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "kinken": {
-   "s": "ns",
    "k": "sb",
    "v": [
     "juulman"
-   ]
+   ],
+   "s": "ns"
   },
   "rikk": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "no'": {
    "s": "ns"
@@ -8671,119 +8668,119 @@
    "s": "ns"
   },
   "løøf": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "hyllbæ'": {
-   "s": "ns",
    "k": "sb",
    "v": [
     "hüllbæ'"
-   ]
+   ],
+   "s": "ns"
   },
   "torre": {
-   "s": "ns",
    "k": "sb",
    "v": [
     "tør"
-   ]
+   ],
+   "s": "ns"
   },
   "tebaach": {
    "s": "ns"
   },
   "få": {
-   "s": "ns",
    "k": "vb",
    "v": [
     "æ fæe"
-   ]
+   ],
+   "s": "ns"
   },
   "erre": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "somsin": {
-   "s": "ns",
    "v": [
     "somti'"
-   ]
+   ],
+   "s": "ns"
   },
   "kryyf": {
-   "s": "ns",
    "k": "vb",
    "v": [
     "krüüf"
-   ]
+   ],
+   "s": "ns"
   },
   "kjærnmælk": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "særk": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "det hauwe mæ iit": {
    "s": "ns"
   },
   "achehøøn": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "ko": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "minsanten": {
    "s": "ns"
   },
   "naas": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "ham": {
-   "s": "ns",
    "k": "sb",
    "v": [
     "ham!"
-   ]
+   ],
+   "s": "ns"
   },
   "spiiskamme": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "sleechen": {
    "s": "ns"
   },
   "driuw": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "jaame": {
    "s": "ns"
   },
   "blaaj": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "schau": {
-   "s": "ns",
    "k": "sb",
    "v": [
     "sjøw",
     "sjaw"
-   ]
+   ],
+   "s": "ns"
   },
   "busserundt": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "wammel": {
    "s": "ns"
   },
   "fachte": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "mée": {
    "s": "ns"
@@ -8801,113 +8798,113 @@
    "s": "ns"
   },
   "dus": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "bukkeneje": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "maik": {
-   "s": "ns",
    "k": "sb",
    "v": [
     "ma'ik"
-   ]
+   ],
+   "s": "ns"
   },
   "smarre/Smaer": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "baache": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "filehankat": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "løch": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "stjynk": {
-   "s": "ns",
    "k": "vb",
    "v": [
     "stjünk"
-   ]
+   ],
+   "s": "ns"
   },
   "splejs": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "klapninge": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "stue": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "slåentwoorn": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "fidus": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "preech": {
-   "s": "ns",
    "k": "vb",
    "v": [
     "peech"
-   ]
+   ],
+   "s": "ns"
   },
   "bøssning": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "fajtong": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "misundle": {
    "s": "ns"
   },
   "aslaw": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "flæsk": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "smirre": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "kniffen": {
-   "s": "ns",
    "v": [
     "kneffen"
-   ]
+   ],
+   "s": "ns"
   },
   "ditten o' datten": {
    "s": "ns"
   },
   "treben": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "gaff": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "winnebænk": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "wringle": {
    "s": "ns"
@@ -8916,49 +8913,49 @@
    "s": "ns"
   },
   "krynkle": {
-   "s": "ns",
    "v": [
     "krünkle"
-   ]
+   ],
+   "s": "ns"
   },
   "traw": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "katt": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "kwiirk": {
-   "s": "ns",
    "k": "vb",
    "v": [
     "kværk"
-   ]
+   ],
+   "s": "ns"
   },
   "griim": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "lidann": {
-   "s": "ns",
    "v": [
     "lichdan"
-   ]
+   ],
+   "s": "ns"
   },
   "handtø'": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "skjæv": {
    "s": "ns"
   },
   "dykk": {
-   "s": "ns",
    "k": "vb",
    "v": [
     "dükk"
-   ]
+   ],
+   "s": "ns"
   },
   "faasten": {
    "s": "ns"
@@ -8967,94 +8964,94 @@
    "s": "ns"
   },
   "solbæ'": {
-   "s": "ns",
    "k": "sb",
    "v": [
     "sålbæ"
-   ]
+   ],
+   "s": "ns"
   },
   "want": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "liich": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "åll Daw": {
    "s": "ns"
   },
   "dask": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "knupp": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "snooch": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "risthaande": {
    "s": "ns"
   },
   "føøn": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "latt": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "bloster": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "pukkel": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "drøj": {
    "s": "ns"
   },
   "taaf": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "snupduk": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "holk": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "sjapp": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "rist": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "tarregrøe": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "row": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "liich-ue": {
    "s": "ns"
   },
   "roe": {
-   "s": "ns",
    "k": "sb",
    "v": [
     "roj"
-   ]
+   ],
+   "s": "ns"
   },
   "fatte": {
    "s": "ns"
@@ -9063,91 +9060,91 @@
    "s": "ns"
   },
   "hejse": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "ærchen sæ": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "e-lidde-widde": {
    "s": "ns"
   },
   "bennek a'": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "téblumme": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "kæe": {
-   "s": "ns",
    "k": "sb",
    "v": [
     "halskæe"
-   ]
+   ],
+   "s": "ns"
   },
   "bråål": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "stamm": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "naue": {
    "s": "ns"
   },
   "rysselt": {
-   "s": "ns",
    "v": [
     "grule",
     "rüsselt"
-   ]
+   ],
+   "s": "ns"
   },
   "listle": {
    "s": "ns"
   },
   "wiint": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "nok": {
    "s": "ns"
   },
   "slubbert": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "spetakkel": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "kissbæ'": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "lojle": {
    "s": "ns"
   },
   "échern": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "bachedde": {
    "s": "ns"
   },
   "sjatt": {
-   "s": "ns",
    "k": "sb",
    "v": [
     "slatt"
-   ]
+   ],
+   "s": "ns"
   },
   "fawl": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "grauw": {
    "s": "ns"
@@ -9156,228 +9153,228 @@
    "s": "ns"
   },
   "krå": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "fo'slaw": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "pismye": {
-   "s": "ns",
    "k": "sb",
    "v": [
     "pismüe"
-   ]
+   ],
+   "s": "ns"
   },
   "mulwrympel": {
-   "s": "ns",
    "k": "sb",
    "v": [
     "mulwrümpel"
-   ]
+   ],
+   "s": "ns"
   },
   "twii": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "klése": {
    "s": "ns"
   },
   "tissel": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "plauw": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "snaps": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "nysgiere": {
-   "s": "ns",
    "v": [
     "nüsgiere"
-   ]
+   ],
+   "s": "ns"
   },
   "nejsvis": {
-   "s": "ns",
    "v": [
     "najsvis"
-   ]
+   ],
+   "s": "ns"
   },
   "slump": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "elliuwell": {
    "s": "ns"
   },
   "knast": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "hjaart": {
-   "s": "ns",
    "k": "sb",
    "v": [
     "hjæært"
-   ]
+   ],
+   "s": "ns"
   },
   "buddeliuw": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "skipper": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "løjt": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "dyyf": {
-   "s": "ns",
    "v": [
     "düüf"
-   ]
+   ],
+   "s": "ns"
   },
   "søøn": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "glaaj": {
    "s": "ns"
   },
   "winne": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "kachel": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "nære": {
    "s": "ns"
   },
   "brææch": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "wild'": {
-   "s": "ns",
    "k": "vb",
    "v": [
     "æ well"
-   ]
+   ],
+   "s": "ns"
   },
   "geliks": {
    "s": "ns"
   },
   "fo'sløchen": {
-   "s": "ns",
    "v": [
     "fo'slucht"
-   ]
+   ],
+   "s": "ns"
   },
   "tøw'": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "en hyppet skefuld": {
-   "s": "ns",
    "v": [
     "en hüppet skefuld"
-   ]
+   ],
+   "s": "ns"
   },
   "tussle": {
    "s": "ns"
   },
   "jumbe": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "lich'": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "frej fo' mæ!": {
    "s": "ns"
   },
   "lummer": {
-   "s": "ns",
    "v": [
     "lumme"
-   ]
+   ],
+   "s": "ns"
   },
   "poot": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "mørng": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "boost": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "sprychel": {
-   "s": "ns",
    "v": [
     "sprøj",
     "sprüchel"
-   ]
+   ],
+   "s": "ns"
   },
   "renngaff": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "woot": {
-   "s": "ns",
    "k": "sb",
    "v": [
     "oot"
-   ]
+   ],
+   "s": "ns"
   },
   "awt": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "bassel": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "det jenn mè det andt": {
    "s": "ns"
   },
   "lyssen": {
-   "s": "ns",
    "k": "sb",
    "v": [
     "lüssen"
-   ]
+   ],
+   "s": "ns"
   },
   "swejn": {
    "s": "ns"
   },
   "liichtwoorn": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "wunne": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "høøch": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "kabuff": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "morn'al": {
    "s": "ns"
@@ -9386,142 +9383,142 @@
    "s": "ns"
   },
   "lej": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "pakkenellkene": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "slauw": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "besøch": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "sweenk": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "skubb": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "kallekut": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "linne": {
    "s": "ns"
   },
   "lorbass": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "summefawl": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "raachels": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "gild": {
    "s": "ns"
   },
   "edde": {
-   "s": "ns",
    "v": [
     "ette"
-   ]
+   ],
+   "s": "ns"
   },
   "wow": {
-   "s": "ns",
    "k": "vb",
    "v": [
     "vow"
-   ]
+   ],
+   "s": "ns"
   },
   "sol": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "græsle": {
    "s": "ns"
   },
   "tååch": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "graan": {
-   "s": "ns",
    "k": "sb",
    "v": [
     "et lille Graan"
-   ]
+   ],
+   "s": "ns"
   },
   "omsinds": {
    "s": "ns"
   },
   "trollblumme": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "tammes-i-e-Gjæe": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "kwoorn": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "mett": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "fikkduk": {
-   "s": "ns",
    "k": "sb",
    "v": [
     "snuppduk"
-   ]
+   ],
+   "s": "ns"
   },
   "laaw-Vand": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "stol": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "knæpp": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "anstalde": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "gryy": {
-   "s": "ns",
    "k": "sb",
    "v": [
     "grüü"
-   ]
+   ],
+   "s": "ns"
   },
   "minneskensbørn": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "uldgrejs": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "muk": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "re'le": {
    "s": "ns"
@@ -9530,58 +9527,58 @@
    "s": "ns"
   },
   "gnii": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "kluns": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "hammel up mè": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "farre": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "liich-te": {
    "s": "ns"
   },
   "laachen": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "gooj": {
    "s": "ns"
   },
   "hansbæ'": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "klaer": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "pind": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "tovand": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "fe'e": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "klaaw": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "høkk": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "bléch": {
    "s": "ns"
@@ -9591,73 +9588,73 @@
    "s": "ns"
   },
   "saerl": {
-   "s": "ns",
    "k": "sb",
    "v": [
     "sajl"
-   ]
+   ],
+   "s": "ns"
   },
   "bedue": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "seje": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "diich": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "fo'gafft": {
    "s": "ns"
   },
   "liim": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "ruer": {
-   "s": "ns",
    "k": "sb",
    "v": [
     "(Pl.) Rurre"
-   ]
+   ],
+   "s": "ns"
   },
   "siifjell": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "buul": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "purrswår": {
-   "s": "ns",
    "k": "sb",
    "v": [
     "puuwår"
-   ]
+   ],
+   "s": "ns"
   },
   "padde": {
-   "s": "ns",
    "k": "sb",
    "v": [
     "pajje"
-   ]
+   ],
+   "s": "ns"
   },
   "drææfe": {
    "s": "ns"
   },
   "bej": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "joo": {
    "s": "ns"
   },
   "gnask": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "flauw": {
    "s": "ns"
@@ -9666,287 +9663,287 @@
    "s": "ns"
   },
   "sluk": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "flø'e": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "nell'": {
    "s": "ns"
   },
   "snakk": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "gås": {
-   "s": "ns",
    "k": "sb",
    "v": [
     "gjiss"
-   ]
+   ],
+   "s": "ns"
   },
   "fejt": {
    "s": "ns"
   },
   "skøe": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "bund": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "klooch": {
    "s": "ns"
   },
   "kro": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "laaj": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "høwl": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "kyys": {
-   "s": "ns",
    "k": "vb",
    "v": [
     "küüs"
-   ]
+   ],
+   "s": "ns"
   },
   "haaus": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "tyffle": {
-   "s": "ns",
    "k": "sb",
    "v": [
     "tüffle"
-   ]
+   ],
+   "s": "ns"
   },
   "kaninken": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "buun": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "kejtuss": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "trempel": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "gebuusdau": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "bævl å": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "lossen": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "pell": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "mell'ma'": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "reen": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "jiuwe": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "sløøjf": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "tedåde": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "dychde": {
-   "s": "ns",
    "v": [
     "düchde",
     "døchde"
-   ]
+   ],
+   "s": "ns"
   },
   "balstyrig": {
    "s": "ns"
   },
   "wrii": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "haaj": {
    "s": "ns"
   },
   "sååI": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "klummere": {
    "s": "ns"
   },
   "sichtebrø'": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "louw": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "sæchel": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "satt": {
    "s": "ns"
   },
   "fjell": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "wajsværk": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "hyttfa'": {
-   "s": "ns",
    "k": "sb",
    "v": [
     "hüttfa'"
-   ]
+   ],
+   "s": "ns"
   },
   "ask": {
-   "s": "ns",
    "k": "sb",
    "v": [
     "ææsk"
-   ]
+   ],
+   "s": "ns"
   },
   "muule": {
    "s": "ns"
   },
   "hedewich": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "plukkfisk": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "æ tyss": {
-   "s": "ns",
    "k": "sb",
    "v": [
     "æ tüss",
     "æ tøss"
-   ]
+   ],
+   "s": "ns"
   },
   "rutt": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "rummelpott": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "sluub": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "jels": {
-   "s": "ns",
    "k": "vb",
    "v": [
     "helsen"
-   ]
+   ],
+   "s": "ns"
   },
   "stanton": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "fåe-hooj": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "pjaskvoe": {
    "s": "ns"
   },
   "øøf": {
-   "s": "ns",
    "k": "vb",
    "v": [
     "rååf"
-   ]
+   ],
+   "s": "ns"
   },
   "gjeern": {
    "s": "ns"
   },
   "pisk": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "minnesk": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "røjt": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "bej(t)": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "øwe": {
    "s": "ns"
   },
   "biffer": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "hææw": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "effen-ueffen": {
    "s": "ns"
   },
   "fais": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "synda'": {
-   "s": "ns",
    "k": "sb",
    "v": [
     "sünda'"
-   ]
+   ],
+   "s": "ns"
   },
   "lapps": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "sjofel": {
    "s": "ns"
@@ -9961,54 +9958,54 @@
    "s": "ns"
   },
   "bèche": {
-   "s": "ns",
    "k": "sb",
    "v": [
     "bæche"
-   ]
+   ],
+   "s": "ns"
   },
   "ti'": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "feichling": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "eeld": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "malle": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "repp": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "hjøørn": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "ruske": {
    "s": "ns"
   },
   "wipp": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "bliuw": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "raaj": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "skaaf sæ": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "røøchet": {
    "s": "ns"
@@ -10017,73 +10014,73 @@
    "s": "ns"
   },
   "strew": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "barn": {
-   "s": "ns",
    "k": "sb",
    "v": [
     "pl: Børn"
-   ]
+   ],
+   "s": "ns"
   },
   "fo'drawn": {
    "s": "ns"
   },
   "søll": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "merrelaw": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "siuwe": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "balstol": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "høøst": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "gnist": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "gasse": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "hakkels": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "talle": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "snadde": {
    "s": "ns"
   },
   "fi'kløve": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "græuwe": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "wingelben": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "bakhus": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "fo'fippet": {
    "s": "ns"
@@ -10092,80 +10089,80 @@
    "s": "ns"
   },
   "damm": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "knyst (Brændvinsknyst)": {
-   "s": "ns",
    "k": "sb",
    "v": [
     "knüst (Brændvinsknüst)"
-   ]
+   ],
+   "s": "ns"
   },
   "schaule": {
-   "s": "ns",
    "v": [
     "sjaule"
-   ]
+   ],
+   "s": "ns"
   },
   "smej": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "bésk": {
    "s": "ns"
   },
   "lipp": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "nuchel": {
-   "s": "ns",
    "k": "sb",
    "v": [
     "nols"
-   ]
+   ],
+   "s": "ns"
   },
   "øchenavn": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "strøjf": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "kjæerst": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "alle": {
    "s": "ns"
   },
   "kumm": {
-   "s": "ns",
    "k": "vb",
    "v": [
     "komm"
-   ]
+   ],
+   "s": "ns"
   },
   "nar": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "flachemuus": {
-   "s": "ns",
-   "k": "sb"
+   "k": "sb",
+   "s": "ns"
   },
   "klytkene": {
-   "s": "ns",
    "k": "sb",
    "v": [
     "klütkene"
-   ]
+   ],
+   "s": "ns"
   },
   "fakkelout": {
-   "s": "ns",
-   "k": "vb"
+   "k": "vb",
+   "s": "ns"
   },
   "skrøfle": {
    "s": "ns"
