@@ -68,7 +68,8 @@
 </header>
 <main>
   <form id="login">
-    <p>Skriv din adgangskode.</p>
+    <p>Log ind med dit navn og din adgangskode.</p>
+    <input type="text" id="navn" autocomplete="username" placeholder="Navn, fx Tobias" required>
     <input type="password" id="kode" autocomplete="current-password" placeholder="Adgangskode" required>
     <button type="submit" class="gul">Log ind</button>
   </form>
@@ -79,8 +80,9 @@
   const WORKER = "https://mojnbot.folmerfestersen.workers.dev";
   const $ = id => document.getElementById(id);
   const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  let kode = "";
-  try { kode = sessionStorage.getItem("forslag-kode") || ""; } catch (_) {}
+  let kode = "", navn = "";
+  try { kode = sessionStorage.getItem("forslag-kode") || ""; navn = sessionStorage.getItem("forslag-navn") || ""; } catch (_) {}
+  const norm = s => String(s || "").trim().toLowerCase();
   let poster = [];
   let fane = "ordbog";
   let stat = null;
@@ -127,6 +129,7 @@
         if (d.grund === "forkert-kode") logUd(false);
         return;
       }
+      if (navn && d.navn && norm(d.navn) !== norm(navn)) { $("status").textContent = "Navn og adgangskode passer ikke sammen."; logUd(false); return; }
       poster = d.poster || [];
       $("hvem").textContent = d.navn ? "· logget ind som " + d.navn : "";
       try { const s = await (await fetch(WORKER + "/statistik", { headers: { "x-admin-kode": kode } })).json(); if (s.ok) stat = s; } catch (_) {}
@@ -169,7 +172,7 @@
     catch (_) { prompt("Kopiér teksten:", tekst); }
   }
   function logUd(nulstil = true) {
-    kode = ""; try { sessionStorage.removeItem("forslag-kode"); } catch (_) {}
+    kode = ""; navn = ""; try { sessionStorage.removeItem("forslag-kode"); sessionStorage.removeItem("forslag-navn"); } catch (_) {}
     poster = []; stat = null; $("hvem").textContent = ""; $("liste").innerHTML = ""; $("bar").hidden = true; $("faner").hidden = true; $("login").hidden = false;
     if (nulstil) $("status").textContent = "";
   }
@@ -177,7 +180,8 @@
   $("login").addEventListener("submit", e => {
     e.preventDefault();
     kode = $("kode").value.trim();
-    try { sessionStorage.setItem("forslag-kode", kode); } catch (_) {}
+    navn = $("navn").value.trim();
+    try { sessionStorage.setItem("forslag-kode", kode); sessionStorage.setItem("forslag-navn", navn); } catch (_) {}
     hent();
   });
   $("filter").addEventListener("change", vis);
