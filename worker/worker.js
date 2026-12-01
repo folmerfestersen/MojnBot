@@ -19,6 +19,8 @@ const MODELLER = [
 // Kun disse sider må bruge workeren fra en browser
 const TILLADTE_ORIGINS = [
   "https://folmerfestersen.github.io",
+  "https://xn--snderjyskordbog-5tb.dk",     // sønderjyskordbog.dk
+  "https://www.xn--snderjyskordbog-5tb.dk",
   "http://localhost:8000",
   "http://127.0.0.1:8000"
 ];

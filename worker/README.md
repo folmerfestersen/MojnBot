@@ -40,7 +40,7 @@ Bruger skriver
             └─ ellers / ved fejl → regelmotorens svar (fallback)
 ```
 
-Workeren accepterer kun kald fra folmerfestersen.github.io og localhost
+Workeren accepterer kun kald fra folmerfestersen.github.io, sønderjyskordbog.dk og localhost
 (`TILLADTE_ORIGINS` øverst i `worker.js`). Model, svarlængde og stavereglerne
 til modellen kan også rettes øverst i filen.
 
