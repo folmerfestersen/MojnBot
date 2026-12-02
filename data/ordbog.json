@@ -1588,12 +1588,13 @@
   "ynkelig": "ynkle",
   "bold": "bul",
   "deres": "dert",
-  "hver": "væt",
+  "hver": "væ",
   "kælder": "kælle",
   "røvhul": "rævgaf",
   "snabel-a": "snafel-a",
   "stryge": "stryche",
-  "vores": "vort"
+  "vores": "vort",
+  "hvert": "væt"
  },
  "gloser": {
   "mojn": "hej (og farvel: mojn mojn). Sønderjyllands vigtigste ord.",
@@ -3215,7 +3216,8 @@
   "stryche": "stryge",
   "tachentig": "firs, 80 (gammelt tal, påvirket af tysk)",
   "vort": "vores (bruges også foran fælleskøn og flertal)",
-  "væt": "1) været 2) hver, hvert (væt gang = hver gang)"
+  "væt": "1) været 2) hvert (intetkøn af væ = hver: væt gang = hver gang)",
+  "væ": "hver (fælleskøn); intetkøn: væt"
  },
  "detaljer": {
   "a": {
@@ -13412,6 +13414,9 @@
    "e": "vort børn",
    "d": "vores børn",
    "s": "ku-monka"
+  },
+  "væ": {
+   "k": "pron"
   }
  },
  "kilder": {
