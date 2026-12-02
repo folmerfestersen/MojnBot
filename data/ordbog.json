@@ -207,8 +207,8 @@
   "læser": "løjse",
   "læse": "løjs",
   "læst": "løjst",
-  "skriver": "skrywe",
-  "skrive": "skryw",
+  "skriver": "skriwe",
+  "skrive": "skriw",
   "skrev": "skrøw",
   "skrevet": "skræwn",
   "arbejder": "arbe",
@@ -591,7 +591,7 @@
   "avis": "blaj",
   "bog": "boch",
   "bøger": "bøche",
-  "brev": "breww",
+  "brev": "brew",
   "billede": "beld",
   "billeder": "belde",
   "penge": "peeng",
@@ -758,8 +758,8 @@
   "regner": "rejne",
   "regne": "rejn",
   "regnede": "rejnet",
-  "bære": "bær",
-  "bærer": "bære",
+  "bære": "bææ'",
+  "bærer": "bæe",
   "bar": "bår",
   "motorvej": "motorvej",
   "motorvejen": "æ motorvej",
@@ -1651,7 +1651,7 @@
   "soj": "sagde",
   "køf": "købe (køjt = købt)",
   "løjs": "læs / læse",
-  "skryw": "skrive",
+  "skriw": "skrive",
   "tebach": "tilbage",
   "øwer": "over",
   "awten": "aften",
@@ -3153,7 +3153,45 @@
   "wøøch": "væge",
   "wunndann": "hvordan",
   "ynkle": "ynkelig",
-  "yy": "øje – øjne (flertal: : øjn)"
+  "yy": "øje – øjne (flertal: : øjn)",
+  "foråe": "forår",
+  "foræller": "forældre",
+  "forstæe": "forstår",
+  "blew": "blev",
+  "bleent": "blyant",
+  "blyw": "blive",
+  "boe": "bor, bord",
+  "boej": "boede, boet",
+  "bows": "bukser",
+  "brew": "brev",
+  "brille": "briller",
+  "bruch": "bruge",
+  "bruche": "bruger",
+  "brucht": "brugt",
+  "bruen": "brun",
+  "brystnål": "broche",
+  "buend": "landmand, bonde",
+  "butteliv": "mave",
+  "bæest": "bedst, bedste",
+  "bææ'": "bære",
+  "bæe": "bærer",
+  "bøche": "bøger",
+  "baajværels": "badeværelse",
+  "bår": "bar",
+  "dau": "dage",
+  "dochte": "læge, doktor",
+  "drik": "drikke",
+  "drikke": "drikker",
+  "dye": "dyr",
+  "dyet": "dyrt",
+  "dæ it å gøje": "det er der ikke noget at gøre ved.",
+  "dø": "død",
+  "døe": "dør",
+  "elle": "eller, elleve",
+  "elsk": "elske",
+  "elske": "elsker",
+  "enne": "ingen",
+  "enno": "endnu"
  },
  "detaljer": {
   "a": {
@@ -3313,7 +3351,10 @@
   "bleent": {
    "k": "sb",
    "e": "Hæ do en bleent?",
-   "d": "Har du en blyant?"
+   "d": "Har du en blyant?",
+   "v": [
+    "blyant"
+   ]
   },
   "blew": {
    "k": "vb",
@@ -3394,7 +3435,7 @@
    "e": "Han æ fra Brauer.",
    "d": "Han er fra Broager."
   },
-  "breww": {
+  "brew": {
    "k": "sb",
    "e": "Æ fek et breww fra æ kommun.",
    "d": "Jeg fik et brev fra kommunen."
@@ -3494,7 +3535,7 @@
     "småkache"
    ]
   },
-  "bær": {
+  "bææ'": {
    "k": "vb",
    "e": "Ka do hjælp mæ å bær æ sofa?",
    "d": "Kan du hjælpe mig med at bære sofaen?",
@@ -3502,7 +3543,7 @@
     "bæe"
    ]
   },
-  "bære": {
+  "bæe": {
    "k": "vb",
    "e": "Han bære æ kåe ue i æ kalgo.",
    "d": "Han bærer trillebøren ud i haven."
@@ -3542,7 +3583,10 @@
   "dau": {
    "k": "sb",
    "e": "Det taw nau dau.",
-   "d": "Det tog nogle dage."
+   "d": "Det tog nogle dage.",
+   "v": [
+    "daw"
+   ]
   },
   "dave": {
    "k": "sb",
@@ -3626,7 +3670,10 @@
   "dyet": {
    "k": "adj",
    "e": "Det æ dyet å køe tæ Kjøffenhaun.",
-   "d": "Det er dyrt at køre til København."
+   "d": "Det er dyrt at køre til København.",
+   "v": [
+    "dyyt"
+   ]
   },
   "dæ": {
    "k": "pron",
@@ -6066,20 +6113,20 @@
    "e": "Æ piche skranne a grin.",
    "d": "Pigerne griner højt."
   },
-  "skryw": {
+  "skriw": {
    "k": "vb",
-   "e": "Ka do skryw synnejysk?",
+   "e": "Ka do skriw synnejysk?",
    "d": "Kan du skrive sønderjysk?",
    "v": [
-    "skriw"
+    "skryw"
    ]
   },
-  "skrywe": {
+  "skriwe": {
    "k": "vb",
-   "e": "Han skrywe et breww.",
+   "e": "Han skriwe et breww.",
    "d": "Han skriver et brev.",
    "v": [
-    "skriwe"
+    "skrywe"
    ]
   },
   "skræwn": {
