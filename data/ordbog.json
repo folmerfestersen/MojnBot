@@ -1585,7 +1585,15 @@
   "vitrine": "prålskaff",
   "voksen": "vausen",
   "vrøvlhoved": "pjatt",
-  "ynkelig": "ynkle"
+  "ynkelig": "ynkle",
+  "bold": "bul",
+  "deres": "dert",
+  "hver": "væt",
+  "kælder": "kælle",
+  "røvhul": "rævgaf",
+  "snabel-a": "snafel-a",
+  "stryge": "stryche",
+  "vores": "vort"
  },
  "gloser": {
   "mojn": "hej (og farvel: mojn mojn). Sønderjyllands vigtigste ord.",
@@ -3191,7 +3199,22 @@
   "elsk": "elske",
   "elske": "elsker",
   "enne": "ingen",
-  "enno": "endnu"
+  "enno": "endnu",
+  "bul": "bold",
+  "dert": "deres (bruges også foran fælleskøn og flertal)",
+  "føftig": "halvtreds, 50 (gammelt tal, påvirket af tysk)",
+  "forgi": "tilgive (af tysk vergeben)",
+  "gebet": "bøn (af tysk Gebet)",
+  "gebot": "bud (af tysk Gebot)",
+  "kælle": "kælder",
+  "negentig": "halvfems, 90 (gammelt tal, påvirket af tysk)",
+  "rævgaf": "røvhul (skældsord)",
+  "snafel-a": "snabel-a, @ (de ældres ord; unge siger snabel-a)",
+  "søstig": "tres, 60 (gammelt tal, påvirket af tysk)",
+  "søventig": "halvfjerds, 70 (gammelt tal, påvirket af tysk)",
+  "stryche": "stryge",
+  "tachentig": "firs, 80 (gammelt tal, påvirket af tysk)",
+  "vort": "vores (bruges også foran fælleskøn og flertal)"
  },
  "detaljer": {
   "a": {
@@ -4507,7 +4530,10 @@
   "hvonne": {
    "k": "adv",
    "e": "Hvonne kommer do?",
-   "d": "Hvornår kommer du?"
+   "d": "Hvornår kommer du?",
+   "v": [
+    "vonæ"
+   ]
   },
   "hæ": {
    "k": "vb",
@@ -6871,7 +6897,10 @@
   "vonsde": {
    "k": "sb",
    "e": "Å vonsde ska vi tæ Tynne.",
-   "d": "På onsdag skal vi til Tønder."
+   "d": "På onsdag skal vi til Tønder.",
+   "v": [
+    "wonsde"
+   ]
   },
   "vregle": {
    "k": "vb",
@@ -13295,6 +13324,93 @@
     "pl.: æwn"
    ],
    "s": "ns"
+  },
+  "bul": {
+   "k": "sb",
+   "e": "Æ grif æ bul.",
+   "d": "Jeg griber bolden.",
+   "s": "ku-monka"
+  },
+  "dert": {
+   "k": "pron",
+   "e": "dert mobiltelefon",
+   "d": "deres mobiltelefon",
+   "s": "ku-monka"
+  },
+  "føftig": {
+   "k": "talord",
+   "s": "trap-toender",
+   "eg": "Tønder"
+  },
+  "forgi": {
+   "k": "vb",
+   "v": [
+    "forgive"
+   ],
+   "s": "trap-toender",
+   "eg": "Tønder"
+  },
+  "gebet": {
+   "k": "sb",
+   "s": "trap-toender",
+   "eg": "Tønder"
+  },
+  "gebot": {
+   "k": "sb",
+   "s": "trap-toender",
+   "eg": "Tønder"
+  },
+  "kælle": {
+   "k": "sb",
+   "v": [
+    "kjoljer"
+   ],
+   "s": "au-varnaes"
+  },
+  "negentig": {
+   "k": "talord",
+   "s": "trap-toender",
+   "eg": "Tønder"
+  },
+  "rævgaf": {
+   "k": "sb",
+   "e": "Dit stoe rævgaf!",
+   "d": "Dit store røvhul!",
+   "s": "ku-monka"
+  },
+  "snafel-a": {
+   "k": "sb",
+   "s": "ku-monka"
+  },
+  "søstig": {
+   "k": "talord",
+   "s": "trap-toender",
+   "eg": "Tønder"
+  },
+  "søventig": {
+   "k": "talord",
+   "s": "trap-toender",
+   "eg": "Tønder"
+  },
+  "stryche": {
+   "k": "vb",
+   "e": "Æ stryche æ baus.",
+   "d": "Jeg stryger bukserne.",
+   "v": [
+    "strych"
+   ],
+   "s": "ku-monka"
+  },
+  "tachentig": {
+   "k": "talord",
+   "s": "trap-toender",
+   "eg": "Tønder"
+  },
+  "vort": {
+   "k": "pron",
+   "e": "vort børn",
+   "d": "vores børn",
+   "s": "ku-monka"
   }
  },
  "kilder": {
@@ -13357,6 +13473,18 @@
   "ns": {
    "t": "Gertrud Nordmann-Stabenow: 1000 Wörter Plattdänisch / 1000 ord sønderjysk sammenlignet med plattysk, højtysk og rigsdansk (Husum Druck- und Verlagsgesellschaft, 1994). Brugt med tilladelse fra forlaget.",
    "u": ""
+  },
+  "au-varnaes": {
+   "t": "Dialekttræk fra Varnæs, dialektprøver fra Peter Skautrup Centret, Aarhus Universitet",
+   "u": "https://jysk.au.dk/samlinger/baandsamling/dialektproever/dialekttraekfravarnaes"
+  },
+  "ku-monka": {
+   "t": "Malene Monka: Sønderjysk udtale og bøjning gennem tre generationer, Center for Dialektforskning, Københavns Universitet (2024)",
+   "u": "https://dialekt.ku.dk/maanedens_emne/soenderjysk-udtale-og-boejning-gennem-tre-generationer/"
+  },
+  "trap-toender": {
+   "t": "Dialekt i Tønder Kommune, Trap Danmark (lex.dk)",
+   "u": "https://trap.lex.dk/Dialekt_i_T%C3%B8nder_Kommune"
   }
  }
 }
