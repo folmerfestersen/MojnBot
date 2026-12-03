@@ -2661,7 +2661,7 @@
   "møe": "1) møde, møder 2) mør",
   "fakkelout": "at drive rundt (usikker betydning)",
   "skrøfle": "skrøbelig",
-  "bøøn": "bønne",
+  "bøøn": "1) bønne (også bønn) 2) børn, flertal af baarn",
   "brætt": "bræt, brædder (flertal: brædde)",
   "dunnehamme": "dunhammer",
   "føjelstykk": "gulvklud",
@@ -3195,7 +3195,7 @@
   "dyet": "dyrt",
   "dæ it å gøje": "det er der ikke noget at gøre ved.",
   "dø": "død",
-  "døe": "dør",
+  "døe": "1) dør 2) død",
   "elle": "eller, elleve",
   "elsk": "elske",
   "elske": "elsker",
@@ -3530,7 +3530,76 @@
   "wenner": "venner",
   "wiet": "hvidt",
   "wis": "hvis",
-  "wonskæen": "grim"
+  "wonskæen": "grim",
+  "agork": "agurk (flertal: agorke)",
+  "albu": "albue (flertal: abue)",
+  "an": "and (flertal: æne)",
+  "awfål'": "affald",
+  "awfålsspan'": "skraldespand",
+  "baajdragt": "badedragt",
+  "baajka": "badekar",
+  "baajmantel": "badekåbe (flertal: baajmantle)",
+  "baanegåe": "banegård (flertal: baanegåår)",
+  "baarn": "barn (flertal: bøøn)",
+  "bachå": "bag, bag på",
+  "bachekuen": "bagerkone (flertal: bachekunne)",
+  "båe": "båd (flertal: bååe)",
+  "bæe'poos": "bærepose",
+  "bæve": "bæver",
+  "bagasjerum": "bagagerum",
+  "bak": "bakke (flertal: bakke)",
+  "ballong": "ballon (flertal: ballonge)",
+  "bams": "bamse",
+  "banvuun": "barnevogn (flertal: banvuunn')",
+  "beldboch": "billedbog (flertal: beldbøche)",
+  "bensin": "benzin",
+  "bensinpump": "benzinpumpe",
+  "bestefar": "bedstefar, farfar, morfar",
+  "bi": "bi (flertal: bie)",
+  "biilløjt": "billygte (flertal: biilløjte)",
+  "biilvask": "bilvask",
+  "bistaaj": "bistade (flertal: bistaje)",
+  "bjørn": "bjørn (flertal: bjøørn)",
+  "ble": "ble (flertal: blee)",
+  "blokfløjt": "blokfløjte",
+  "blombej": "blomsterbed (flertal: blombeej)",
+  "blompot": "potteplante (flertal: blompotte)",
+  "blumkåål": "blomkål",
+  "boeduch": "dug (flertal: boeduuch)",
+  "boetennis": "bordtennis",
+  "borr": "borg",
+  "bræk øver": "brække itu",
+  "branman'": "brandmand",
+  "branværn": "brandværn",
+  "bro": "bro (flertal: broe)",
+  "brø me pålæch": "brød med pålæg",
+  "brøllup": "bryllup (flertal: brøllupe)",
+  "brøst": "bryst (flertal: brøste)",
+  "brujpiich": "brudepige (flertal: brujpiche)",
+  "bruse": "brusebad",
+  "butik": "butik, forretning (flertal: butikke)",
+  "buungåe": "bondegård (flertal: buungååe)",
+  "bygklos": "byggeklods (flertal: bygklosse)",
+  "campingvuun": "campingvogn",
+  "cowboybows": "cowboybukser",
+  "cykel": "at cykle",
+  "dans": "at danse",
+  "danse": "danser",
+  "den siist": "den sidste",
+  "domme": "dommer",
+  "doos": "dåse (flertal: doose)",
+  "draach": "drage (flertal: drache)",
+  "driwhuus": "drivhus",
+  "duu": "due",
+  "dykke": "dykker",
+  "dyste": "mørk",
+  "dyyn": "dyne",
+  "dyyr i æ huus": "husdyr",
+  "dyyrlæche": "dyrlæge",
+  "enkel": "let, nem",
+  "ettemal": "dessert",
+  "faan": "fane (flertal: faane)",
+  "kino": "biograf"
  },
  "detaljer": {
   "a": {
@@ -3660,7 +3729,11 @@
   "biel": {
    "k": "sb",
    "e": "Æ biel ville it start.",
-   "d": "Bilen ville ikke starte."
+   "d": "Bilen ville ikke starte.",
+   "v": [
+    "biil",
+    "bile"
+   ]
   },
   "biele": {
    "k": "sb",
@@ -4121,7 +4194,10 @@
   "eteråe": {
    "k": "sb",
    "e": "Om eteråe blæse det møj.",
-   "d": "Om efteråret blæser det meget."
+   "d": "Om efteråret blæser det meget.",
+   "v": [
+    "etteår"
+   ]
   },
   "fadde": {
    "k": "adj",
@@ -10909,6 +10985,9 @@
    "k": "sb",
    "e": "En échern løøf op i æ træ.",
    "d": "Et egern løb op i træet.",
+   "v": [
+    "echern"
+   ],
    "s": "ns"
   },
   "bachedde": {
@@ -12445,12 +12524,18 @@
    "k": "sb",
    "e": "Vi fæe grøn bøøn te æ steg.",
    "d": "Vi får grønne bønner til stegen.",
+   "v": [
+    "bønn"
+   ],
    "s": "ns"
   },
   "brætt": {
    "k": "sb",
    "e": "Han søm et brætt å æ hejn.",
    "d": "Han sømmede et bræt på hegnet.",
+   "v": [
+    "bræt"
+   ],
    "s": "ns"
   },
   "dunnehamme": {
@@ -12737,6 +12822,9 @@
    "k": "sb",
    "e": "Hun æ deres jenest dædde.",
    "d": "Hun er deres eneste datter.",
+   "v": [
+    "dætte"
+   ],
    "s": "ns"
   },
   "det linnere": {
@@ -13476,7 +13564,8 @@
    "e": "Æ ska ne te æ babée å klippes.",
    "d": "Jeg skal ned til barberen og klippes.",
    "v": [
-    "ballebutz"
+    "ballebutz",
+    "babeje"
    ],
    "s": "ns"
   },
@@ -13549,7 +13638,9 @@
    "e": "Vi kyt op å æ bjerre for å si' æ udsigt.",
    "d": "Vi kørte op på bjerget for at se udsigten.",
    "v": [
-    "bjirre"
+    "bjirre",
+    "bjær",
+    "bjæær"
    ],
    "s": "ns"
   },
@@ -15557,6 +15648,370 @@
    "k": "pron",
    "e": "Væ mann fik en øl.",
    "d": "Hver mand fik en øl."
+  },
+  "agork": {
+   "k": "sb",
+   "e": "Vi ska ha agork te æ steg.",
+   "d": "Vi skal have agurk til stegen."
+  },
+  "albu": {
+   "k": "sb",
+   "e": "Æ slow æ albu ind i æ dørkarm.",
+   "d": "Jeg slog albuen ind i dørkarmen."
+  },
+  "an": {
+   "k": "sb",
+   "e": "Æ bøøn fodre æ æne neje ve æ søe.",
+   "d": "Børnene fodrer ænderne nede ved søen."
+  },
+  "awfål'": {
+   "k": "sb",
+   "e": "Do ska bæe æ awfål' ue.",
+   "d": "Du skal bære affaldet ud.",
+   "v": [
+    "awfål"
+   ]
+  },
+  "awfålsspan'": {
+   "k": "sb",
+   "e": "Smid det i æ awfålsspan'.",
+   "d": "Smid det i skraldespanden.",
+   "v": [
+    "awfalsspan'"
+   ]
+  },
+  "baajdragt": {
+   "k": "sb",
+   "e": "Hæ do husket æ baajdragt?",
+   "d": "Har du husket badedragten?"
+  },
+  "baajka": {
+   "k": "sb",
+   "e": "Æ lille knejt sedde i æ baajka.",
+   "d": "Den lille dreng sidder i badekarret."
+  },
+  "baajmantel": {
+   "k": "sb",
+   "e": "Hun gek rund i æ baajmantel hiel æ morn.",
+   "d": "Hun gik rundt i badekåben hele morgenen.",
+   "v": [
+    "basjmantel"
+   ]
+  },
+  "baanegåe": {
+   "k": "sb",
+   "e": "Æ toch kom it, så vi stoj å vint ve æ baanegåe.",
+   "d": "Toget kom ikke, så vi stod og ventede på banegården."
+  },
+  "baarn": {
+   "k": "sb",
+   "e": "Dæ kom et lille baarn i æ famille.",
+   "d": "Der kom et lille barn i familien."
+  },
+  "bachå": {
+   "k": "adv",
+   "e": "Æ cykel stæe bachå æ lae.",
+   "d": "Cyklen står bag laden."
+  },
+  "bachekuen": {
+   "k": "sb",
+   "e": "Æ bachekuen gaw æ bøøn en småkaach.",
+   "d": "Bagerkonen gav børnene en småkage."
+  },
+  "båe": {
+   "k": "sb",
+   "e": "Han hæ en lille båe ne i æ havn.",
+   "d": "Han har en lille båd nede i havnen."
+  },
+  "bæe'poos": {
+   "k": "sb",
+   "e": "Hæ do en bæe'poos me?",
+   "d": "Har du en bærepose med?"
+  },
+  "bæve": {
+   "k": "sb",
+   "e": "En bæve hæ fældet æ træ.",
+   "d": "En bæver har fældet træet."
+  },
+  "bagasjerum": {
+   "k": "sb",
+   "e": "Læ æ tasker i æ bagasjerum.",
+   "d": "Læg taskerne i bagagerummet."
+  },
+  "bak": {
+   "k": "sb",
+   "e": "Vi køe å kælk neje a æ bak.",
+   "d": "Vi kører på kælk ned ad bakken."
+  },
+  "ballong": {
+   "k": "sb",
+   "e": "Te æ føselsdaw fæe væt baarn en ballong.",
+   "d": "Til fødselsdagen får hvert barn en ballon."
+  },
+  "bams": {
+   "k": "sb",
+   "e": "Hun ka it sow uden æ bams.",
+   "d": "Hun kan ikke sove uden bamsen."
+  },
+  "banvuun": {
+   "k": "sb",
+   "e": "Æ lille sowe i æ banvuun.",
+   "d": "Den lille sover i barnevognen."
+  },
+  "beldboch": {
+   "k": "sb",
+   "e": "Moe læst en beldboch for æ bøøn.",
+   "d": "Mor læste en billedbog for børnene."
+  },
+  "bensin": {
+   "k": "sb",
+   "e": "Vi ska ha bensin å æ biel.",
+   "d": "Vi skal have benzin på bilen."
+  },
+  "bensinpump": {
+   "k": "sb",
+   "e": "Han hold ind ve æ bensinpump.",
+   "d": "Han holdt ind ved benzinpumpen."
+  },
+  "bestefar": {
+   "k": "sb",
+   "e": "Æ bestefar fortælle åltins om æ krich.",
+   "d": "Min bedstefar fortæller altid om krigen."
+  },
+  "bi": {
+   "k": "sb",
+   "e": "En bi stak hæm i æ finger.",
+   "d": "En bi stak ham i fingeren."
+  },
+  "biilløjt": {
+   "k": "sb",
+   "e": "Do hæ glemt å sluk æ biilløjte.",
+   "d": "Du har glemt at slukke billygterne."
+  },
+  "biilvask": {
+   "k": "sb",
+   "e": "Æ biel trænge te en biilvask.",
+   "d": "Bilen trænger til en bilvask."
+  },
+  "bistaaj": {
+   "k": "sb",
+   "e": "Han hæ tow bistaje neje i æ kalgo.",
+   "d": "Han har to bistader nede i haven."
+  },
+  "bjørn": {
+   "k": "sb",
+   "e": "Æ bøøn vill se æ bjøørn i æ zoo.",
+   "d": "Børnene ville se bjørnene i zoo."
+  },
+  "ble": {
+   "k": "sb",
+   "e": "Æ lille ska ha en ny ble.",
+   "d": "Den lille skal have en ny ble."
+  },
+  "blokfløjt": {
+   "k": "sb",
+   "e": "Hun spellet å blokfløjt i æ skool.",
+   "d": "Hun spillede på blokfløjte i skolen."
+  },
+  "blombej": {
+   "k": "sb",
+   "e": "Æ hæ luet æ blombej i daw.",
+   "d": "Jeg har luget blomsterbedet i dag."
+  },
+  "blompot": {
+   "k": "sb",
+   "e": "Husk å vand æ blompotte.",
+   "d": "Husk at vande potteplanterne."
+  },
+  "blumkåål": {
+   "k": "sb",
+   "e": "Vi fæe blumkåål te æ unnen.",
+   "d": "Vi får blomkål til middag."
+  },
+  "boeduch": {
+   "k": "sb",
+   "e": "Læ en ren boeduch å æ boe.",
+   "d": "Læg en ren dug på bordet."
+  },
+  "boetennis": {
+   "k": "sb",
+   "e": "Vi spellet boetennis i æ kjelle.",
+   "d": "Vi spillede bordtennis i kælderen."
+  },
+  "borr": {
+   "k": "sb",
+   "e": "Æ bøøn bygge en borr a pue.",
+   "d": "Børnene bygger en borg af puder.",
+   "v": [
+    "borre"
+   ]
+  },
+  "bræk øver": {
+   "k": "vb",
+   "e": "Pas å, do bræk æ pin øver.",
+   "d": "Pas på, du brækker pinden itu."
+  },
+  "branman'": {
+   "k": "sb",
+   "e": "Han vil vær branman', nå han blyve stoe.",
+   "d": "Han vil være brandmand, når han bliver stor."
+  },
+  "branværn": {
+   "k": "sb",
+   "e": "Æ branværn kom hurtig.",
+   "d": "Brandværnet kom hurtigt."
+  },
+  "bro": {
+   "k": "sb",
+   "e": "Vi køe øwer æ bro te Als.",
+   "d": "Vi kører over broen til Als."
+  },
+  "brø me pålæch": {
+   "k": "udtryk",
+   "e": "Te frokost fæe vi brø me pålæch.",
+   "d": "Til frokost får vi brød med pålæg."
+  },
+  "brøllup": {
+   "k": "sb",
+   "e": "Vi ska te brøllup å lørde.",
+   "d": "Vi skal til bryllup på lørdag."
+  },
+  "brøst": {
+   "k": "sb",
+   "e": "Han hæ ondt i æ brøst.",
+   "d": "Han har ondt i brystet."
+  },
+  "brujpiich": {
+   "k": "sb",
+   "e": "Æ lille søste vå brujpiich.",
+   "d": "Min lillesøster var brudepige."
+  },
+  "bruse": {
+   "k": "sb",
+   "e": "Æ ska lich ha en bruse.",
+   "d": "Jeg skal lige have et brusebad."
+  },
+  "butik": {
+   "k": "sb",
+   "e": "Æ butik å æ hjørn æ lukket.",
+   "d": "Butikken på hjørnet er lukket."
+  },
+  "buungåe": {
+   "k": "sb",
+   "e": "Hun æ vokset op å en buungåe.",
+   "d": "Hun er vokset op på en bondegård."
+  },
+  "bygklos": {
+   "k": "sb",
+   "e": "Æ knejt bygge et tåån a bygklosse.",
+   "d": "Drengen bygger et tårn af byggeklodser."
+  },
+  "campingvuun": {
+   "k": "sb",
+   "e": "Vi haj æ campingvuun me te Tyskland.",
+   "d": "Vi havde campingvognen med til Tyskland.",
+   "v": [
+    "campingvuunn"
+   ]
+  },
+  "cowboybows": {
+   "k": "sb",
+   "e": "Han gåe åltins i cowboybows.",
+   "d": "Han går altid i cowboybukser."
+  },
+  "cykel": {
+   "k": "vb",
+   "e": "Æ cykel te æ skool væ daw.",
+   "d": "Jeg cykler til skole hver dag."
+  },
+  "dans": {
+   "k": "vb",
+   "e": "Kom, lass wos dans!",
+   "d": "Kom, lad os danse!"
+  },
+  "danse": {
+   "k": "sb",
+   "e": "Hun æ en god danse.",
+   "d": "Hun er en god danser."
+  },
+  "den siist": {
+   "k": "udtryk",
+   "e": "Han kom som den siist.",
+   "d": "Han kom som den sidste."
+  },
+  "domme": {
+   "k": "sb",
+   "e": "Æ domme gaw et rødt kort.",
+   "d": "Dommeren gav et rødt kort."
+  },
+  "doos": {
+   "k": "sb",
+   "e": "Æ småkach æ i æ doos.",
+   "d": "Småkagerne er i dåsen."
+  },
+  "draach": {
+   "k": "sb",
+   "e": "Vi lå æ draach flyw å æ strand.",
+   "d": "Vi lod dragen flyve på stranden."
+  },
+  "driwhuus": {
+   "k": "sb",
+   "e": "Æ tomate gro i æ driwhuus.",
+   "d": "Tomaterne gror i drivhuset."
+  },
+  "duu": {
+   "k": "sb",
+   "e": "En duu sedde å æ tach.",
+   "d": "En due sidder på taget."
+  },
+  "dykke": {
+   "k": "sb",
+   "e": "Æ dykke fan et gammel skiff.",
+   "d": "Dykkeren fandt et gammelt skib."
+  },
+  "dyste": {
+   "k": "adj",
+   "e": "Det blyve dyste tilig om vinte.",
+   "d": "Det bliver mørkt tidligt om vinteren."
+  },
+  "dyyn": {
+   "k": "sb",
+   "e": "Kryyf ind unne æ dyyn.",
+   "d": "Kryb ind under dynen."
+  },
+  "dyyr i æ huus": {
+   "k": "udtryk",
+   "e": "Hæ I naun dyyr i æ huus?",
+   "d": "Har I nogen husdyr?"
+  },
+  "dyyrlæche": {
+   "k": "sb",
+   "e": "Vi ska te dyyrlæche me æ hun'.",
+   "d": "Vi skal til dyrlæge med hunden."
+  },
+  "enkel": {
+   "k": "adj",
+   "e": "Det vå en enkel opgau.",
+   "d": "Det var en let opgave."
+  },
+  "ettemal": {
+   "k": "sb",
+   "e": "Hva fæe vi te ettemal?",
+   "d": "Hvad får vi til dessert?",
+   "v": [
+    "ettemalr",
+    "desserte"
+   ]
+  },
+  "faan": {
+   "k": "sb",
+   "e": "De gek me æ faan forrest.",
+   "d": "De gik med fanen forrest."
+  },
+  "kino": {
+   "k": "sb",
+   "e": "Ska vi i kino i awten?",
+   "d": "Skal vi i biografen i aften?"
   }
  },
  "kilder": {
