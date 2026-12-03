@@ -4662,7 +4662,9 @@
    "d": "Hun er et rigtigt sludrechatol."
   },
   "jawns": {
-   "k": "adv"
+   "k": "adv",
+   "e": "Det vå jawns det, æ mænt.",
+   "d": "Det var lige præcis det, jeg mente."
   },
   "jegt": {
    "k": "sb",
@@ -9226,7 +9228,9 @@
    "d": "Stolen er helt vakkelvorn."
   },
   "spolt": {
-   "k": "sb"
+   "k": "sb",
+   "e": "Æ falt øwer en spolt ue i æ skow.",
+   "d": "Jeg faldt over en træstub ude i skoven."
   },
   "sajde": {
    "k": "sb",
@@ -9296,6 +9300,8 @@
   },
   "hawe": {
    "k": "sb",
+   "e": "Æ ka sedde i æ hawe hele daw.",
+   "d": "Jeg kan sidde i haven hele dagen.",
    "v": [
     "haw"
    ]
@@ -9461,7 +9467,9 @@
    "d": "Jeg kommer straks."
   },
   "slawtebom": {
-   "k": "sb"
+   "k": "sb",
+   "e": "Fae haj åltins slawtebom i æ fæk.",
+   "d": "Far havde altid slagterbolsjer i lommen."
   },
   "hæst": {
    "k": "sb",
@@ -9491,13 +9499,19 @@
   },
   "kuun": {
    "k": "sb",
+   "e": "Mi kuun æ jem mæ æ bøen.",
+   "d": "Min kone er hjemme med børnene.",
    "s": "ns"
   },
   "te staajs": {
+   "e": "Vi ska te staajs å lørde.",
+   "d": "Vi skal til staden på lørdag.",
    "s": "ns"
   },
   "stauw": {
    "k": "sb",
+   "e": "Dæ æ stauw øwerålt i æ stow.",
+   "d": "Der er støv overalt i stuen.",
    "v": [
     "støw"
    ],
@@ -9505,44 +9519,68 @@
   },
   "sluuch": {
    "k": "vb",
+   "e": "Hand sluucht æ mar uden å tøk.",
+   "d": "Han slugte maden uden at tygge.",
    "s": "ns"
   },
   "roos": {
    "k": "sb",
+   "e": "Hun fik jen stoe buket roos.",
+   "d": "Hun fik en stor buket roser.",
    "s": "ns"
   },
   "skavank": {
    "k": "sb",
+   "e": "Æ biel hæ fåt en skavank i æ dø.",
+   "d": "Bilen har fået en skavank i døren.",
    "s": "ns"
   },
   "hiint": {
    "k": "vb",
+   "e": "Ka do hiint æ bøen i daw?",
+   "d": "Kan du hente børnene i dag?",
    "s": "ns"
   },
   "øøm": {
+   "e": "Æ æ helt øøm i æ ryk ætte æ hawearbej.",
+   "d": "Jeg er helt øm i ryggen efter havearbejdet.",
    "s": "ns"
   },
   "læpp": {
    "k": "sb",
+   "e": "Moe sydde en læpp å æ baus.",
+   "d": "Mor syede en lap på bukserne.",
    "s": "ns"
   },
   "ellewild": {
+   "e": "Æ knejt vå helt ellewild, da hand fik æ cykel.",
+   "d": "Drengen var helt ellevild, da han fik cyklen.",
    "s": "ns"
   },
   "wæ'sgo!": {
+   "e": "Wæ'sgo! Æ kaffe æ klaa.",
+   "d": "Værsgo! Kaffen er klar.",
    "s": "ns"
   },
   "helle iit": {
+   "e": "Æ ka it li' et, å hun ka helle iit.",
+   "d": "Jeg kan ikke lide det, og hun kan heller ikke.",
    "s": "ns"
   },
   "hungre": {
+   "e": "Æ æ så hungre, æ ku spis en hiel hest.",
+   "d": "Jeg er så sulten, jeg kunne spise en hel hest.",
    "s": "ns"
   },
   "wakkelvorn": {
+   "e": "Dæ stoe en wakkelvorn stol i æ hjøørn.",
+   "d": "Der stod en vaklevorn stol i hjørnet.",
    "s": "ns"
   },
   "musch": {
    "k": "sb",
+   "e": "Æ musch ligge å æ sofa å spinne.",
+   "d": "Missekatten ligger på sofaen og spinder.",
    "v": [
     "mune",
     "mussekat"
@@ -9551,48 +9589,72 @@
   },
   "tékél": {
    "k": "sb",
+   "e": "Sæt æ tékél øwer, så vi ka få kaffe.",
+   "d": "Sæt kedlen over, så vi kan få kaffe.",
    "s": "ns"
   },
   "karl": {
    "k": "sb",
+   "e": "Hand vå karl å en gåe ue ve Tynne.",
+   "d": "Han var karl på en gård ude ved Tønder.",
    "s": "ns"
   },
   "mærre": {
    "k": "sb",
+   "e": "Vi få mærre klokken tolle.",
+   "d": "Vi får middag klokken tolv.",
    "v": [
     "mirre"
    ],
    "s": "ns"
   },
   "døø": {
+   "e": "Æ blomst æ helt døø, do hæ glemt å wand den.",
+   "d": "Blomsten er helt død, du har glemt at vande den.",
    "s": "ns"
   },
   "blénd": {
+   "e": "Do æ da blénd, do ka it si' æ skilt!",
+   "d": "Du er da blind, du kan ikke se skiltet!",
    "s": "ns"
   },
   "mååch": {
    "k": "sb",
+   "e": "En mååch stjal mi pølse nee ve æ hawn.",
+   "d": "En måge stjal min pølse nede ved havnen.",
    "s": "ns"
   },
   "driste": {
+   "e": "Hand æ godt nok driste, ham dæ.",
+   "d": "Han er godt nok dristig, ham der.",
    "s": "ns"
   },
   "killere": {
+   "e": "Æ piich æ så killere unne æ fødde.",
+   "d": "Pigen er så kilden under fødderne.",
    "s": "ns"
   },
   "aan": {
    "k": "vb",
+   "e": "Æ ka knap aan, så stramt sedde æ trøj.",
+   "d": "Jeg kan knap ånde, så stramt sidder trøjen.",
    "s": "ns"
   },
   "mulwarp": {
    "k": "sb",
+   "e": "Dæ hæ væt en mulwarp i æ plet igen.",
+   "d": "Der har været en muldvarp i græsplænen igen.",
    "s": "ns"
   },
   "hinkepot": {
    "k": "sb",
+   "e": "Æ piiche leche hinkepot å æ fortov.",
+   "d": "Pigerne leger hinkeleg på fortovet.",
    "s": "ns"
   },
   "åljenn": {
+   "e": "Hun bo hiel åljenn ue å æ land.",
+   "d": "Hun bor helt alene ude på landet.",
    "v": [
     "alen"
    ],
@@ -9600,51 +9662,75 @@
   },
   "wæe": {
    "k": "vb",
+   "e": "Det ka do sgu it wæe bekendt.",
+   "d": "Det kan du sgu ikke være bekendt.",
    "s": "ns"
   },
   "skye": {
    "k": "vb",
+   "e": "Hand gik ue å skye harre.",
+   "d": "Han gik ud og skød harer.",
    "v": [
     "sküe"
    ],
    "s": "ns"
   },
   "lille": {
+   "e": "Hun hæ jen lille hujnn.",
+   "d": "Hun har en lille hund.",
    "s": "ns"
   },
   "sett": {
    "k": "vb",
+   "e": "Do ka bå sett dæ hee.",
+   "d": "Du kan bare sætte dig her.",
    "s": "ns"
   },
   "snoe": {
    "k": "sb",
+   "e": "Bind en snoe om æ pakke.",
+   "d": "Bind en snor om pakken.",
    "s": "ns"
   },
   "bie": {
    "k": "vb",
+   "e": "Æ hujnn bie it, den æ bå glaj.",
+   "d": "Hunden bider ikke, den er bare glad.",
    "s": "ns"
   },
   "røe sæ": {
    "k": "vb",
+   "e": "Do ska røe dæ lidt, ællers bløw do stiuw.",
+   "d": "Du skal røre dig lidt, ellers bliver du stiv.",
    "s": "ns"
   },
   "føjelstang": {
    "k": "sb",
+   "e": "Hent æ føjelstang, æ køkkengull ska skrubbes.",
+   "d": "Hent gulvskrubben, køkkengulvet skal skrubbes.",
    "s": "ns"
   },
   "minisée": {
+   "e": "Vi ska prøf å minisée æ affald.",
+   "d": "Vi skal prøve at minimere affaldet.",
    "s": "ns"
   },
   "gjissling": {
    "k": "sb",
+   "e": "Æ gås gik rundt mæ sin gjissling.",
+   "d": "Gåsen gik rundt med sine gæslinger.",
    "s": "ns"
   },
   "brøe": {
    "k": "sb",
+   "e": "Dæ wo gooj brøe ve æ kaffeboe.",
+   "d": "Der var godt brød ved kaffebordet.",
    "s": "ns"
   },
   "woorn": {
    "k": "sb",
+   "e": "Æ tyr haj et knækket woorn.",
+   "d": "Tyren havde et knækket horn.",
    "v": [
     "horn"
    ],
@@ -9652,34 +9738,52 @@
   },
   "wier": {
    "k": "sb",
+   "e": "Æ hejn æ lavet a wier.",
+   "d": "Hegnet er lavet af vire.",
    "s": "ns"
   },
   "fo'træærle": {
+   "e": "Hand æ så fo'træærle i daw.",
+   "d": "Han er så fortrædelig i dag.",
    "s": "ns"
   },
   "wuun": {
    "k": "sb",
+   "e": "Vi kyt te by i æ wuun.",
+   "d": "Vi kørte til byen i vognen.",
    "s": "ns"
   },
   "køks": {
    "k": "sb",
+   "e": "Æ køks stoe tilig op å sat grøe øwer.",
+   "d": "Kogepigen stod tidligt op og satte grød over.",
    "s": "ns"
   },
   "læwenn": {
+   "e": "Æ fisk wo endnu læwenn.",
+   "d": "Fisken var endnu levende.",
    "s": "ns"
   },
   "skomache": {
    "k": "sb",
+   "e": "Æ fik mi støwle fikset hos æ skomache.",
+   "d": "Jeg fik mine støvler lavet hos skomageren.",
    "s": "ns"
   },
   "dje Far": {
+   "e": "Æ kind it dje Far, men æ kind dje moe.",
+   "d": "Jeg kender ikke deres far, men jeg kender deres mor.",
    "s": "ns"
   },
   "wanskle": {
+   "e": "Det æ wanskle å fe en håndværker nå om stunne.",
+   "d": "Det er vanskeligt at få en håndværker nu om stunder.",
    "s": "ns"
   },
   "kooch": {
    "k": "vb",
+   "e": "Æ kooch kartøffle te æ unnen.",
+   "d": "Jeg koger kartofler til middagsmaden.",
    "v": [
     "kææch"
    ],
@@ -9687,26 +9791,38 @@
   },
   "kniuw": {
    "k": "sb",
+   "e": "Lån mæ lich din kniuw.",
+   "d": "Lån mig lige din kniv.",
    "s": "ns"
   },
   "korre": {
    "k": "sb",
+   "e": "Hun bår æ æg jem i en korre.",
+   "d": "Hun bar æggene hjem i en kurv.",
    "s": "ns"
   },
   "haaw": {
    "k": "sb",
+   "e": "Æ rose stoe så fint i æ haaw.",
+   "d": "Roserne står så fint i haven.",
    "s": "ns"
   },
   "dunnewedde!": {
    "k": "sb",
+   "e": "Dunnewedde! Wo kom do fra?",
+   "d": "Donnerwetter! Hvor kom du fra?",
    "s": "ns"
   },
   "murre": {
    "k": "sb",
+   "e": "Æ knejt wo murre te op øwe æ knæ.",
+   "d": "Drengen var mudder til op over knæene.",
    "s": "ns"
   },
   "gå": {
    "k": "vb",
+   "e": "Æ gæe en tur mæ æ hujnn.",
+   "d": "Jeg går en tur med hunden.",
    "v": [
     "æ gæe"
    ],
@@ -9714,10 +9830,14 @@
   },
   "krittbar": {
    "k": "sb",
+   "e": "Kyt æ much ue mæ æ krittbar.",
+   "d": "Kør møget ud med trillebøren.",
    "s": "ns"
   },
   "sej": {
    "k": "vb",
+   "e": "Hva sej do?",
+   "d": "Hvad siger du?",
    "v": [
     "si'"
    ],
@@ -9725,29 +9845,43 @@
   },
   "lærken": {
    "k": "sb",
+   "e": "Sæt æ lærken å æ boe.",
+   "d": "Sæt tallerkenerne på bordet.",
    "v": [
     "teller"
    ],
    "s": "ns"
   },
   "pjadde": {
+   "e": "Lach nå it så pjadde!",
+   "d": "Lad nu være med at være så pjattet!",
    "s": "ns"
   },
   "batthooje": {
+   "e": "Hand bløw batthooje, allerede da hand vå tredive.",
+   "d": "Han blev skaldet, allerede da han var tredive.",
    "s": "ns"
   },
   "hvonæe": {
+   "e": "Hvonæe kommer do jem?",
+   "d": "Hvornår kommer du hjem?",
    "s": "ns"
   },
   "eechensinde": {
+   "e": "Æ knejt æ så eechensinde, hand will it hør ætte.",
+   "d": "Drengen er så egensindig, han vil ikke høre efter.",
    "s": "ns"
   },
   "bruj": {
    "k": "sb",
+   "e": "Æ bruj så pæn ue i hinnes wie kjuul.",
+   "d": "Bruden så pæn ud i sin hvide kjole.",
    "s": "ns"
   },
   "kinken": {
    "k": "sb",
+   "e": "Kinken kommer mæ gaawe juulawten.",
+   "d": "Julemanden kommer med gaver juleaften.",
    "v": [
     "juulman"
    ],
@@ -9755,26 +9889,40 @@
   },
   "rikk": {
    "k": "vb",
+   "e": "Vi ska rikk æ mark inn, så æ kør it løøf væk.",
+   "d": "Vi skal indhegne marken, så køerne ikke løber væk.",
    "s": "ns"
   },
   "no'": {
+   "e": "No' ska vi hjem.",
+   "d": "Nu skal vi hjem.",
    "s": "ns"
   },
   "jæve": {
+   "e": "Æ hujnn æ jæve ætte å kumm ue.",
+   "d": "Hunden er ivrig efter at komme ud.",
    "s": "ns"
   },
   "føjt": {
+   "e": "Æ æ føjt å Als.",
+   "d": "Jeg er født på Als.",
    "s": "ns"
   },
   "bachle": {
+   "e": "Do æ godt nok bachle, wenn do it ka forstå det.",
+   "d": "Du er godt nok tilbagebleven, hvis du ikke kan forstå det.",
    "s": "ns"
   },
   "løøf": {
    "k": "vb",
+   "e": "Æ bøen løøf rundt i æ hawe.",
+   "d": "Børnene løber rundt i haven.",
    "s": "ns"
   },
   "hyllbæ'": {
    "k": "sb",
+   "e": "Moe lavet saft a hyllbæ'.",
+   "d": "Mor lavede saft af hyldebær.",
    "v": [
     "hüllbæ'"
    ],
@@ -9782,16 +9930,22 @@
   },
   "torre": {
    "k": "sb",
+   "e": "Fae stak torre ue i æ mose.",
+   "d": "Far stak tørv ude i mosen.",
    "v": [
     "tør"
    ],
    "s": "ns"
   },
   "tebaach": {
+   "e": "Æ kommer tebaach om en tim.",
+   "d": "Jeg kommer tilbage om en time.",
    "s": "ns"
   },
   "få": {
    "k": "vb",
+   "e": "Æ fæe kaffe ve æ nabo.",
+   "d": "Jeg får kaffe hos naboen.",
    "v": [
     "æ fæe"
    ],
@@ -9799,9 +9953,13 @@
   },
   "erre": {
    "k": "vb",
+   "e": "Hun ska erre æ hus ætte hinnes moe.",
+   "d": "Hun skal arve huset efter sin mor.",
    "s": "ns"
   },
   "somsin": {
+   "e": "Somsin kommer hand forbi mæ kach.",
+   "d": "Sommetider kommer han forbi med kage.",
    "v": [
     "somti'"
    ],
@@ -9809,6 +9967,8 @@
   },
   "kryyf": {
    "k": "vb",
+   "e": "Æ katt kryyf unne æ seng.",
+   "d": "Katten kryber ind under sengen.",
    "v": [
     "krüüf"
    ],
@@ -9816,32 +9976,48 @@
   },
   "kjærnmælk": {
    "k": "sb",
+   "e": "Bestemoe drak åltins kjærnmælk te æ mar.",
+   "d": "Bedstemor drak altid kærnemælk til maden.",
    "s": "ns"
   },
   "særk": {
    "k": "sb",
+   "e": "Hun haj en wie særk unne æ kjuul.",
+   "d": "Hun havde en hvid chemise under kjolen.",
    "s": "ns"
   },
   "det hauwe mæ iit": {
+   "e": "Det hauwe mæ iit å gå ue i det wæe.",
+   "d": "Det huer mig ikke at gå ud i det vejr.",
    "s": "ns"
   },
   "achehøøn": {
    "k": "sb",
+   "e": "Vi så en flok achehøøn ue å æ mark.",
+   "d": "Vi så en flok agerhøns ude på marken.",
    "s": "ns"
   },
   "ko": {
    "k": "sb",
+   "e": "Æ ko stoe å glo øwer æ hejn.",
+   "d": "Koen stod og gloede over hegnet.",
    "s": "ns"
   },
   "minsanten": {
+   "e": "Minsanten, hee æ do jo!",
+   "d": "Minsandten, her er du jo!",
    "s": "ns"
   },
   "naas": {
    "k": "vb",
+   "e": "Hand lever å naas ve sin søster.",
+   "d": "Han lever på nas hos sin søster.",
    "s": "ns"
   },
   "ham": {
    "k": "sb",
+   "e": "Ham! Det ska do it pell ve.",
+   "d": "Ikke pille ved! Det skal du ikke pille ved.",
    "v": [
     "ham!"
    ],
@@ -9849,24 +10025,36 @@
   },
   "spiiskamme": {
    "k": "sb",
+   "e": "Æ syltetøj stoe ue i æ spiiskamme.",
+   "d": "Syltetøjet står ude i spisekammeret.",
    "s": "ns"
   },
   "sleechen": {
+   "e": "Hand gik så sleechen hen ad æ waj.",
+   "d": "Han gik så sløjt hen ad vejen.",
    "s": "ns"
   },
   "driuw": {
    "k": "vb",
+   "e": "Vi driuw æ kør hjem fra æ mark.",
+   "d": "Vi driver køerne hjem fra marken.",
    "s": "ns"
   },
   "jaame": {
+   "e": "Hand æ lidt jaame, men hand få det sajt te sidst.",
+   "d": "Han er lidt langsom i talen, men han får det sagt til sidst.",
    "s": "ns"
   },
   "blaaj": {
    "k": "sb",
+   "e": "Æ blaaj falle a æ træ om åtte.",
+   "d": "Bladene falder af træerne om efteråret.",
    "s": "ns"
   },
   "schau": {
    "k": "sb",
+   "e": "Det vå sgu schau, det dæ!",
+   "d": "Det var sgu sjovt, det der!",
    "v": [
     "sjøw",
     "sjaw"
@@ -9875,40 +10063,62 @@
   },
   "busserundt": {
    "k": "sb",
+   "e": "Bedstefae haj åltins busserundt å, nå hand vå i æ stald.",
+   "d": "Bedstefar havde altid busseronne på, når han var i stalden.",
    "s": "ns"
   },
   "wammel": {
+   "e": "Æ ble helt wammel a al det kach.",
+   "d": "Jeg blev helt vammel af al den kage.",
    "s": "ns"
   },
   "fachte": {
    "k": "sb",
+   "e": "Hand stoe å lavet fachte te wos fra æ anne sij a æ gåe.",
+   "d": "Han stod og lavede fagter til os fra den anden side af gården.",
    "s": "ns"
   },
   "mée": {
+   "e": "Ka æ få lidt mée kaffe?",
+   "d": "Kan jeg få lidt mere kaffe?",
    "s": "ns"
   },
   "læns": {
+   "e": "Æ båd lå læns ve æ bro.",
+   "d": "Båden lå læns ved broen.",
    "s": "ns"
   },
   "den and' Dau": {
+   "e": "Æ så hinnes den and' Dau nee i æ by.",
+   "d": "Jeg så hende fornylig nede i byen.",
    "s": "ns"
   },
   "bundlois": {
+   "e": "Hand æ som et bundlois hul, når det gælder mar.",
+   "d": "Han er som et bundløst hul, når det gælder mad.",
    "s": "ns"
   },
   "sawt": {
+   "e": "Snak lidt sawt, æ bøen sowe.",
+   "d": "Snak lidt sagte, børnene sover.",
    "s": "ns"
   },
   "dus": {
    "k": "sb",
+   "e": "Æ køft et dus æg ve æ bonne.",
+   "d": "Jeg købte et dusin æg hos bonden.",
    "s": "ns"
   },
   "bukkeneje": {
    "k": "vb",
+   "e": "Hand bukkeneje dybt for æ kung.",
+   "d": "Han bukkede dybt for kongen.",
    "s": "ns"
   },
   "maik": {
    "k": "sb",
+   "e": "Æ fisker brugte maik som madding.",
+   "d": "Fiskeren brugte maddiker som madding.",
    "v": [
     "ma'ik"
    ],
@@ -9916,22 +10126,32 @@
   },
   "smarre/Smaer": {
    "k": "sb",
+   "e": "Æ tallerken gik i smarre, da den falt.",
+   "d": "Tallerkenen gik i smadder, da den faldt.",
    "s": "ns"
   },
   "baache": {
    "k": "sb",
+   "e": "Æ henter rundstykke ve æ baache om mårne.",
+   "d": "Jeg henter rundstykker hos bageren om morgenen.",
    "s": "ns"
   },
   "filehankat": {
    "k": "sb",
+   "e": "Hand æ sådan en filehankat, hand gør it en dyt.",
+   "d": "Han er sådan en døgenigt, han gør ikke en dyt.",
    "s": "ns"
   },
   "løch": {
    "k": "sb",
+   "e": "Hak lich en løch te æ frikadelle.",
+   "d": "Hak lige et løg til frikadellerne.",
    "s": "ns"
   },
   "stjynk": {
    "k": "vb",
+   "e": "Det stjynke a fisk hiel inn i æ stow.",
+   "d": "Det stinker af fisk helt ind i stuen.",
    "v": [
     "stjünk"
    ],
@@ -9939,26 +10159,38 @@
   },
   "splejs": {
    "k": "vb",
+   "e": "Æ ska splejs æ tow, det æ gået i stykke.",
+   "d": "Jeg skal splejse tovet, det er gået i stykker.",
    "s": "ns"
   },
   "klapninge": {
    "k": "sb",
+   "e": "Æ klapninge ligge stablet op i æ laaj.",
+   "d": "Halmballerne ligger stablet op i laden.",
    "s": "ns"
   },
   "stue": {
    "k": "sb",
+   "e": "Æ bonne haj tow stue ue å æ maaj.",
+   "d": "Bonden havde to stude ude på engen.",
    "s": "ns"
   },
   "slåentwoorn": {
    "k": "sb",
+   "e": "Vi plukket slåen fra æ slåentwoorn i æ hejn.",
+   "d": "Vi plukkede slåen fra slåentjørnen i hegnet.",
    "s": "ns"
   },
   "fidus": {
    "k": "sb",
+   "e": "Hand hæ en fidus, wo hand ka få æ ting billich.",
+   "d": "Han har en fidus, hvor han kan få tingene billigt.",
    "s": "ns"
   },
   "preech": {
    "k": "vb",
+   "e": "Æ knejt preech å æ flywer i æ himmel.",
+   "d": "Drengen pegede på flyveren i himlen.",
    "v": [
     "peech"
    ],
@@ -9966,55 +10198,83 @@
   },
   "bøssning": {
    "k": "sb",
+   "e": "Æ bøssning i æ hjul æ slidt.",
+   "d": "Bøsningen i hjulet er slidt.",
    "s": "ns"
   },
   "fajtong": {
    "k": "sb",
+   "e": "Fae kyt te marken i æ fajtong.",
+   "d": "Far kørte til marken i den lette vogn.",
    "s": "ns"
   },
   "misundle": {
+   "e": "Wæ nå it så misundle å din broe.",
+   "d": "Vær nu ikke så misundelig på din bror.",
    "s": "ns"
   },
   "aslaw": {
    "k": "sb",
+   "e": "Hand fik et aslaw, da hand spuurt om lån.",
+   "d": "Han fik et afslag, da han spurgte om lån.",
    "s": "ns"
   },
   "flæsk": {
    "k": "sb",
+   "e": "Vi få stech flæsk mæ persillesovs i aftn.",
+   "d": "Vi får stegt flæsk med persillesovs i aften.",
    "s": "ns"
   },
   "smirre": {
    "k": "sb",
+   "e": "Æ hest ska ne i æ smirre å ha ny skoe.",
+   "d": "Hesten skal ned i smedien og have nye sko.",
    "s": "ns"
   },
   "kniffen": {
+   "e": "Hand gæe så kniffen, som hand haj redet hele sit liw.",
+   "d": "Han går så knebent, som om han havde redet hele sit liv.",
    "v": [
     "kneffen"
    ],
    "s": "ns"
   },
   "ditten o' datten": {
+   "e": "Vi snakket om ditten o' datten.",
+   "d": "Vi snakkede om det ene og det andet.",
    "s": "ns"
   },
   "treben": {
    "k": "sb",
+   "e": "Æ grydde stoe å et treben øwer æ eeld.",
+   "d": "Gryden stod på et treben over ilden.",
    "s": "ns"
   },
   "gaff": {
    "k": "sb",
+   "e": "Dæ æ en stoe gaff i æ hejn.",
+   "d": "Der er et stort hul i hegnet.",
    "s": "ns"
   },
   "winnebænk": {
    "k": "sb",
+   "e": "Æ katt ligge i æ winnebænk å nyd æ sol.",
+   "d": "Katten ligger i vindueskarmen og nyder solen.",
    "s": "ns"
   },
   "wringle": {
+   "e": "Hun æ så wringle mæ æ mar.",
+   "d": "Hun er så vrippen med maden.",
    "s": "ns"
   },
   "watt": {
+   "e": "Den biel æ it manne penge watt.",
+   "d": "Den bil er ikke mange penge værd.",
    "s": "ns"
   },
   "krynkle": {
+   "e": "Æ papie æ hiel krynkle.",
+   "d": "Papiret er helt krøllet.",
    "v": [
     "krünkle"
    ],
@@ -10022,14 +10282,20 @@
   },
   "traw": {
    "k": "sb",
+   "e": "Æ hest gik i traw nee ad æ waj.",
+   "d": "Hesten gik i trav ned ad vejen.",
    "s": "ns"
   },
   "katt": {
    "k": "sb",
+   "e": "Æ katt sedde å æ trap å vinte.",
+   "d": "Katten sidder på trappen og venter.",
    "s": "ns"
   },
   "kwiirk": {
    "k": "vb",
+   "e": "Æ halstørklæde æ ve å kwiirk mæ, det sedde så stramt.",
+   "d": "Halstørklædet er ved at kvæle mig, det sidder så stramt.",
    "v": [
     "kværk"
    ],
@@ -10037,9 +10303,13 @@
   },
   "griim": {
    "k": "sb",
+   "e": "Tach æ griim å æ hest.",
+   "d": "Tag grimen på hesten.",
    "s": "ns"
   },
   "lidann": {
+   "e": "Hand gør det lidann som hans fae.",
+   "d": "Han gør det ligedan som sin far.",
    "v": [
     "lichdan"
    ],
@@ -10047,26 +10317,38 @@
   },
   "handtø'": {
    "k": "sb",
+   "e": "Hæng æ handtø' å æ krog.",
+   "d": "Hæng håndklædet på krogen.",
    "s": "ns"
   },
   "skjæv": {
+   "e": "Æ billed hæng skjæv.",
+   "d": "Billedet hænger skævt.",
    "s": "ns"
   },
   "dykk": {
    "k": "vb",
+   "e": "Æ knejt dykke nee ætte æ sten.",
+   "d": "Drengen dykker ned efter stenen.",
    "v": [
     "dükk"
    ],
    "s": "ns"
   },
   "faasten": {
+   "e": "Hand æ faasten, hand hæ it smacht en dråbe.",
+   "d": "Han er ædru, han har ikke smagt en dråbe.",
    "s": "ns"
   },
   "kanske": {
+   "e": "Kanske hand kommer i mårn.",
+   "d": "Måske kommer han i morgen.",
    "s": "ns"
   },
   "solbæ'": {
    "k": "sb",
+   "e": "Moe lavet solbæ'saft.",
+   "d": "Mor lavede solbærsaft.",
    "v": [
     "sålbæ"
    ],
@@ -10074,114 +10356,172 @@
   },
   "want": {
    "k": "vb",
+   "e": "Æ want en skrue te å gør det færre.",
+   "d": "Jeg mangler en skrue til at gøre det færdigt.",
    "s": "ns"
   },
   "liich": {
    "k": "sb",
+   "e": "Æ liich lå i æ kjierk inntil begrawelsen.",
+   "d": "Liget lå i kirken indtil begravelsen.",
    "s": "ns"
   },
   "åll Daw": {
+   "e": "Hand kommer åll Daw for sent.",
+   "d": "Han kommer altid for sent.",
    "s": "ns"
   },
   "dask": {
    "k": "vb",
+   "e": "Hun dask ham øwe æ fingre.",
+   "d": "Hun daskede ham over fingrene.",
    "s": "ns"
   },
   "knupp": {
    "k": "sb",
+   "e": "Æ rose hæ fåt manne knupp.",
+   "d": "Rosen har fået mange knopper.",
    "s": "ns"
   },
   "snooch": {
    "k": "sb",
+   "e": "Vi så en snooch ve æ sø.",
+   "d": "Vi så en snog ved søen.",
    "s": "ns"
   },
   "risthaande": {
+   "e": "Hand æ blewn så risthaande å æ gamle daw.",
+   "d": "Han er blevet så rysthåndet på sine gamle dage.",
    "s": "ns"
   },
   "føøn": {
    "k": "sb",
+   "e": "Æ føøn blomstre ue i æ mose.",
+   "d": "Kærulden blomstrer ude i mosen.",
    "s": "ns"
   },
   "latt": {
    "k": "sb",
+   "e": "Søm en latt å å æ taw.",
+   "d": "Søm en lægte på taget.",
    "s": "ns"
   },
   "bloster": {
    "k": "sb",
+   "e": "Æ bloster står så fint ue i æ rugmark.",
+   "d": "Blosteret står så fint ude i rugmarken.",
    "s": "ns"
   },
   "pukkel": {
    "k": "sb",
+   "e": "Hand hæ fåt en pukkel å æ ryk a å sedde ve æ computer.",
+   "d": "Han har fået en pukkel på ryggen af at sidde ved computeren.",
    "s": "ns"
   },
   "drøj": {
+   "e": "Det wo en drøj daw å æ arbej.",
+   "d": "Det var en drøj dag på arbejdet.",
    "s": "ns"
   },
   "taaf": {
    "k": "vb",
+   "e": "Pas å, do taaf æ kopp!",
+   "d": "Pas på, du taber koppen!",
    "s": "ns"
   },
   "snupduk": {
    "k": "sb",
+   "e": "Hand pudset næsen i sin snupduk.",
+   "d": "Han pudsede næsen i sit lommetørklæde.",
    "s": "ns"
   },
   "holk": {
    "k": "vb",
+   "e": "Løøf, så ka do nok holk ham.",
+   "d": "Løb, så kan du nok indhente ham.",
    "s": "ns"
   },
   "sjapp": {
    "k": "sb",
+   "e": "Æ waj æ fuld a sjapp ætte æ snee.",
+   "d": "Vejen er fuld af sjap efter sneen.",
    "s": "ns"
   },
   "rist": {
    "k": "vb",
+   "e": "Æ æ så kold, æ rist.",
+   "d": "Jeg er så kold, jeg ryster.",
    "s": "ns"
   },
   "tarregrøe": {
    "k": "sb",
+   "e": "Bestemoe kooch tarregrøe om lørde.",
+   "d": "Bedstemor kogte boghvedegrød om lørdagen.",
    "s": "ns"
   },
   "row": {
    "k": "sb",
+   "e": "Æ row stoe høj å æ mark.",
+   "d": "Rugen står højt på marken.",
    "s": "ns"
   },
   "liich-ue": {
+   "e": "Do ska bå gå liich-ue, så kommer do te æ kjierk.",
+   "d": "Du skal bare gå ligeud, så kommer du til kirken.",
    "s": "ns"
   },
   "roe": {
    "k": "sb",
+   "e": "Æ træ hæ manne roe.",
+   "d": "Træet har mange rødder.",
    "v": [
     "roj"
    ],
    "s": "ns"
   },
   "fatte": {
+   "e": "Di vå fatte, men di vå glaj.",
+   "d": "De var fattige, men de var glade.",
    "s": "ns"
   },
   "fee": {
+   "e": "Det vå en fee steg te jul.",
+   "d": "Det var en fed steg til jul.",
    "s": "ns"
   },
   "hejse": {
    "k": "sb",
+   "e": "Æ hø stoe i hejse å æ mark.",
+   "d": "Høet står i høstakke på marken.",
    "s": "ns"
   },
   "ærchen sæ": {
    "k": "vb",
+   "e": "Do ska it ærchen dæ øwe det.",
+   "d": "Du skal ikke ærgre dig over det.",
    "s": "ns"
   },
   "e-lidde-widde": {
+   "e": "Æ fik kun e-lidde-widde kach.",
+   "d": "Jeg fik kun en lille smule kage.",
    "s": "ns"
   },
   "bennek a'": {
    "k": "vb",
+   "e": "Hand bennek a, så snat hand si' æ politi.",
+   "d": "Han benede af, så snart han så politiet.",
    "s": "ns"
   },
   "téblumme": {
    "k": "sb",
+   "e": "Æ téblumme blomstre i æ grøft om fowåe.",
+   "d": "Kodriverne blomstrer i grøften om foråret.",
    "s": "ns"
   },
   "kæe": {
    "k": "sb",
+   "e": "Hun haj en guldkæe om æ hals.",
+   "d": "Hun havde en guldkæde om halsen.",
    "v": [
     "halskæe"
    ],
@@ -10189,16 +10529,24 @@
   },
   "bråål": {
    "k": "vb",
+   "e": "Æ ko stoe å bråål i æ stald.",
+   "d": "Koen stod og brølede i stalden.",
    "s": "ns"
   },
   "stamm": {
    "k": "vb",
+   "e": "Hand stamme, nå hand bløwe nervøs.",
+   "d": "Han stammer, når han bliver nervøs.",
    "s": "ns"
   },
   "naue": {
+   "e": "Hæ do naue å saj?",
+   "d": "Har du noget at sige?",
    "s": "ns"
   },
   "rysselt": {
+   "e": "Det vå rysselt å si'.",
+   "d": "Det var gruligt at se.",
    "v": [
     "grule",
     "rüsselt"
@@ -10206,39 +10554,59 @@
    "s": "ns"
   },
   "listle": {
+   "e": "Det vå en listle knejt, ham dæ.",
+   "d": "Det var en listig dreng, ham der.",
    "s": "ns"
   },
   "wiint": {
    "k": "vb",
+   "e": "Æ ka it wiint længe meje.",
+   "d": "Jeg kan ikke vente meget længere.",
    "s": "ns"
   },
   "nok": {
+   "e": "Hand kommer nok i mårn.",
+   "d": "Han kommer nok i morgen.",
    "s": "ns"
   },
   "slubbert": {
    "k": "sb",
+   "e": "Hand æ en rigtig slubbert.",
+   "d": "Han er en rigtig slubbert.",
    "s": "ns"
   },
   "spetakkel": {
    "k": "sb",
+   "e": "Hold op mæ det spetakkel!",
+   "d": "Hold op med det spektakel!",
    "s": "ns"
   },
   "kissbæ'": {
    "k": "sb",
+   "e": "Vi plukket kissbæ' i æ hawe.",
+   "d": "Vi plukkede kirsebær i haven.",
    "s": "ns"
   },
   "lojle": {
+   "e": "Det vå lojle, at hand it kom.",
+   "d": "Det var løjerligt, at han ikke kom.",
    "s": "ns"
   },
   "échern": {
    "k": "sb",
+   "e": "En échern løøf op i æ træ.",
+   "d": "Et egern løb op i træet.",
    "s": "ns"
   },
   "bachedde": {
+   "e": "Vi drikke kaffe bachedde.",
+   "d": "Vi drikker kaffe bagefter.",
    "s": "ns"
   },
   "sjatt": {
    "k": "sb",
+   "e": "Ka æ få en sjatt mælk i æ kaffe?",
+   "d": "Kan jeg få en sjat mælk i kaffen?",
    "v": [
     "slatt"
    ],
@@ -10246,24 +10614,36 @@
   },
   "fawl": {
    "k": "sb",
+   "e": "En fawl sedde å æ tawryg.",
+   "d": "En fugl sidder på tagryggen.",
    "s": "ns"
   },
   "grauw": {
+   "e": "Hand æ lidt grauw i æ mund.",
+   "d": "Han er lidt grov i munden.",
    "s": "ns"
   },
   "lååsk": {
+   "e": "Æ hest løøf lååsk.",
+   "d": "Hesten løb løbsk.",
    "s": "ns"
   },
   "krå": {
    "k": "vb",
+   "e": "Hand prøwt å krå mæ te å køf hans biel.",
+   "d": "Han prøvede at overtale mig til at købe hans bil.",
    "s": "ns"
   },
   "fo'slaw": {
    "k": "sb",
+   "e": "Hæ do et bedre fo'slaw?",
+   "d": "Har du et bedre forslag?",
    "s": "ns"
   },
   "pismye": {
    "k": "sb",
+   "e": "Dæ æ pismye ålle stejer i æ køkken.",
+   "d": "Der er myrer overalt i køkkenet.",
    "v": [
     "pismüe"
    ],
@@ -10271,6 +10651,8 @@
   },
   "mulwrympel": {
    "k": "sb",
+   "e": "Æ plet æ fuld a mulwrympel.",
+   "d": "Græsplænen er fuld af muldvarpeskud.",
    "v": [
     "mulwrümpel"
    ],
@@ -10278,30 +10660,44 @@
   },
   "twii": {
    "k": "vb",
+   "e": "Æ twii å, om det ka la sæ gør.",
+   "d": "Jeg tvivler på, om det kan lade sig gøre.",
    "s": "ns"
   },
   "klése": {
+   "e": "Mi fingre æ helt klése a æ honning.",
+   "d": "Mine fingre er helt klæbrige af honningen.",
    "s": "ns"
   },
   "tissel": {
    "k": "sb",
+   "e": "Pas å, dæ æ tissel i æ grøft.",
+   "d": "Pas på, der er tidsler i grøften.",
    "s": "ns"
   },
   "plauw": {
    "k": "sb",
+   "e": "Fae plauw æ mark mæ æ ny plauw.",
+   "d": "Far pløjede marken med den nye plov.",
    "s": "ns"
   },
   "snaps": {
    "k": "sb",
+   "e": "Vi fik en snaps te æ sild.",
+   "d": "Vi fik en snaps til silden.",
    "s": "ns"
   },
   "nysgiere": {
+   "e": "Wæ nå it så nysgiere!",
+   "d": "Vær nu ikke så nysgerrig!",
    "v": [
     "nüsgiere"
    ],
    "s": "ns"
   },
   "nejsvis": {
+   "e": "Æ piich wo lidt nejsvis.",
+   "d": "Pigen var lidt næsvis.",
    "v": [
     "najsvis"
    ],
@@ -10309,17 +10705,25 @@
   },
   "slump": {
    "k": "vb",
+   "e": "Det slump sæ, at vi mødtes.",
+   "d": "Det slumpede sig, at vi mødtes.",
    "s": "ns"
   },
   "elliuwell": {
+   "e": "Det rinne, men vi gik ue elliuwell.",
+   "d": "Det regnede, men vi gik ud alligevel.",
    "s": "ns"
   },
   "knast": {
    "k": "sb",
+   "e": "Dæ æ en knast i æ brædt.",
+   "d": "Der er en knast i brættet.",
    "s": "ns"
   },
   "hjaart": {
    "k": "sb",
+   "e": "Hun hæ et hjaart a guld.",
+   "d": "Hun har et hjerte af guld.",
    "v": [
     "hjæært"
    ],
@@ -10327,17 +10731,25 @@
   },
   "buddeliuw": {
    "k": "sb",
+   "e": "Hand gnide sæ å æ buddeliuw ætte æ mar.",
+   "d": "Han gned sig på maven efter maden.",
    "s": "ns"
   },
   "skipper": {
    "k": "sb",
+   "e": "Hand wo skipper å en fiskekutter.",
+   "d": "Han var skipper på en fiskekutter.",
    "s": "ns"
   },
   "løjt": {
    "k": "vb",
+   "e": "Hjælp mæ lich å løjt æ kass.",
+   "d": "Hjælp mig lige at løfte kassen.",
    "s": "ns"
   },
   "dyyf": {
+   "e": "Æ wand æ dyyf hee.",
+   "d": "Vandet er dybt her.",
    "v": [
     "düüf"
    ],
@@ -10345,13 +10757,19 @@
   },
   "søøn": {
    "k": "sb",
+   "e": "Det æ en søøn å smid mar ue.",
+   "d": "Det er synd at smide mad ud.",
    "s": "ns"
   },
   "glaaj": {
+   "e": "Æ æ så glaaj, do kom.",
+   "d": "Jeg er så glad, du kom.",
    "s": "ns"
   },
   "winne": {
    "k": "sb",
+   "e": "Luk æ winne, det træk.",
+   "d": "Luk vinduet, det trækker.",
    "v": [
     "wenn",
     "wonæe"
@@ -10360,26 +10778,38 @@
   },
   "kachel": {
    "k": "vb",
+   "e": "Æ høns kachel i æ gåe.",
+   "d": "Hønsene kagler i gården.",
    "s": "ns"
   },
   "nære": {
+   "e": "Hand æ så nære, hand ka it unde dæ en kopp kaffe.",
+   "d": "Han er så nærig, han kan ikke unde dig en kop kaffe.",
    "s": "ns"
   },
   "brææch": {
    "k": "vb",
+   "e": "Æ laam stoe å brææch.",
+   "d": "Lammene stod og brægede.",
    "s": "ns"
   },
   "wild'": {
    "k": "vb",
+   "e": "Æ well it hjem enno.",
+   "d": "Jeg vil ikke hjem endnu.",
    "v": [
     "æ well"
    ],
    "s": "ns"
   },
   "geliks": {
+   "e": "Kom geliks, æ mar æ klaa!",
+   "d": "Kom straks, maden er klar!",
    "s": "ns"
   },
   "fo'sløchen": {
+   "e": "Æ hujnn æ så fo'sløchen, den æe ålt.",
+   "d": "Hunden er så forslugen, den æder alt.",
    "v": [
     "fo'slucht"
    ],
@@ -10387,29 +10817,43 @@
   },
   "tøw'": {
    "k": "vb",
+   "e": "Tøw' lich lidt, æ kommer.",
+   "d": "Vent lige lidt, jeg kommer.",
    "s": "ns"
   },
   "en hyppet skefuld": {
+   "e": "Kom en hyppet skefuld sukke i æ kaffe.",
+   "d": "Kom en skefuld sukker med top i kaffen.",
    "v": [
     "en hüppet skefuld"
    ],
    "s": "ns"
   },
   "tussle": {
+   "e": "Dit hoe æ hiel tussle i mårn.",
+   "d": "Dit hår er helt uredt i morges.",
    "s": "ns"
   },
   "jumbe": {
    "k": "sb",
+   "e": "Fae kyt te mark i æ jumbe.",
+   "d": "Far kørte til marken i jumben.",
    "s": "ns"
   },
   "lich'": {
    "k": "vb",
+   "e": "Æ bog lich å æ boe.",
+   "d": "Bogen ligger på bordet.",
    "s": "ns"
   },
   "frej fo' mæ!": {
+   "e": "Frej fo' mæ! raabt æ knejt å løøf te æ mål.",
+   "d": "Fri for mig! råbte drengen og løb til målet.",
    "s": "ns"
   },
   "lummer": {
+   "e": "Det æ så lummer i daw, vi fæe nok tordenwæe.",
+   "d": "Det er så lummert i dag, vi får nok tordenvejr.",
    "v": [
     "lumme"
    ],
@@ -10417,17 +10861,25 @@
   },
   "poot": {
    "k": "sb",
+   "e": "Æ hujnn gaf mæ æ poot.",
+   "d": "Hunden gav mig poten.",
    "s": "ns"
   },
   "mørng": {
    "k": "sb",
+   "e": "Kyt æ much ue å æ mørng.",
+   "d": "Kør møget ud på møddingen.",
    "s": "ns"
   },
   "boost": {
    "k": "sb",
+   "e": "Hvo æ mi hoeboost?",
+   "d": "Hvor er min hårbørste?",
    "s": "ns"
   },
   "sprychel": {
+   "e": "Æ kiks æ sprychel å goj.",
+   "d": "Kiksene er sprøde og gode.",
    "v": [
     "sprøj",
     "sprüchel"
@@ -10436,10 +10888,14 @@
   },
   "renngaff": {
    "k": "sb",
+   "e": "Æ wand løøf ne i æ renngaff.",
+   "d": "Vandet løber ned i afløbet.",
    "s": "ns"
   },
   "woot": {
    "k": "sb",
+   "e": "Hand hæ en woot å æ finge.",
+   "d": "Han har en vorte på fingeren.",
    "v": [
     "oot"
    ],
@@ -10447,49 +10903,73 @@
   },
   "awt": {
    "k": "sb",
+   "e": "Do ska gi' awt å, wo do gæe.",
+   "d": "Du skal give agt på, hvor du går.",
    "s": "ns"
   },
   "bassel": {
    "k": "sb",
+   "e": "Hun ligge i bassel.",
+   "d": "Hun ligger i barsel.",
    "s": "ns"
   },
   "det jenn mè det andt": {
+   "e": "Hand kom mæ det jenn mè det andt, så vi snakket længe.",
+   "d": "Han kom med det ene og det andet, så vi snakkede længe.",
    "s": "ns"
   },
   "lyssen": {
    "k": "sb",
+   "e": "Æ lyssen slow ne i æ træ.",
+   "d": "Lynet slog ned i træet.",
    "v": [
     "lüssen"
    ],
    "s": "ns"
   },
   "swejn": {
+   "e": "Æ skjoert æ hiel swejn.",
+   "d": "Skjorten er helt sveden.",
    "s": "ns"
   },
   "liichtwoorn": {
    "k": "sb",
+   "e": "Æ hæ en liichtwoorn å æ lill' tå.",
+   "d": "Jeg har en ligtorn på den lille tå.",
    "s": "ns"
   },
   "wunne": {
    "k": "sb",
+   "e": "Det æ et wunne, at æ biel endnu kyye.",
+   "d": "Det er et under, at bilen endnu kører.",
    "s": "ns"
   },
   "høøch": {
    "k": "sb",
+   "e": "En høøch kredse øwe æ mark.",
+   "d": "En høg kredser over marken.",
    "s": "ns"
   },
   "kabuff": {
    "k": "sb",
+   "e": "Hand bo i et lill' kabuff unne æ taw.",
+   "d": "Han bor i et lille kabuff under taget.",
    "s": "ns"
   },
   "morn'al": {
+   "e": "Vi ska afsteje morn'al.",
+   "d": "Vi skal afsted i morgen tidlig.",
    "s": "ns"
   },
   "e'bach": {
+   "e": "Æ cykel stoe e'bach æ hus.",
+   "d": "Cyklen står bagved huset.",
    "s": "ns"
   },
   "lej": {
    "k": "sb",
+   "e": "Luk æ lej, så æ kør it kommer ue.",
+   "d": "Luk leddet, så køerne ikke kommer ud.",
    "v": [
     "lejgaff"
    ],
@@ -10497,47 +10977,71 @@
   },
   "pakkenellkene": {
    "k": "sb",
+   "e": "Vi ska ha ålle wores pakkenellkene mæ å ferie.",
+   "d": "Vi skal have alle vores pakkenelliker med på ferie.",
    "s": "ns"
   },
   "slauw": {
    "k": "sb",
+   "e": "Hva slauw kach æ det?",
+   "d": "Hvad slags kage er det?",
    "s": "ns"
   },
   "besøch": {
    "k": "sb",
+   "e": "Vi fæe besøch å synde.",
+   "d": "Vi får besøgende på søndag.",
    "s": "ns"
   },
   "sweenk": {
    "k": "sb",
+   "e": "Æ bøen sedde i æ sweenk i æ hawe.",
+   "d": "Børnene sidder i gyngen i haven.",
    "s": "ns"
   },
   "skubb": {
    "k": "vb",
+   "e": "Lach wæ å skubb!",
+   "d": "Lad være med at skubbe!",
    "s": "ns"
   },
   "kallekut": {
    "k": "sb",
+   "e": "Vi fæe kallekut te jul.",
+   "d": "Vi får kalkun til jul.",
    "s": "ns"
   },
   "linne": {
+   "e": "Hun æ så linne som en kat.",
+   "d": "Hun er så smidig som en kat.",
    "s": "ns"
   },
   "lorbass": {
    "k": "sb",
+   "e": "Hand æ en rigtig lorbass.",
+   "d": "Han er en rigtig filur.",
    "s": "ns"
   },
   "summefawl": {
    "k": "sb",
+   "e": "En summefawl satte sæ å æ blomst.",
+   "d": "En sommerfugl satte sig på blomsten.",
    "s": "ns"
   },
   "raachels": {
    "k": "sb",
+   "e": "Smid det raachels ue!",
+   "d": "Smid det ragelse ud!",
    "s": "ns"
   },
   "gild": {
+   "e": "Hun æ så gild, hun hjælpe ålle.",
+   "d": "Hun er så godhjertet, hun hjælper alle.",
    "s": "ns"
   },
   "edde": {
+   "e": "Æ kommer edde æ arbej.",
+   "d": "Jeg kommer efter arbejdet.",
    "v": [
     "ette"
    ],
@@ -10545,6 +11049,8 @@
   },
   "wow": {
    "k": "vb",
+   "e": "Æ tø it wow å spring.",
+   "d": "Jeg tør ikke vove at springe.",
    "v": [
     "vow"
    ],
@@ -10552,43 +11058,63 @@
   },
   "sol": {
    "k": "sb",
+   "e": "Æ sol skinne i daw.",
+   "d": "Solen skinner i dag.",
    "s": "ns"
   },
   "græsle": {
+   "e": "Det vå et græsle wæe i gåe.",
+   "d": "Det var et græsseligt vejr i går.",
    "s": "ns"
   },
   "tååch": {
    "k": "sb",
+   "e": "Dæ ligge tååch øwe æ fjord.",
+   "d": "Der ligger tåge over fjorden.",
    "s": "ns"
   },
   "graan": {
    "k": "sb",
+   "e": "Dæ æ it et graan sukke tebach.",
+   "d": "Der er ikke en smule sukker tilbage.",
    "v": [
     "et lille Graan"
    ],
    "s": "ns"
   },
   "omsinds": {
+   "e": "Hand bløw omsinds å kom alligewell.",
+   "d": "Han blev omsind og kom alligevel.",
    "s": "ns"
   },
   "trollblumme": {
    "k": "sb",
+   "e": "Æ trollblumme stoe gul i æ grøft.",
+   "d": "Fandens mælkebøtter står gule i grøften.",
    "s": "ns"
   },
   "tammes-i-e-Gjæe": {
    "k": "sb",
+   "e": "En tammes-i-e-Gjæe sang i æ hæk.",
+   "d": "En gærdesmutte sang i hækken.",
    "s": "ns"
   },
   "kwoorn": {
    "k": "sb",
+   "e": "Æ kwoorn æ moden å ka høstes.",
+   "d": "Kornet er modent og kan høstes.",
    "s": "ns"
   },
   "mett": {
    "k": "sb",
+   "e": "Æ mett hæ spist hul i mi uldtrøj.",
+   "d": "Møllet har spist hul i min uldtrøje.",
    "s": "ns"
   },
   "fikkduk": {
    "k": "sb",
+   "e": "Hand tog en fikkduk op a æ fæk.",
+   "d": "Han tog et lommetørklæde op af lommen.",
    "v": [
     "snuppduk"
    ],
@@ -10596,22 +11122,32 @@
   },
   "laaw-Vand": {
    "k": "sb",
+   "e": "Ve laaw-Vand ka do gå ue te æ sandbank.",
+   "d": "Ved lavvande kan du gå ud til sandbanken.",
    "s": "ns"
   },
   "stol": {
    "k": "sb",
+   "e": "Sæt dæ å æ stol.",
+   "d": "Sæt dig på stolen.",
    "s": "ns"
   },
   "knæpp": {
    "k": "vb",
+   "e": "Pas å, do knæpp æ pind.",
+   "d": "Pas på, du knækker pinden.",
    "s": "ns"
   },
   "anstalde": {
    "k": "sb",
+   "e": "Hand gjue mange anstalde for å få det te å gå.",
+   "d": "Han gjorde mange foranstaltninger for at få det til at gå.",
    "s": "ns"
   },
   "gryy": {
    "k": "sb",
+   "e": "Æ supp kooche i æ gryy.",
+   "d": "Suppen koger i gryden.",
    "v": [
     "grüü"
    ],
@@ -10619,85 +11155,129 @@
   },
   "minneskensbørn": {
    "k": "sb",
+   "e": "Hvo æ ålle æ minneskensbørn henne?",
+   "d": "Hvor er alle menneskensbørn henne?",
    "s": "ns"
   },
   "uldgrejs": {
    "k": "sb",
+   "e": "Æ mose wo hwid a uldgrejs.",
+   "d": "Mosen var hvid af kæruld.",
    "s": "ns"
   },
   "muk": {
    "k": "sb",
+   "e": "Hand drak øl a et muk.",
+   "d": "Han drak øl af et bæger.",
    "s": "ns"
   },
   "re'le": {
+   "e": "Hand æ en re'le mann.",
+   "d": "Han er en redelig mand.",
    "s": "ns"
   },
   "dwalle (?)": {
+   "e": "Æ ble helt dwalle a al det slik.",
+   "d": "Jeg blev helt vammel af alt det slik.",
    "s": "ns"
   },
   "gnii": {
    "k": "vb",
+   "e": "Gnii æ plet, så gæe den væk.",
+   "d": "Gnid pletten, så går den væk.",
    "s": "ns"
   },
   "kluns": {
    "k": "sb",
+   "e": "Hva æ det for et kluns, do hæ å?",
+   "d": "Hvad er det for noget kluns, du har på?",
    "s": "ns"
   },
   "hammel up mè": {
    "k": "vb",
+   "e": "Hand ka it hammel up mè hans broe.",
+   "d": "Han kan ikke hamle op med sin bror.",
    "s": "ns"
   },
   "farre": {
    "k": "sb",
+   "e": "Hva farre hæ æ biel?",
+   "d": "Hvilken farve har bilen?",
    "s": "ns"
   },
   "liich-te": {
+   "e": "Det æ liich-te, do ska bå trykk hee.",
+   "d": "Det er ligetil, du skal bare trykke her.",
    "s": "ns"
   },
   "laachen": {
    "k": "sb",
+   "e": "Læch et rent laachen å æ seng.",
+   "d": "Læg et rent lagen på sengen.",
    "s": "ns"
   },
   "gooj": {
+   "e": "Det wo en gooj daw.",
+   "d": "Det var en god dag.",
    "s": "ns"
   },
   "hansbæ'": {
    "k": "sb",
+   "e": "Vi plukket hansbæ' te gelé.",
+   "d": "Vi plukkede ribs til gelé.",
    "s": "ns"
   },
   "klaer": {
    "k": "vb",
+   "e": "Æ knejt klaer op i æ træ.",
+   "d": "Drengen klatrer op i træet.",
    "s": "ns"
   },
   "pind": {
    "k": "sb",
+   "e": "Hand slo mæ en pind.",
+   "d": "Han slog med en pind.",
    "s": "ns"
   },
   "tovand": {
    "k": "sb",
+   "e": "Hæld æ tovand ue i æ renngaff.",
+   "d": "Hæld opvaskevandet ud i afløbet.",
    "s": "ns"
   },
   "fe'e": {
    "k": "sb",
+   "e": "Dæ wo fe'e ålle stejer ætte pudekampen.",
+   "d": "Der var fjer overalt efter pudekampen.",
    "s": "ns"
   },
   "klaaw": {
    "k": "vb",
+   "e": "Hand gæe åltins å klaaw.",
+   "d": "Han går altid og klager.",
    "s": "ns"
   },
   "høkk": {
    "k": "vb",
+   "e": "Høkk lidt, så æ ås ka sedde.",
+   "d": "Flyt dig lidt, så jeg også kan sidde.",
    "s": "ns"
   },
   "bléch": {
+   "e": "Do æ så bléch, æ do syg?",
+   "d": "Du er så bleg, er du syg?",
    "s": "ns"
   },
   "disk": {
    "k": "sb",
+   "e": "Hun stoe bach æ disk i æ butik.",
+   "d": "Hun stod bag disken i butikken.",
    "s": "ns"
   },
   "saerl": {
    "k": "sb",
+   "e": "Hand svang sæ op i æ saerl.",
+   "d": "Han svang sig op i sadlen.",
    "v": [
     "sajl"
    ],
@@ -10705,25 +11285,37 @@
   },
   "bedue": {
    "k": "vb",
+   "e": "Hun bedue, at hun it ku kumm.",
+   "d": "Hun beklagede, at hun ikke kunne komme.",
    "s": "ns"
   },
   "seje": {
    "k": "sb",
+   "e": "Bestefae haj manne gamle seje.",
+   "d": "Bedstefar havde mange gamle talemåder.",
    "s": "ns"
   },
   "diich": {
    "k": "sb",
+   "e": "Vi gik en tur å æ diich.",
+   "d": "Vi gik en tur på diget.",
    "s": "ns"
   },
   "fo'gafft": {
+   "e": "Hand æ hiel fo'gafft i hinnes.",
+   "d": "Han er helt forelsket i hende.",
    "s": "ns"
   },
   "liim": {
    "k": "sb",
+   "e": "Fej æ gull mæ æ liim.",
+   "d": "Fej gulvet med kosten.",
    "s": "ns"
   },
   "ruer": {
    "k": "sb",
+   "e": "Hand spillet ruer ue.",
+   "d": "Han spillede ruder ud.",
    "v": [
     "(Pl.) Rurre"
    ],
@@ -10731,14 +11323,20 @@
   },
   "siifjell": {
    "k": "sb",
+   "e": "Læch æ siifjell å æ wuun.",
+   "d": "Læg sidebrættet på vognen.",
    "s": "ns"
   },
   "buul": {
    "k": "sb",
+   "e": "Dæ æ kommen en buul i æ biel.",
+   "d": "Der er kommet en bule i bilen.",
    "s": "ns"
   },
   "purrswår": {
    "k": "sb",
+   "e": "Sæt et rent purrswår å æ pue.",
+   "d": "Sæt et rent pudevår på puden.",
    "v": [
     "puuwår"
    ],
@@ -10746,81 +11344,121 @@
   },
   "padde": {
    "k": "sb",
+   "e": "Æ padde kwække i æ dam.",
+   "d": "Padderne kvækker i dammen.",
    "v": [
     "pajje"
    ],
    "s": "ns"
   },
   "drææfe": {
+   "e": "Hand æ drææfe, hand gæe å snakk om det sam' hele tiden.",
+   "d": "Han er drævende, han går og snakker om det samme hele tiden.",
    "s": "ns"
   },
   "bej": {
    "k": "vb",
+   "e": "Æ will bej dæ om å hjælp mæ.",
+   "d": "Jeg vil bede dig om at hjælpe mig.",
    "s": "ns"
   },
   "joo": {
+   "e": "Joo, det ka do tro!",
+   "d": "Jovist, det kan du tro!",
    "s": "ns"
   },
   "gnask": {
    "k": "vb",
+   "e": "Æ hujnn ligge å gnask å et ben.",
+   "d": "Hunden ligger og gnasker på et ben.",
    "s": "ns"
   },
   "flauw": {
+   "e": "Æ wo helt flauw øwe det.",
+   "d": "Jeg var helt flov over det.",
    "s": "ns"
   },
   "waachen": {
+   "e": "Æ ligge waachen hiel natten.",
+   "d": "Jeg lå vågen hele natten.",
    "s": "ns"
   },
   "sluk": {
    "k": "sb",
+   "e": "Gi' mæ lich en sluk wand.",
+   "d": "Giv mig lige en slurk vand.",
    "s": "ns"
   },
   "flø'e": {
    "k": "sb",
+   "e": "Vil do ha flø'e i æ kaffe?",
+   "d": "Vil du have fløde i kaffen?",
    "s": "ns"
   },
   "nell'": {
+   "e": "Hand æ helt nell', ham dæ.",
+   "d": "Han er helt gal i hovedet, ham der.",
    "s": "ns"
   },
   "snakk": {
    "k": "vb",
+   "e": "Vi sedde å snakk te langt ue å æ nat.",
+   "d": "Vi sad og snakkede til langt ud på natten.",
    "s": "ns"
   },
   "gås": {
    "k": "sb",
+   "e": "Æ gjiss gæe å æ maaj.",
+   "d": "Gæssene går på engen.",
    "v": [
     "gjiss"
    ],
    "s": "ns"
   },
   "fejt": {
+   "e": "Det vå fejt goj kach.",
+   "d": "Det var meget god kage.",
    "s": "ns"
   },
   "skøe": {
    "k": "sb",
+   "e": "Æ barn sedde i moes skøe.",
+   "d": "Barnet sidder i mors skød.",
    "s": "ns"
   },
   "bund": {
    "k": "vb",
+   "e": "Hee ka do it bund.",
+   "d": "Her kan du ikke bunde.",
    "s": "ns"
   },
   "klooch": {
+   "e": "Hun æ klooch, hun læse ålt.",
+   "d": "Hun er klog, hun læser alt.",
    "s": "ns"
   },
   "kro": {
    "k": "sb",
+   "e": "Vi spist unnen å æ kro.",
+   "d": "Vi spiste middag på kroen.",
    "s": "ns"
   },
   "laaj": {
    "k": "sb",
+   "e": "Æ hø ligge i æ laaj.",
+   "d": "Høet ligger i laden.",
    "s": "ns"
   },
   "høwl": {
    "k": "sb",
+   "e": "Fae høwlet æ dø mæ sin høwl.",
+   "d": "Far høvlede døren med sin høvl.",
    "s": "ns"
   },
   "kyys": {
    "k": "vb",
+   "e": "Hand prøwt å kyys æ bøen mæ historie om spøchels.",
+   "d": "Han prøvede at kyse børnene med historier om spøgelser.",
    "v": [
     "küüs"
    ],
@@ -10828,10 +11466,14 @@
   },
   "haaus": {
    "k": "vb",
+   "e": "Haaus å køf mælk!",
+   "d": "Husk at købe mælk!",
    "s": "ns"
   },
   "tyffle": {
    "k": "sb",
+   "e": "Tach dine tyffle å, æ gull æ kold.",
+   "d": "Tag dine tøfler på, gulvet er koldt.",
    "v": [
     "tüffle"
    ],
@@ -10839,57 +11481,85 @@
   },
   "kaninken": {
    "k": "sb",
+   "e": "Æ bøen hæ en kaninken i et bur.",
+   "d": "Børnene har en kanin i et bur.",
    "s": "ns"
   },
   "buun": {
    "k": "sb",
+   "e": "Bedstefae vå buun ue ve Hoptrup.",
+   "d": "Bedstefar var bonde ude ved Hoptrup.",
    "s": "ns"
   },
   "kejtuss": {
    "k": "sb",
+   "e": "Hand skrywe mæ æ kejtuss.",
+   "d": "Han skriver med kejten.",
    "s": "ns"
   },
   "trempel": {
    "k": "sb",
+   "e": "Pas å æ trempel, do falle!",
+   "d": "Pas på dørtrinnet, du falder!",
    "s": "ns"
   },
   "gebuusdau": {
    "k": "sb",
+   "e": "Teløk mæ din gebuusdau!",
+   "d": "Tillykke med din fødselsdag!",
    "s": "ns"
   },
   "bævl å": {
    "k": "vb",
+   "e": "Hand bævl å mæ æ gamle traktor hele daw.",
+   "d": "Han bøvlede med den gamle traktor hele dagen.",
    "s": "ns"
   },
   "lossen": {
    "k": "vb",
+   "e": "Æ ka it lossen æ opgav.",
+   "d": "Jeg kan ikke løse opgaven.",
    "s": "ns"
   },
   "pell": {
    "k": "vb",
+   "e": "Lach wæ å pell i æ næs!",
+   "d": "Lad være med at pille næse!",
    "s": "ns"
   },
   "mell'ma'": {
    "k": "sb",
+   "e": "Moe smøet en mell'ma' te mæ.",
+   "d": "Mor smurte en mellemmad til mig.",
    "s": "ns"
   },
   "reen": {
    "k": "sb",
+   "e": "Æ reen tromme å æ taw.",
+   "d": "Regnen trommer på taget.",
    "s": "ns"
   },
   "jiuwe": {
    "k": "sb",
+   "e": "Æ ko hæ et stoet jiuwe.",
+   "d": "Koen har et stort yver.",
    "s": "ns"
   },
   "sløøjf": {
    "k": "sb",
+   "e": "Hun haj en rø sløøjf i hoe.",
+   "d": "Hun havde en rød sløjfe i håret.",
    "s": "ns"
   },
   "tedåde": {
    "k": "sb",
+   "e": "Æ hæ ålle æ tedåde te æ kach.",
+   "d": "Jeg har alle ingredienserne til kagen.",
    "s": "ns"
   },
   "dychde": {
+   "e": "Hun æ godt nok dychde te å bach.",
+   "d": "Hun er godt nok dygtig til at bage.",
    "v": [
     "düchde",
     "døchde"
@@ -10897,47 +11567,71 @@
    "s": "ns"
   },
   "balstyrig": {
+   "e": "Æ fool æ så balstyrig, den ka it holdes.",
+   "d": "Føllet er så balstyrigt, det kan ikke holdes.",
    "s": "ns"
   },
   "wrii": {
    "k": "vb",
+   "e": "Wrii æ klu godt, før do hæng den op.",
+   "d": "Vrid kluden godt, før du hænger den op.",
    "s": "ns"
   },
   "haaj": {
+   "e": "Hand haaj it tid i gåe.",
+   "d": "Han havde ikke tid i går.",
    "s": "ns"
   },
   "sååI": {
    "k": "sb",
+   "e": "Dæ vå bal i æ sååI å æ kro.",
+   "d": "Der var bal i salen på kroen.",
    "s": "ns"
   },
   "klummere": {
+   "e": "Hand æ så klummere, hand taaf ålting.",
+   "d": "Han er så klodset, han taber alting.",
    "s": "ns"
   },
   "sichtebrø'": {
    "k": "sb",
+   "e": "Vi fik sichtebrø' mæ smøe å ost.",
+   "d": "Vi fik sigtebrød med smør og ost.",
    "s": "ns"
   },
   "louw": {
    "k": "vb",
+   "e": "Do louwe å kumm i mårn!",
+   "d": "Du lovede at komme i morgen!",
    "s": "ns"
   },
   "sæchel": {
    "k": "vb",
+   "e": "Æ lill barn sæchel å æ hagesmækk.",
+   "d": "Det lille barn savler på hagesmækken.",
    "s": "ns"
   },
   "satt": {
+   "e": "Tak, æ æ satt.",
+   "d": "Tak, jeg er mæt.",
    "s": "ns"
   },
   "fjell": {
    "k": "sb",
+   "e": "Læch æ fjell ue å æ mørng, så æ krittbar ka kyye.",
+   "d": "Læg brættet ud på møddingen, så trillebøren kan køre.",
    "s": "ns"
   },
   "wajsværk": {
    "k": "sb",
+   "e": "Bestemoe haj wajsværk i æ knæ.",
+   "d": "Bedstemor havde voksværk i knæene.",
    "s": "ns"
   },
   "hyttfa'": {
    "k": "sb",
+   "e": "Æ mælk stoe i æ hyttfa' å bløw te ymer.",
+   "d": "Mælken stod i hyttefadet og blev til tykmælk.",
    "v": [
     "hüttfa'"
    ],
@@ -10945,24 +11639,34 @@
   },
   "ask": {
    "k": "sb",
+   "e": "Hun gjemt æ breve i en ask.",
+   "d": "Hun gemte brevene i en æske.",
    "v": [
     "ææsk"
    ],
    "s": "ns"
   },
   "muule": {
+   "e": "Det æ it muule å nå det i daw.",
+   "d": "Det er ikke muligt at nå det i dag.",
    "s": "ns"
   },
   "hedewich": {
    "k": "sb",
+   "e": "Vi spist hedewich te fastelavn.",
+   "d": "Vi spiste fastelavnsboller til fastelavn.",
    "s": "ns"
   },
   "plukkfisk": {
    "k": "sb",
+   "e": "Vi fæe plukkfisk te narre.",
+   "d": "Vi får plukfisk til aftensmad.",
    "s": "ns"
   },
   "æ tyss": {
    "k": "sb",
+   "e": "Æ tyss, do ska tach en jakk mæ.",
+   "d": "Jeg synes, du skal tage en jakke med.",
    "v": [
     "æ tüss",
     "æ tøss"
@@ -10971,18 +11675,26 @@
   },
   "rutt": {
    "k": "vb",
+   "e": "Hand rutte mæ æ penge.",
+   "d": "Han rutter med pengene.",
    "s": "ns"
   },
   "rummelpott": {
    "k": "sb",
+   "e": "Æ bøen gik rundt mæ rummelpott nytåesawten.",
+   "d": "Børnene gik rundt med rumlepotte nytårsaften.",
    "s": "ns"
   },
   "sluub": {
    "k": "vb",
+   "e": "Hand sluub te sin kaffe.",
+   "d": "Han slurede sin kaffe.",
    "s": "ns"
   },
   "jels": {
    "k": "vb",
+   "e": "Do ska jels å di bestemoe fra mæ.",
+   "d": "Du skal hilse din bedstemor fra mig.",
    "v": [
     "helsen"
    ],
@@ -10990,61 +11702,91 @@
   },
   "stanton": {
    "k": "sb",
+   "e": "Dæ stoe en gammel stanton i æ stow.",
+   "d": "Der står en gammel stanton i stuen.",
    "s": "ns"
   },
   "fåe-hooj": {
    "k": "sb",
+   "e": "Æ fåe hæ fåt fåe-hooj.",
+   "d": "Fårene har fået fåresyge.",
    "s": "ns"
   },
   "pjaskvoe": {
+   "e": "Æ kom jem hiel pjaskvoe.",
+   "d": "Jeg kom hjem helt pjaskvåd.",
    "s": "ns"
   },
   "øøf": {
    "k": "vb",
+   "e": "Hun øøf å æ bøen, at æ mar vå klaa.",
+   "d": "Hun råbte på børnene, at maden var klar.",
    "v": [
     "rååf"
    ],
    "s": "ns"
   },
   "gjeern": {
+   "e": "Æ kommer gjeern å hjælpe.",
+   "d": "Jeg kommer gerne og hjælper.",
    "s": "ns"
   },
   "pisk": {
    "k": "sb",
+   "e": "Kusken smældet mæ æ pisk.",
+   "d": "Kusken smældede med pisken.",
    "s": "ns"
   },
   "minnesk": {
    "k": "sb",
+   "e": "Hun æ et gooj minnesk.",
+   "d": "Hun er et godt menneske.",
    "s": "ns"
   },
   "røjt": {
    "k": "vb",
+   "e": "Hand røjte æ kør ålle mårne.",
+   "d": "Han røgtede køerne hver morgen.",
    "s": "ns"
   },
   "bej(t)": {
    "k": "sb",
+   "e": "Moe sæt kartøffle i et bej i æ hawe.",
+   "d": "Mor satte kartofler i et bed i haven.",
    "s": "ns"
   },
   "øwe": {
+   "e": "Hand sprang øwe æ grøft.",
+   "d": "Han sprang over grøften.",
    "s": "ns"
   },
   "biffer": {
    "k": "vb",
+   "e": "Æ hujnn biffer, så kold æ den.",
+   "d": "Hunden bævrer, så kold er den.",
    "s": "ns"
   },
   "hææw": {
    "k": "vb",
+   "e": "Æ dej ska hææw en tim.",
+   "d": "Dejen skal hæve en time.",
    "s": "ns"
   },
   "effen-ueffen": {
+   "e": "Vi lejet effen-ueffen mæ æ nøe.",
+   "d": "Vi legede par eller upar med nødderne.",
    "s": "ns"
   },
   "fais": {
    "k": "sb",
+   "e": "Æ échern lå æ fais ålle stejer.",
+   "d": "Egernet lod nøddehylstrene ligge alle vegne.",
    "s": "ns"
   },
   "synda'": {
    "k": "sb",
+   "e": "Vi ska i kjierk å synda'.",
+   "d": "Vi skal i kirke på søndag.",
    "v": [
     "sünda'"
    ],
@@ -11052,22 +11794,34 @@
   },
   "lapps": {
    "k": "sb",
+   "e": "Hand æ en rigtig lapps i sit fine tøj.",
+   "d": "Han er en rigtig laps i sit fine tøj.",
    "s": "ns"
   },
   "sjofel": {
+   "e": "Det vå en sjofel ting å gør.",
+   "d": "Det var en sjofel ting at gøre.",
    "s": "ns"
   },
   "awenå": {
+   "e": "Æ bøen sowe awenå.",
+   "d": "Børnene sover ovenpå.",
    "s": "ns"
   },
   "søe": {
+   "e": "Æ jordbæ æ så søe i å.",
+   "d": "Jordbærrene er så søde i år.",
    "s": "ns"
   },
   "ejs": {
+   "e": "Do æ en ejs knejt!",
+   "d": "Du er en uartig dreng!",
    "s": "ns"
   },
   "bèche": {
    "k": "sb",
+   "e": "Hand drak saft a et bèche.",
+   "d": "Han drak saft af et bæger.",
    "v": [
     "bæche"
    ],
@@ -11075,140 +11829,210 @@
   },
   "ti'": {
    "k": "sb",
+   "e": "Æ hæ it ti' i daw.",
+   "d": "Jeg har ikke tid i dag.",
    "s": "ns"
   },
   "feichling": {
    "k": "sb",
+   "e": "Hand æ en feichling, hand tø it nau.",
+   "d": "Han er en kujon, han tør ingenting.",
    "s": "ns"
   },
   "eeld": {
    "k": "sb",
+   "e": "Æ eeld knitre i æ ovn.",
+   "d": "Ilden knitrer i ovnen.",
    "s": "ns"
   },
   "malle": {
    "k": "sb",
+   "e": "Hun lukket æ kjuul mæ hajte å malle.",
+   "d": "Hun lukkede kjolen med hægter og maller.",
    "s": "ns"
   },
   "repp": {
    "k": "vb",
+   "e": "Det æ it pænt å repp ve æ boe.",
+   "d": "Det er ikke pænt at bøvse ved bordet.",
    "s": "ns"
   },
   "hjøørn": {
    "k": "sb",
+   "e": "Æ juultræ stoe i æ hjøørn.",
+   "d": "Juletræet står i hjørnet.",
    "s": "ns"
   },
   "ruske": {
+   "e": "Æ wæe æ ruske i daw.",
+   "d": "Vejret er rusket i dag.",
    "s": "ns"
   },
   "wipp": {
    "k": "sb",
+   "e": "Æ wipp å æ kwoorn æ fulde.",
+   "d": "Akset på kornet er fyldt.",
    "s": "ns"
   },
   "bliuw": {
    "k": "vb",
+   "e": "Do ska bliuw hee, te æ kommer tebaach.",
+   "d": "Du skal blive her, til jeg kommer tilbage.",
    "s": "ns"
   },
   "raaj": {
    "k": "sb",
+   "e": "Do ska wint å di raaj.",
+   "d": "Du skal vente på din tur.",
    "s": "ns"
   },
   "skaaf sæ": {
    "k": "vb",
+   "e": "Lach wæ å skaaf dæ så!",
+   "d": "Lad være med at skabe dig sådan!",
    "s": "ns"
   },
   "røøchet": {
+   "e": "Vi køft røøchet sild ve æ røgeri.",
+   "d": "Vi købte røget sild ved røgeriet.",
    "s": "ns"
   },
   "mauwe": {
+   "e": "Æ kat æ blewn så mauwe.",
+   "d": "Katten er blevet så mager.",
    "s": "ns"
   },
   "strew": {
    "k": "vb",
+   "e": "Do må strew dæ, æ bus kommer.",
+   "d": "Du må skynde dig, bussen kommer.",
    "s": "ns"
   },
   "barn": {
    "k": "sb",
+   "e": "Hun hæ jet barn å to barnebøen.",
+   "d": "Hun har et barn og to børnebørn.",
    "v": [
     "pl: Børn"
    ],
    "s": "ns"
   },
   "fo'drawn": {
+   "e": "Æ knejt æ så fo'drawn, hand få ålt.",
+   "d": "Drengen er så forkælet, han får alt.",
    "s": "ns"
   },
   "søll": {
    "k": "sb",
+   "e": "Hand snubbelt øwe æ søll.",
+   "d": "Han snublede over tærsklen.",
    "s": "ns"
   },
   "merrelaw": {
    "k": "sb",
+   "e": "Vi slappe a i merrelaw.",
+   "d": "Vi slapper af ved middagstid.",
    "s": "ns"
   },
   "siuwe": {
    "k": "sb",
+   "e": "Æ siuwe står tæt ve æ sø.",
+   "d": "Sivene står tæt ved søen.",
    "s": "ns"
   },
   "balstol": {
    "k": "sb",
+   "e": "Bedstefae sedde i æ balstol å sow.",
+   "d": "Bedstefar sad i lænestolen og sov.",
    "s": "ns"
   },
   "høøst": {
    "k": "sb",
+   "e": "Vi ska ha æ kwoorn i hus før æ høøst æ ue.",
+   "d": "Vi skal have kornet i hus, før høsten er ovre.",
    "s": "ns"
   },
   "gnist": {
    "k": "sb",
+   "e": "En gnist sprang ue a æ eeld.",
+   "d": "En gnist sprang ud af ilden.",
    "s": "ns"
   },
   "gasse": {
    "k": "sb",
+   "e": "Æ gasse hwæse å æ bøen.",
+   "d": "Gasen hvæser ad børnene.",
    "s": "ns"
   },
   "hakkels": {
    "k": "sb",
+   "e": "Æ hakkels ligge i æ loft.",
+   "d": "Hakkelsen ligger på loftet.",
    "s": "ns"
   },
   "talle": {
    "k": "sb",
+   "e": "Moe brugte talle te å lav lys.",
+   "d": "Mor brugte tælle til at lave lys.",
    "s": "ns"
   },
   "snadde": {
+   "e": "Æ barn æ så snadde i daw.",
+   "d": "Barnet har løbende næse i dag.",
    "s": "ns"
   },
   "fi'kløve": {
    "k": "sb",
+   "e": "Æ fant en fi'kløve i æ plet!",
+   "d": "Jeg fandt en firkløver i græsplænen!",
    "s": "ns"
   },
   "græuwe": {
    "k": "sb",
+   "e": "Smøe æ brø' mæ græuwe.",
+   "d": "Smør brødet med svinefedt.",
    "s": "ns"
   },
   "wingelben": {
    "k": "sb",
+   "e": "Hand brækket sit wingelben, da hand falt.",
+   "d": "Han brækkede sit vingeben, da han faldt.",
    "s": "ns"
   },
   "bakhus": {
    "k": "sb",
+   "e": "Moe vasket æ tøj i æ bakhus.",
+   "d": "Mor vaskede tøjet i bage- og vaskehuset.",
    "s": "ns"
   },
   "fo'fippet": {
+   "e": "Æ wo hiel fo'fippet, da æ hørt det.",
+   "d": "Jeg var helt forbavset, da jeg hørte det.",
    "s": "ns"
   },
   "ållsammel": {
+   "e": "Kom ållsammel, æ kaffe æ klaa!",
+   "d": "Kom allesammen, kaffen er klar!",
    "s": "ns"
   },
   "damm": {
    "k": "sb",
+   "e": "Æ ænne swømme i æ damm.",
+   "d": "Ænderne svømmer i dammen.",
    "s": "ns"
   },
   "knyst (Brændvinsknyst)": {
    "k": "sb",
+   "e": "Hand haj en stoe knyst ætte æ fest.",
+   "d": "Han havde en stor hoste efter festen.",
    "v": [
     "knüst (Brændvinsknüst)"
    ],
    "s": "ns"
   },
   "schaule": {
+   "e": "Det vå schaule, at hand it saj nau.",
+   "d": "Det var mærkeligt, at han ikke sagde noget.",
    "v": [
     "sjaule"
    ],
@@ -11216,17 +12040,25 @@
   },
   "smej": {
    "k": "sb",
+   "e": "Æ smej skoe æ hest.",
+   "d": "Smeden skoede hesten.",
    "s": "ns"
   },
   "bésk": {
+   "e": "Æ kaffe smage lidt bésk.",
+   "d": "Kaffen smager lidt besk.",
    "s": "ns"
   },
   "lipp": {
    "k": "sb",
+   "e": "Hun bie sæ i æ lipp.",
+   "d": "Hun bed sig i læben.",
    "s": "ns"
   },
   "nuchel": {
    "k": "sb",
+   "e": "Bestemoe wikkelt æ garn op i et nuchel.",
+   "d": "Bedstemor viklede garnet op i et nøgle.",
    "v": [
     "nols"
    ],
@@ -11234,21 +12066,31 @@
   },
   "øchenavn": {
    "k": "sb",
+   "e": "Hand hæ et øchenavn, ålle kind.",
+   "d": "Han har et øgenavn, som alle kender.",
    "s": "ns"
   },
   "strøjf": {
    "k": "vb",
+   "e": "Vi strøjfet rundt i æ skow.",
+   "d": "Vi strejfede rundt i skoven.",
    "s": "ns"
   },
   "kjæerst": {
    "k": "sb",
+   "e": "Hun hæ fåt en ny kjæerst.",
+   "d": "Hun har fået en ny kæreste.",
    "s": "ns"
   },
   "alle": {
+   "e": "Det ska æ alle gør igen!",
+   "d": "Det skal jeg aldrig gøre igen!",
    "s": "ns"
   },
   "kumm": {
    "k": "vb",
+   "e": "Æ kumm i mårn.",
+   "d": "Jeg kommer i morgen.",
    "v": [
     "komm"
    ],
@@ -11256,14 +12098,20 @@
   },
   "nar": {
    "k": "sb",
+   "e": "Lach wæ å spill nar!",
+   "d": "Lad være med at spille nar!",
    "s": "ns"
   },
   "flachemuus": {
    "k": "sb",
+   "e": "En flachemuus flywt rundt om æ lygt.",
+   "d": "En flagermus fløj rundt om lygten.",
    "s": "ns"
   },
   "klytkene": {
    "k": "sb",
+   "e": "Vi fæe klytkene i æ supp.",
+   "d": "Vi får melboller i suppen.",
    "v": [
     "klütkene"
    ],
@@ -11271,25 +12119,37 @@
   },
   "fakkelout": {
    "k": "vb",
+   "e": "Hand fakkelout rundt i æ by hele awten.",
+   "d": "Han drev rundt i byen hele aftenen.",
    "s": "ns"
   },
   "skrøfle": {
+   "e": "Æ gammel stol æ lidt skrøfle.",
+   "d": "Den gamle stol er lidt skrøbelig.",
    "s": "ns"
   },
   "bøøn": {
    "k": "sb",
+   "e": "Vi fæe grøn bøøn te æ steg.",
+   "d": "Vi får grønne bønner til stegen.",
    "s": "ns"
   },
   "brætt": {
    "k": "sb",
+   "e": "Hand søm et brætt å æ hejn.",
+   "d": "Han sømmede et bræt på hegnet.",
    "s": "ns"
   },
   "dunnehamme": {
    "k": "sb",
+   "e": "Æ dunnehamme står høj i æ sø.",
+   "d": "Dunhammerne står højt i søen.",
    "s": "ns"
   },
   "føjelstykk": {
    "k": "sb",
+   "e": "Wrii æ føjelstykk ue, før do vasker æ gull.",
+   "d": "Vrid gulvkluden op, før du vasker gulvet.",
    "v": [
     "føjelstükk"
    ],
@@ -11297,61 +12157,91 @@
   },
   "gaaf": {
    "k": "vb",
+   "e": "Hand gaaf, så do ku si' ålle hans tænne.",
+   "d": "Han gabte, så du kunne se alle hans tænder.",
    "s": "ns"
   },
   "gywt sæ": {
    "k": "vb",
+   "e": "Di ska gywt sæ te summe.",
+   "d": "De skal gifte sig til sommer.",
    "v": [
     "güwt sæ"
    ],
    "s": "ns"
   },
   "kanut": {
+   "e": "Hand æ en rigtig kanut, ham dæ.",
+   "d": "Han er en rigtig lystig fyr, ham der.",
    "s": "ns"
   },
   "kipsel-kapsel": {
    "k": "sb",
+   "e": "Æ knejte lejet kipsel-kapsel i æ gåe.",
+   "d": "Drengene legede kæppeleg i gården.",
    "s": "ns"
   },
   "knuu": {
    "k": "sb",
+   "e": "Dæ æ en knuu å æ snoe.",
+   "d": "Der er en knude på snoren.",
    "s": "ns"
   },
   "mærchle": {
+   "e": "Det æ mærchle, at hand it svar.",
+   "d": "Det er mærkeligt, at han ikke svarer.",
    "s": "ns"
   },
   "skabelken": {
    "k": "sb",
+   "e": "Æ hæ køft hiel æ skabelken.",
+   "d": "Jeg har købt hele skaberakket.",
    "s": "ns"
   },
   "skruk": {
+   "e": "Hand æ hiel skruk mæ det.",
+   "d": "Han er helt ligeglad med det.",
    "s": "ns"
   },
   "sleet": {
    "k": "vb",
+   "e": "Do ska sleet æ gaml billede.",
+   "d": "Du skal slette de gamle billeder.",
    "s": "ns"
   },
   "smaach": {
    "k": "vb",
+   "e": "Smaach lich å æ sovs.",
+   "d": "Smag lige på sovsen.",
    "s": "ns"
   },
   "sniksnak": {
    "k": "sb",
+   "e": "Det æ bå sniksnak.",
+   "d": "Det er bare sniksnak.",
    "s": "ns"
   },
   "snojde": {
+   "e": "Æ baus æ blewn så snojde.",
+   "d": "Bukserne er blevet så snævre.",
    "s": "ns"
   },
   "swiechesøn": {
    "k": "sb",
+   "e": "Hand æ mi swiechesøn.",
+   "d": "Han er min svigersøn.",
    "s": "ns"
   },
   "towt": {
    "k": "sb",
+   "e": "Æ hus ligge å en towt mitt i æ by.",
+   "d": "Huset ligger på en toft midt i byen.",
    "s": "ns"
   },
   "wærkstej": {
    "k": "sb",
+   "e": "Fae stoe ue i æ wærkstej hele daw.",
+   "d": "Far stod ude i værkstedet hele dagen.",
    "s": "ns"
   },
   "Graffeltante": {
@@ -11360,67 +12250,101 @@
   },
   "aaf": {
    "k": "sb",
+   "e": "Do æ en rigtig aaf!",
+   "d": "Du er en rigtig abekat!",
    "s": "ns"
   },
   "aaf edde": {
    "k": "vb",
+   "e": "Do ska it aaf edde ålt, hand gør.",
+   "d": "Du skal ikke efterabe alt, han gør.",
    "s": "ns"
   },
   "adanket": {
+   "e": "Hand æ adanket for en måned sin.",
+   "d": "Han er afgået ved døden for en måned siden.",
    "s": "ns"
   },
   "afkåt": {
    "k": "sb",
+   "e": "Di hæ tach en afkåt mæ.",
+   "d": "De har taget en advokat med.",
    "s": "ns"
   },
   "ajel": {
    "k": "sb",
+   "e": "Æ bonne kyt ajel ue å æ mark.",
+   "d": "Bonden kørte ajle ud på marken.",
    "s": "ns"
   },
   "andarée": {
+   "e": "Hun wo hiel andarée før æ eksamen.",
+   "d": "Hun var helt nervøs før eksamen.",
    "s": "ns"
   },
   "andlens": {
+   "e": "Det æ andlens nå om stunne.",
+   "d": "Det er anderledes nu om stunder.",
    "v": [
     "andluns"
    ],
    "s": "ns"
   },
   "aparte": {
+   "e": "Hun hæ en lidt aparte stil.",
+   "d": "Hun har en lidt aparte stil.",
    "s": "ns"
   },
   "aws": {
    "k": "sb",
+   "e": "Æ aws æ tunge a kwoorn.",
+   "d": "Aksene er tunge af korn.",
    "s": "ns"
   },
   "baaj": {
    "k": "vb",
+   "e": "Æ bøen baaj i æ fjord hele summe.",
+   "d": "Børnene bader i fjorden hele sommeren.",
    "s": "ns"
   },
   "bachlens": {
+   "e": "Hand bakket bachlens ue a æ gåe.",
+   "d": "Han bakkede baglæns ud af gården.",
    "s": "ns"
   },
   "bælle": {
    "k": "sb",
+   "e": "Æ smej puust te æ eeld mæ en bælle.",
+   "d": "Smeden pustede til ilden med en blæsebælg.",
    "s": "ns"
   },
   "bællemørkt": {
+   "e": "Det æ bællemørkt ue om awtne nå.",
+   "d": "Det er bælgmørkt ude om aftenen nu.",
    "s": "ns"
   },
   "baggelse": {
    "k": "sb",
+   "e": "Bestemoe bacht baggelse te jul.",
+   "d": "Bedstemor bagte baggelser til jul.",
    "s": "ns"
   },
   "balle": {
    "k": "sb",
+   "e": "Moe vasket tøj i en stoe balle.",
+   "d": "Mor vaskede tøj i en stor balje.",
    "s": "ns"
   },
   "baller": {
    "k": "vb",
+   "e": "Æ torden baller øwe æ by.",
+   "d": "Tordenen buldrer over byen.",
    "s": "ns"
   },
   "bidsel": {
    "k": "sb",
+   "e": "Hand tog æ bidsel å æ hest.",
+   "d": "Han tog bidslet på hesten.",
    "v": [
     "bissel"
    ],
@@ -11428,46 +12352,68 @@
   },
   "bikorre": {
    "k": "sb",
+   "e": "Æ bie flywe ind i æ bikorre.",
+   "d": "Bierne flyver ind i bikuben.",
    "s": "ns"
   },
   "bislaw": {
    "k": "sb",
+   "e": "Stil dine støwle ue i æ bislaw.",
+   "d": "Stil dine støvler ude i bislaget.",
    "s": "ns"
   },
   "blåænd": {
    "k": "vb",
+   "e": "Do ska blåænd æ mel å æ sukke godt.",
+   "d": "Du skal blande melet og sukkeret godt.",
    "s": "ns"
   },
   "blæjs": {
    "k": "sb",
+   "e": "Hand fik en blæjs å æ hæl a æ nye skoe.",
+   "d": "Han fik en vabel på hælen af de nye sko.",
    "s": "ns"
   },
   "blajs": {
    "k": "vb",
+   "e": "Det blajs godt i daw.",
+   "d": "Det blæser godt i dag.",
    "s": "ns"
   },
   "bøjt": {
    "k": "sb",
+   "e": "Dæ æ en bøjt å æ rør.",
+   "d": "Der er en bøjning på røret.",
    "s": "ns"
   },
   "bræffel": {
    "k": "vb",
+   "e": "Æ kalkun gæe å bræffel i æ gåe.",
+   "d": "Kalkunen går og bralrer i gården.",
    "s": "ns"
   },
   "buffel": {
    "k": "vb",
+   "e": "Æ supp buffel i æ gryy.",
+   "d": "Suppen bobler i gryden.",
    "s": "ns"
   },
   "burrestuu": {
    "k": "sb",
+   "e": "Vi drak kaffe i æ burrestuu.",
+   "d": "Vi drak kaffe i borgestuen.",
    "s": "ns"
   },
   "buus": {
    "k": "vb",
+   "e": "Hand buus ind ad æ dø uden å bank å.",
+   "d": "Han busede ind ad døren uden at banke på.",
    "s": "ns"
   },
   "byy": {
    "k": "vb",
+   "e": "Vi will byy dæ te æ fest.",
+   "d": "Vi vil indbyde dig til festen.",
    "v": [
     "büü"
    ],
@@ -11475,12 +12421,18 @@
   },
   "dædde": {
    "k": "sb",
+   "e": "Hun æ deres jenest dædde.",
+   "d": "Hun er deres eneste datter.",
    "s": "ns"
   },
   "det linnere": {
+   "e": "Tach en pille, det linnere.",
+   "d": "Tag en pille, det lindrer.",
    "s": "ns"
   },
   "det ryche": {
+   "e": "Det ryche ue a æ skosten.",
+   "d": "Det ryger ud af skorstenen.",
    "v": [
     "det rüche"
    ],
@@ -11488,22 +12440,32 @@
   },
   "dørslaw": {
    "k": "sb",
+   "e": "Hæld æ kartøffle i æ dørslaw.",
+   "d": "Hæld kartoflerne i dørslaget.",
    "s": "ns"
   },
   "dræffel": {
    "k": "vb",
+   "e": "Æ hane dræffel hiel natten.",
+   "d": "Hanen drypper hele natten.",
    "s": "ns"
   },
   "e'mell'": {
+   "e": "Hand kommer forbi e'mell'.",
+   "d": "Han kommer forbi imellem.",
    "s": "ns"
   },
   "egjymmel": {
+   "e": "Vi kyt egjymmel æ by.",
+   "d": "Vi kørte igennem byen.",
    "v": [
     "egjümmel"
    ],
    "s": "ns"
   },
   "elaw": {
+   "e": "Æ læs æ awis elaw do drikke din kaffe.",
+   "d": "Jeg læser avisen, mens du drikker din kaffe.",
    "v": [
     "'law",
     "'la"
@@ -11512,34 +12474,50 @@
   },
   "es": {
    "k": "sb",
+   "e": "Hand haj tre es å hånden.",
+   "d": "Han havde tre esser på hånden.",
    "s": "ns"
   },
   "fenn'": {
    "k": "sb",
+   "e": "Æ får går ue å æ fenn' ve Tynne.",
+   "d": "Fårene går ude på marsken ved Tønder.",
    "s": "ns"
   },
   "fjas": {
    "k": "sb",
+   "e": "Hold op mæ det fjas!",
+   "d": "Hold op med det fjas!",
    "s": "ns"
   },
   "flaach": {
    "k": "sb",
+   "e": "Luk æ flaach, ellers løøf æ hujnn ue.",
+   "d": "Luk lågen, ellers løber hunden ud.",
    "s": "ns"
   },
   "fo'bej": {
    "k": "vb",
+   "e": "Æ træ fo'bej æ hus mod æ blæst.",
+   "d": "Træerne beskytter huset mod blæsten.",
    "s": "ns"
   },
   "fo'skel": {
    "k": "sb",
+   "e": "Do ka it si' nau fo'skel.",
+   "d": "Du kan ikke se nogen forskel.",
    "s": "ns"
   },
   "forkle'": {
    "k": "sb",
+   "e": "Tach et forkle' å, før do bacht.",
+   "d": "Tag et forklæde på, før du bager.",
    "s": "ns"
   },
   "fyych": {
    "k": "vb",
+   "e": "Æ snee fyych øwe æ waj.",
+   "d": "Sneen fyger over vejen.",
    "v": [
     "det fyche",
     "füüch",
@@ -11549,16 +12527,22 @@
   },
   "gjæe": {
    "k": "sb",
+   "e": "Æ brø' hæ for lidt gjæe.",
+   "d": "Brødet har for lidt gær.",
    "v": [
     "gæe"
    ],
    "s": "ns"
   },
   "godt": {
+   "e": "Det smacht godt!",
+   "d": "Det smagte godt!",
    "s": "ns"
   },
   "graw": {
    "k": "sb",
+   "e": "Vi lach blomster å hinnes graw.",
+   "d": "Vi lagde blomster på hendes grav.",
    "v": [
     "grævt"
    ],
@@ -11566,29 +12550,43 @@
   },
   "griif": {
    "k": "vb",
+   "e": "Griif æ bul!",
+   "d": "Grib bolden!",
    "s": "ns"
   },
   "hååf": {
    "k": "vb",
+   "e": "Æ hååf, do kommer i mårn.",
+   "d": "Jeg håber, du kommer i morgen.",
    "s": "ns"
   },
   "hajte å malle": {
    "k": "sb",
+   "e": "Æ kjuul lukkes mæ hajte å malle.",
+   "d": "Kjolen lukkes med hægter og maller.",
    "s": "ns"
   },
   "hal'groschenskache": {
    "k": "sb",
+   "e": "Vi fik hal'groschenskache ve æ konditor.",
+   "d": "Vi fik konditorkager hos konditoren.",
    "s": "ns"
   },
   "haste": {
+   "e": "Hand gjue det i en haste fart.",
+   "d": "Han gjorde det i en hastig fart.",
    "s": "ns"
   },
   "hawres": {
    "k": "sb",
+   "e": "Det vå en hawres, da æ ko kom løs.",
+   "d": "Det var en morskab, da koen kom løs.",
    "s": "ns"
   },
   "høsthytte": {
    "k": "sb",
+   "e": "Ætte æ høøst holdt vi høsthytte.",
+   "d": "Efter høsten holdt vi høstgilde.",
    "v": [
     "høsthütte"
    ],
@@ -11596,26 +12594,38 @@
   },
   "hurlumhej": {
    "k": "sb",
+   "e": "Dæ vå hurlumhej te æ fest.",
+   "d": "Der var hurlumhej til festen.",
    "s": "ns"
   },
   "hveekaach": {
    "k": "sb",
+   "e": "Æ køft et hveekaach ve æ baache.",
+   "d": "Jeg købte et franskbrød hos bageren.",
    "s": "ns"
   },
   "joe": {
    "k": "sb",
+   "e": "Æ joe æ wåd ætte æ reen.",
+   "d": "Jorden er våd efter regnen.",
    "s": "ns"
   },
   "kjiergård": {
    "k": "sb",
+   "e": "Mi bestefae ligge å æ kjiergård.",
+   "d": "Min bedstefar ligger på kirkegården.",
    "s": "ns"
   },
   "kløwe": {
    "k": "sb",
+   "e": "Æ kør gæe i æ kløwe.",
+   "d": "Køerne går i kløveren.",
    "s": "ns"
   },
   "knaag": {
    "k": "sb",
+   "e": "Hæng di jakk å æ knaag.",
+   "d": "Hæng din jakke på knagen.",
    "v": [
     "knaach"
    ],
@@ -11623,17 +12633,25 @@
   },
   "kniiftang": {
    "k": "sb",
+   "e": "Tach æ kniiftang å klip æ wier.",
+   "d": "Tag knibtangen og klip viren.",
    "s": "ns"
   },
   "knooch": {
    "k": "sb",
+   "e": "Æ hujnn gnaver å en knooch.",
+   "d": "Hunden gnaver på en knogle.",
    "s": "ns"
   },
   "kræsen": {
+   "e": "Hun æ så kræsen mæ æ mar.",
+   "d": "Hun er så kræsen med maden.",
    "s": "ns"
   },
   "kyssel": {
    "k": "vb",
+   "e": "Æ fluuer kyssel rundt om æ lamp.",
+   "d": "Fluerne flyver omkring lampen.",
    "v": [
     "küssel"
    ],
@@ -11641,67 +12659,101 @@
   },
   "læch'": {
    "k": "vb",
+   "e": "Læch æ bog å æ boe.",
+   "d": "Læg bogen på bordet.",
    "s": "ns"
   },
   "lidt": {
+   "e": "Ka æ få lidt mée?",
+   "d": "Kan jeg få lidt mere?",
    "s": "ns"
   },
   "loch": {
    "k": "sb",
+   "e": "Læch en loch å æ gryy.",
+   "d": "Læg et låg på gryden.",
    "s": "ns"
   },
   "løjn": {
    "k": "sb",
+   "e": "Det æ en løjn!",
+   "d": "Det er en løgn!",
    "s": "ns"
   },
   "luddinge": {
    "k": "sb",
+   "e": "Æ luddinge blomstre gul i æ grøft.",
+   "d": "Gåseurten blomstrer gult i grøften.",
    "s": "ns"
   },
   "luske": {
+   "e": "Hand så lidt luske ue.",
+   "d": "Han så lidt lusket ud.",
    "s": "ns"
   },
   "luuch": {
    "k": "vb",
+   "e": "Do ska luuch æ bej i æ hawe.",
+   "d": "Du skal luge bedet i haven.",
    "s": "ns"
   },
   "maach": {
    "k": "sb",
+   "e": "Æ hæ en hansk, men æ ka it fin dens maach.",
+   "d": "Jeg har en handske, men jeg kan ikke finde dens mage.",
    "s": "ns"
   },
   "maas": {
    "k": "sb",
+   "e": "Det vå et forfærdeligt maas å fe æ biel stattet.",
+   "d": "Det var et forfærdeligt besvær at få bilen startet.",
    "s": "ns"
   },
   "maaw": {
    "k": "sb",
+   "e": "Æ hæ ondt i æ maaw.",
+   "d": "Jeg har ondt i maven.",
    "s": "ns"
   },
   "mæll": {
    "k": "sb",
+   "e": "Vi fik en mæll å vej hjem.",
+   "d": "Vi fik en byge på vejen hjem.",
    "s": "ns"
   },
   "maggesouws": {
    "k": "sb",
+   "e": "Det æ bå maggesouws, hva hand saje.",
+   "d": "Det er bare pladder, hvad han siger.",
    "s": "ns"
   },
   "marskandise": {
    "k": "sb",
+   "e": "Hand køft en gammel kommode ve æ marskandise.",
+   "d": "Han købte en gammel kommode hos marskandiseren.",
    "s": "ns"
   },
   "mikkel": {
    "k": "sb",
+   "e": "Æ mikkel hæ tach en a æ høns.",
+   "d": "Ræven har taget en af hønsene.",
    "s": "ns"
   },
   "minne": {
+   "e": "Æ hæ minne tid end dæ.",
+   "d": "Jeg har mindre tid end dig.",
    "s": "ns"
   },
   "mørngfjell": {
    "k": "sb",
+   "e": "Læch æ mørngfjell ue, så æ krittbar ka kyye op.",
+   "d": "Læg møddingbrættet ud, så trillebøren kan køre op.",
    "s": "ns"
   },
   "much": {
    "k": "sb",
+   "e": "Æ støwle æ fuld a much.",
+   "d": "Støvlerne er fulde af møg.",
    "v": [
     "moch"
    ],
@@ -11709,16 +12761,24 @@
   },
   "mussehae": {
    "k": "sb",
+   "e": "En mussehae løøf øwe æ mark.",
+   "d": "En hare løb over marken.",
    "s": "ns"
   },
   "neenunne": {
+   "e": "Æ kælle æ neenunne.",
+   "d": "Kælderen er nedenunder.",
    "s": "ns"
   },
   "nis puuch": {
    "k": "sb",
+   "e": "Nis puuch kommer om nat å tach æ grøe.",
+   "d": "Nissemanden kommer om natten og tager grøden.",
    "s": "ns"
   },
   "øweskræws": {
+   "e": "Æ biel holdt øweskræws å æ waj.",
+   "d": "Bilen holdt på tværs af vejen.",
    "v": [
     "æweskræws"
    ],
@@ -11726,33 +12786,49 @@
   },
   "pandeben": {
    "k": "sb",
+   "e": "Hand slo sit pandeben å æ skab.",
+   "d": "Han slog sit pandeben på skabet.",
    "s": "ns"
   },
   "pessjern": {
    "k": "sb",
+   "e": "Moe glattet æ skjoert mæ et pessjern.",
+   "d": "Mor glattede skjorten med et pressejern.",
    "s": "ns"
   },
   "pikk å": {
    "k": "vb",
+   "e": "Dæ pikk naun å æ dø.",
+   "d": "Der banker nogen på døren.",
    "s": "ns"
   },
   "pjitt-å-pjatt": {
    "k": "sb",
+   "e": "Det æ bå pjitt-å-pjatt.",
+   "d": "Det er bare pjat.",
    "s": "ns"
   },
   "poltkammer": {
    "k": "sb",
+   "e": "Æ gammel trøj ligge i æ poltkammer.",
+   "d": "Den gamle trøje ligger i pulterkammeret.",
    "s": "ns"
   },
   "poos": {
    "k": "sb",
+   "e": "Ka æ få en poos te æ varer?",
+   "d": "Kan jeg få en pose til varerne?",
    "s": "ns"
   },
   "pottemann": {
    "k": "sb",
+   "e": "Æ pottemann lavet en stoe krukk.",
+   "d": "Pottemageren lavede en stor krukke.",
    "s": "ns"
   },
   "pyche": {
+   "e": "Hand æ så pyche, hand ka it tål en dråbe reen.",
+   "d": "Han er så pylret, han kan ikke tåle en dråbe regn.",
    "v": [
     "pychle",
     "pyllere",
@@ -11764,18 +12840,26 @@
   },
   "remp": {
    "k": "vb",
+   "e": "Æ ska bå remp æ hul sammen.",
+   "d": "Jeg skal bare sy hullet sammen.",
    "s": "ns"
   },
   "riffel": {
    "k": "vb",
+   "e": "Hand riffel å æ kort, før hand gaw.",
+   "d": "Han riflede kortene, før han gav.",
    "s": "ns"
   },
   "røøch": {
    "k": "sb",
+   "e": "Dæ æ røøch i æ køkken!",
+   "d": "Der er røg i køkkenet!",
    "s": "ns"
   },
   "rychning": {
    "k": "sb",
+   "e": "Æ kat sedde å æ rychning å æ hus.",
+   "d": "Katten sidder på tagryggen af huset.",
    "v": [
     "rüchning"
    ],
@@ -11783,60 +12867,88 @@
   },
   "ryyds": {
    "k": "vb",
+   "e": "Æ bøen ryyds nee ad æ rutschebane.",
+   "d": "Børnene rutscher ned ad rutschebanen.",
    "v": [
     "rüüds"
    ],
    "s": "ns"
   },
   "sælle": {
+   "e": "Hand så sælle ue i det wåde tøj.",
+   "d": "Han så sølle ud i det våde tøj.",
    "s": "ns"
   },
   "sin": {
+   "e": "Æ hæ it set ham sin juul.",
+   "d": "Jeg har ikke set ham siden jul.",
    "v": [
     "sint"
    ],
    "s": "ns"
   },
   "sjællen": {
+   "e": "Det æ sjællen, vi fæe snee te jul.",
+   "d": "Det er sjældent, vi får sne til jul.",
    "s": "ns"
   },
   "skaffer": {
    "k": "sb",
+   "e": "Hand vå skaffer te æ bryllup.",
+   "d": "Han var festarrangør til brylluppet.",
    "s": "ns"
   },
   "skeggemann": {
    "k": "sb",
+   "e": "Æ høstfolk drak a æ skeggemann.",
+   "d": "Høstfolkene drak af lerkrukken med læskedrik.",
    "s": "ns"
   },
   "skewtes": {
    "k": "vb",
+   "e": "Do ska skewtes tøj, do æ wåd.",
+   "d": "Du skal skifte tøj, du er våd.",
    "s": "ns"
   },
   "skidt": {
+   "e": "Det gik skidt mæ æ kamp.",
+   "d": "Det gik skidt med kampen.",
    "s": "ns"
   },
   "skræffel": {
    "k": "vb",
+   "e": "Æ ænne skræffel i æ damm.",
+   "d": "Ænderne skræpper i dammen.",
    "s": "ns"
   },
   "skrii": {
    "k": "vb",
+   "e": "Æ snee skrii nee a æ taw.",
+   "d": "Sneen skrider ned af taget.",
    "s": "ns"
   },
   "skrukhøen": {
    "k": "sb",
+   "e": "Æ skrukhøen ligge å sin æg.",
+   "d": "Klukhønen ligger på sine æg.",
    "s": "ns"
   },
   "skurrehat": {
    "k": "sb",
+   "e": "Æ skurrehat ka do it spis.",
+   "d": "Paddehatte kan du ikke spise.",
    "s": "ns"
   },
   "slå": {
    "k": "vb",
+   "e": "Hand slo æ søm i mæ en hammer.",
+   "d": "Han slog sømmet i med en hammer.",
    "s": "ns"
   },
   "slå en kraach": {
    "k": "vb",
+   "e": "Æ knejt slow en kraach i æ plet.",
+   "d": "Drengen slog en kolbøtte på græsplænen.",
    "v": [
     "kyt en kraach"
    ],
@@ -11844,21 +12956,31 @@
   },
   "slå Smutt": {
    "k": "vb",
+   "e": "Vi gik nee te æ strand å slå smutt.",
+   "d": "Vi gik ned til stranden og slog smut.",
    "s": "ns"
   },
   "slaude": {
    "k": "sb",
+   "e": "Æ køft kød ve æ slaude.",
+   "d": "Jeg købte kød hos slagteren.",
    "s": "ns"
   },
   "smøe": {
    "k": "vb",
+   "e": "Smøe en mar te mæ.",
+   "d": "Smør en madpakke til mig.",
    "s": "ns"
   },
   "snellken": {
    "k": "sb",
+   "e": "Bestefae lavet en snellken te æ bøen.",
+   "d": "Bedstefar lavede en kælk til børnene.",
    "s": "ns"
   },
   "soon": {
+   "e": "Hand æ rask å soon.",
+   "d": "Han er rask og sund.",
    "v": [
     "suun"
    ],
@@ -11866,6 +12988,8 @@
   },
   "sprykk": {
    "k": "sb",
+   "e": "Vi brænnt æ sprykk a i æ hawe.",
+   "d": "Vi brændte kvaset af i haven.",
    "v": [
     "sprükk"
    ],
@@ -11873,33 +12997,49 @@
   },
   "stakk hø upp": {
    "k": "vb",
+   "e": "Vi gik ue å stakk hø upp hele ettemeje.",
+   "d": "Vi gik ud og satte hø i stakke hele eftermiddagen.",
    "s": "ns"
   },
   "stav": {
    "k": "sb",
+   "e": "Bestefae gik mæ en stav.",
+   "d": "Bedstefar gik med en stav.",
    "s": "ns"
   },
   "strichel": {
    "k": "vb",
+   "e": "Hand strichel æ hest ætte æ tur.",
+   "d": "Han striglede hesten efter turen.",
    "s": "ns"
   },
   "tingest": {
    "k": "sb",
+   "e": "Hva æ det for en tingest?",
+   "d": "Hvad er det for en tingest?",
    "s": "ns"
   },
   "tøøste": {
+   "e": "Æ æ så tøøste, æ ka drikk en hiel liter.",
+   "d": "Jeg er så tørstig, jeg kan drikke en hel liter.",
    "s": "ns"
   },
   "træwl": {
    "k": "sb",
+   "e": "Dæ hang en træwl ue a æ trøj.",
+   "d": "Der hang en trævl ud af trøjen.",
    "s": "ns"
   },
   "tummeltott": {
    "k": "sb",
+   "e": "Hun slo sæ å æ tummeltott.",
+   "d": "Hun slog sig på tommelfingeren.",
    "s": "ns"
   },
   "undt i e liuw": {
    "k": "sb",
+   "e": "Æ hæ undt i e liuw a ål det slik.",
+   "d": "Jeg har ondt i maven af alt det slik.",
    "v": [
     "ondt i æ liw"
    ],
@@ -11907,33 +13047,49 @@
   },
   "wåj": {
    "k": "vb",
+   "e": "Vi wåj øwe æ å.",
+   "d": "Vi vadede over åen.",
    "s": "ns"
   },
   "waks": {
+   "e": "Det æ en waks hat, do hæ å.",
+   "d": "Det er en fiks hat, du har på.",
    "s": "ns"
   },
   "wask": {
    "k": "vb",
+   "e": "Do ska wask di hænne før æ mar.",
+   "d": "Du skal vaske dine hænder før maden.",
    "s": "ns"
   },
   "wiif": {
    "k": "sb",
+   "e": "Æ wiif råbe ue øwe æ mark.",
+   "d": "Viben råber ude over marken.",
    "s": "ns"
   },
   "wippstjeert": {
    "k": "sb",
+   "e": "En wippstjeert hoppet rundt å æ plet.",
+   "d": "En vipstjært hoppede rundt på græsplænen.",
    "s": "ns"
   },
   "wunsda'": {
    "k": "sb",
+   "e": "Vi ses å wunsda'.",
+   "d": "Vi ses på onsdag.",
    "s": "ns"
   },
   "aask": {
    "k": "sb",
+   "e": "Tøm æ aask ue a æ ovn.",
+   "d": "Tøm asken ud af ovnen.",
    "s": "ns"
   },
   "aboj": {
    "k": "sb",
+   "e": "Hun sendt aboj, hun ku it kumm.",
+   "d": "Hun sendte afbud, hun kunne ikke komme.",
    "v": [
     "auboj",
     "awboj"
@@ -11942,19 +13098,29 @@
   },
   "æ tø' it vov et": {
    "k": "sb",
+   "e": "Æ tø' it vov et, æ æ for bange.",
+   "d": "Jeg tør ikke, jeg er for bange.",
    "s": "ns"
   },
   "ålleknappest": {
+   "e": "Det nåe vi ålleknappest i daw.",
+   "d": "Det når vi næppe i dag.",
    "s": "ns"
   },
   "ålt-e-law": {
+   "e": "Æ læse ålt-e-law do sowe.",
+   "d": "Jeg læser, mens du sover.",
    "s": "ns"
   },
   "amdam": {
    "k": "sb",
+   "e": "Hun falt i amdam a æ wærme.",
+   "d": "Hun besvimede af varmen.",
    "s": "ns"
   },
   "anten": {
+   "e": "Anten kommer do nå, ellers gæe æ.",
+   "d": "Enten kommer du nu, ellers går jeg.",
    "v": [
     "enten"
    ],
@@ -11962,27 +13128,39 @@
   },
   "antoch": {
    "k": "sb",
+   "e": "Hand køft et ny antoch te æ bryllup.",
+   "d": "Han købte et nyt sæt tøj til brylluppet.",
    "s": "ns"
   },
   "arre": {
+   "e": "Æ hujnn æ arre, pas å!",
+   "d": "Hunden er arrig, pas på!",
    "v": [
     "a'er"
    ],
    "s": "ns"
   },
   "astej": {
+   "e": "Nå ska vi astej!",
+   "d": "Nu skal vi afsted!",
    "s": "ns"
   },
   "awn": {
    "k": "sb",
+   "e": "Æ awn flywt rundt, da vi tærsket.",
+   "d": "Avnerne fløj rundt, da vi tærskede.",
    "s": "ns"
   },
   "baachovn": {
    "k": "sb",
+   "e": "Bestemoe bacht brø' i æ baachovn.",
+   "d": "Bedstemor bagte brød i bageovnen.",
    "s": "ns"
   },
   "babée": {
    "k": "sb",
+   "e": "Æ ska ne te æ babée å klippes.",
+   "d": "Jeg skal ned til barberen og klippes.",
    "v": [
     "ballebutz"
    ],
@@ -11990,48 +13168,72 @@
   },
   "bachebeen": {
    "k": "sb",
+   "e": "Æ hujnn hæ slow sæ å æ bachebeen.",
+   "d": "Hunden har slået sig på bagbenet.",
    "s": "ns"
   },
   "bævl": {
    "k": "sb",
+   "e": "Det vå et bævl å fe æ dø op.",
+   "d": "Det var et bøvl at få døren op.",
    "s": "ns"
   },
   "bakk": {
    "k": "vb",
+   "e": "Hand bakket æ biel ind i æ garasch.",
+   "d": "Han bakkede bilen ind i garagen.",
    "s": "ns"
   },
   "ballepuns": {
    "k": "sb",
+   "e": "Vi drak a æ ballepuns te nytåe.",
+   "d": "Vi drak af punchebollen til nytår.",
    "s": "ns"
   },
   "bar": {
    "k": "sb",
+   "e": "Hand bår æ mursten å æ bar.",
+   "d": "Han bar murstenene på båren.",
    "v": [
     "bø"
    ],
    "s": "ns"
   },
   "bare": {
+   "e": "Æ ska bare ha en kopp kaffe.",
+   "d": "Jeg skal bare have en kop kaffe.",
    "s": "ns"
   },
   "bèer": {
+   "e": "Æ hæ det bèer i daw.",
+   "d": "Jeg har det bedre i dag.",
    "s": "ns"
   },
   "behow": {
+   "e": "Dæ æ it behow for mée mar.",
+   "d": "Der er ikke behov for mere mad.",
    "s": "ns"
   },
   "bejmand": {
    "k": "sb",
+   "e": "En bejmand stoe ve æ dø å bad om mar.",
+   "d": "En tigger stod ved døren og bad om mad.",
    "s": "ns"
   },
   "benaut": {
+   "e": "Hun wo lidt benaut, da hun skuld snakk.",
+   "d": "Hun var lidt genert, da hun skulle tale.",
    "s": "ns"
   },
   "bisk": {
+   "e": "Pas å, æ hujnn æ bisk.",
+   "d": "Pas på, hunden er bidsk.",
    "s": "ns"
   },
   "bjerre": {
    "k": "sb",
+   "e": "Vi kyt op å æ bjerre for å si' æ udsigt.",
+   "d": "Vi kørte op på bjerget for at se udsigten.",
    "v": [
     "bjirre"
    ],
@@ -12039,139 +13241,211 @@
   },
   "bjirre sæ": {
    "k": "vb",
+   "e": "Hand ka nok bjirre sæ, ham dæ.",
+   "d": "Han kan nok bjærge sig, ham der.",
    "s": "ns"
   },
   "bløe": {
+   "e": "Æ smøe æ bløe, nå det hæ stoet ue.",
+   "d": "Smørret er blødt, når det har stået fremme.",
    "s": "ns"
   },
   "bløj": {
    "k": "vb",
+   "e": "Æ knæ bløj, da hand falt å æ cykel.",
+   "d": "Knæet blødte, da han faldt af cyklen.",
    "s": "ns"
   },
   "blooj": {
    "k": "sb",
+   "e": "Dæ wo blooj å æ gull.",
+   "d": "Der var blod på gulvet.",
    "s": "ns"
   },
   "blooje": {
+   "e": "Hand fik en blooje næs i æ slagsmål.",
+   "d": "Han fik en blodig næse i slagsmålet.",
    "s": "ns"
   },
   "boochstaw": {
    "k": "sb",
+   "e": "Æ knejt ka allerede all æ boochstaw.",
+   "d": "Drengen kan allerede alle bogstaverne.",
    "s": "ns"
   },
   "boochwee": {
    "k": "sb",
+   "e": "Æ boochwee stoe i blomst.",
+   "d": "Boghveden står i blomst.",
    "s": "ns"
   },
   "bøtt": {
    "k": "sb",
+   "e": "Hent en bøtt wand.",
+   "d": "Hent en spand vand.",
    "s": "ns"
   },
   "brøjt": {
    "k": "sb",
+   "e": "Æ bie satt sin brøjt i mæ.",
+   "d": "Bien satte sin brod i mig.",
    "s": "ns"
   },
   "brueri": {
    "k": "sb",
+   "e": "Æ øl kommer fra æ brueri ne ve æ hawn.",
+   "d": "Øllet kommer fra bryggeriet nede ved havnen.",
    "s": "ns"
   },
   "bunde": {
+   "e": "Æ ko æ bunde, sort å wie.",
+   "d": "Koen er broget, sort og hvid.",
    "s": "ns"
   },
   "burre": {
    "k": "sb",
+   "e": "Æ hujnn kom hjem mæ burre i æ pels.",
+   "d": "Hunden kom hjem med burrer i pelsen.",
    "s": "ns"
   },
   "bussemand": {
    "k": "sb",
+   "e": "Wenn do it æ sød, kommer æ bussemand!",
+   "d": "Hvis du ikke er sød, kommer bussemanden!",
    "s": "ns"
   },
   "dævl": {
    "k": "sb",
+   "e": "Hand æ en rigtig dævl, nå hand æ sur.",
+   "d": "Han er en rigtig djævel, når han er sur.",
    "s": "ns"
   },
   "dauwe": {
    "k": "sb",
+   "e": "Vi spist dauwe klokken sejs.",
+   "d": "Vi spiste davre klokken seks.",
    "s": "ns"
   },
   "daws": {
    "k": "vb",
+   "e": "Det daws allerede klokken fie.",
+   "d": "Det dages allerede klokken fire.",
    "s": "ns"
   },
   "den birre": {
+   "e": "Pas å æ hujnn, den birre!",
+   "d": "Pas på hunden, den bider!",
    "s": "ns"
   },
   "det høss": {
+   "e": "Do ska klæ dæ pænt å, det høss.",
+   "d": "Du skal klæde dig pænt på, som det sig hør og bør.",
    "s": "ns"
   },
   "det kære": {
+   "e": "Det kære it, om do kommer i daw ell' i mårn.",
+   "d": "Det gør ingen forskel, om du kommer i dag eller i morgen.",
    "s": "ns"
   },
   "det renn": {
+   "e": "Det renn, tach en paraply mæ.",
+   "d": "Det regner, tag en paraply med.",
    "s": "ns"
   },
   "det skells a'": {
+   "e": "Æ mælk æ blewn sur, det skells a'.",
+   "d": "Mælken er blevet sur, den skilles.",
    "s": "ns"
   },
   "drauwn": {
    "k": "vb",
+   "e": "Hand vå nær drauwnt i æ fjord.",
+   "d": "Han var nær druknet i fjorden.",
    "s": "ns"
   },
   "dryypp": {
    "k": "vb",
+   "e": "Wand dryypp fra æ taw.",
+   "d": "Vand drypper fra taget.",
    "v": [
     "drüüpp"
    ],
    "s": "ns"
   },
   "e mell'daw": {
+   "e": "Vi hæ fri i e mell'daw.",
+   "d": "Vi har fri i mellemdagene.",
    "s": "ns"
   },
   "eerk": {
    "k": "sb",
+   "e": "Moe syltet agurke i eerk.",
+   "d": "Mor syltede agurker i eddike.",
    "s": "ns"
   },
   "eert": {
    "k": "sb",
+   "e": "Vi bælle eert i æ hawe.",
+   "d": "Vi bælgede ærter i haven.",
    "s": "ns"
   },
   "en jenn": {
+   "e": "Ka æ få en jenn?",
+   "d": "Kan jeg få en til?",
    "s": "ns"
   },
   "enkepar herut!": {
    "k": "sb",
+   "e": "Enkepar herut! raabt hand, da æ dans begyndt.",
+   "d": "To mand frem for en enke! råbte han, da dansen begyndte.",
    "s": "ns"
   },
   "faalm": {
    "k": "vb",
+   "e": "Æ kwæg faalm, nå dæ it æ fode nok.",
+   "d": "Kvæget afmagrer, når der ikke er foder nok.",
    "s": "ns"
   },
   "farkle'": {
    "k": "sb",
+   "e": "Tør æ boe a mæ en farkle'.",
+   "d": "Tør bordet af med en karklud.",
    "v": [
     "karklu"
    ],
    "s": "ns"
   },
   "farle": {
+   "e": "Æ waj æ farle i det glatte wæe.",
+   "d": "Vejen er farlig i det glatte vejr.",
    "s": "ns"
   },
   "ferre": {
+   "e": "Æ æ ferre mæ æ arbej nå.",
+   "d": "Jeg er færdig med arbejdet nu.",
    "s": "ns"
   },
   "fil-e-saw": {
    "k": "sb",
+   "e": "En fil-e-saw sedde å æ hejn å sang.",
+   "d": "En finke sad på hegnet og sang.",
    "s": "ns"
   },
   "fisematende": {
    "k": "sb",
+   "e": "Hand gjue en masse fisematende, før hand kom astej.",
+   "d": "Han gjorde en masse omstændigheder, før han kom afsted.",
    "s": "ns"
   },
   "fjer'ng i": {
+   "e": "Klokken æ fjer'ng i otte.",
+   "d": "Klokken er et kvarter i otte.",
    "s": "ns"
   },
   "flach": {
    "k": "sb",
+   "e": "Vi hejst æ flach te hinnes gebuusdau.",
+   "d": "Vi hejste flaget til hendes fødselsdag.",
    "v": [
     "flåch"
    ],
@@ -12179,6 +13453,8 @@
   },
   "fleet": {
    "k": "sb",
+   "e": "Hun haj en lang fleet i hoe.",
+   "d": "Hun havde en lang fletning i håret.",
    "v": [
     "flède"
    ],
@@ -12186,6 +13462,8 @@
   },
   "fly' i flint": {
    "k": "vb",
+   "e": "Hand fly' i flint, så snat do saj nau.",
+   "d": "Han farer op, så snart du siger noget.",
    "v": [
     "flü' i flint"
    ],
@@ -12193,49 +13471,71 @@
   },
   "flyen-i-flant": {
    "k": "sb",
+   "e": "Hun æ et rigtigt flyen-i-flant.",
+   "d": "Hun er et rigtigt forfløjent pigebarn.",
    "v": [
     "flüen-i-flant"
    ],
    "s": "ns"
   },
   "fo'kællgnet": {
+   "e": "Hand æ fo'kællgnet a sin moe.",
+   "d": "Han er forkælet af sin mor.",
    "s": "ns"
   },
   "fo'læchen": {
+   "e": "Hun bløw hiel fo'læchen, da hand roest hinnes.",
+   "d": "Hun blev helt forlegen, da han roste hende.",
    "s": "ns"
   },
   "fo'ot": {
    "k": "sb",
+   "e": "Kyt ind ve æ fo'ot ve æ grøft.",
+   "d": "Kør ind ved tilkørslen ved grøften.",
    "s": "ns"
   },
   "fo'putt": {
    "k": "sb",
+   "e": "Æ bøen leche fo'putt i æ hawe.",
+   "d": "Børnene leger skjul i haven.",
    "s": "ns"
   },
   "foeværk": {
    "k": "sb",
+   "e": "Bestefae kyt te kjierk i sit foeværk.",
+   "d": "Bedstefar kørte til kirke i sin hestevogn.",
    "s": "ns"
   },
   "forsmækk": {
    "k": "sb",
+   "e": "Tach æ forsmækk a, så vi ka tøm æ wuun.",
+   "d": "Tag forbrættet af, så vi kan tømme vognen.",
    "v": [
     "bachesmækk i en Kastenwuun"
    ],
    "s": "ns"
   },
   "frammle": {
+   "e": "Det barn æ godt nok frammle.",
+   "d": "Det barn er godt nok fremmeligt.",
    "s": "ns"
   },
   "frans'brø'": {
    "k": "sb",
+   "e": "Vi spist frans'brø' mæ syltetøj.",
+   "d": "Vi spiste franskbrød med syltetøj.",
    "s": "ns"
   },
   "freest": {
    "k": "vb",
+   "e": "Det freest mæ å tach et stykk kach te.",
+   "d": "Det frister mig at tage et stykke kage til.",
    "s": "ns"
   },
   "fremmet": {
    "k": "sb",
+   "e": "Vi fæe fremmet i awten.",
+   "d": "Vi får gæster i aften.",
    "v": [
     "fremmed (med hårdt d)"
    ],
@@ -12243,52 +13543,78 @@
   },
   "fupp": {
    "k": "sb",
+   "e": "Det hiel vå fupp.",
+   "d": "Det hele var fup.",
    "s": "ns"
   },
   "fussene": {
    "k": "sb",
+   "e": "Æ lill bøen hæ så søe fussene.",
+   "d": "Den lille har så søde pusselanker.",
    "s": "ns"
   },
   "gaffel": {
    "k": "sb",
+   "e": "Spis mæ kniuw å gaffel.",
+   "d": "Spis med kniv og gaffel.",
    "s": "ns"
   },
   "galt": {
+   "e": "Hun wo galt fin i sin ny kjuul.",
+   "d": "Hun var meget fin i sin nye kjole.",
    "s": "ns"
   },
   "gefæld": {
    "k": "vb",
+   "e": "Det gefæld mæ godt.",
+   "d": "Det falder godt i min smag.",
    "s": "ns"
   },
   "gewesen": {
    "k": "sb",
+   "e": "Vi tog en gewesen te kaffen.",
+   "d": "Vi tog en dram til kaffen.",
    "s": "ns"
   },
   "gierakke": {
    "k": "sb",
+   "e": "Æ gierakke blomstre i æ plet.",
+   "d": "Kodriverne blomstrer i græsplænen.",
    "s": "ns"
   },
   "giere": {
+   "e": "Hand æ så giere, hand gi'e ålle nau.",
+   "d": "Han er så gerrig, han giver aldrig noget.",
    "s": "ns"
   },
   "gissebasse": {
    "k": "sb",
+   "e": "Æ so fik ti gissebasse.",
+   "d": "Soen fik ti små grise.",
    "s": "ns"
   },
   "gjitt": {
    "k": "vb",
+   "e": "Gjitt, hvem æ mødt i daw!",
+   "d": "Gæt, hvem jeg mødte i dag!",
    "s": "ns"
   },
   "gjittels": {
    "k": "sb",
+   "e": "Bestefae gaw wos en gjittels.",
+   "d": "Bedstefar gav os en gåde.",
    "s": "ns"
   },
   "gnaav": {
    "k": "vb",
+   "e": "Æ mus hæ gnaav hul i æ poos.",
+   "d": "Musene har gnavet hul i posen.",
    "s": "ns"
   },
   "gnavpann": {
    "k": "sb",
+   "e": "Æ gnavpann krawle rundt å æ arme.",
+   "d": "Tordenfluerne kravler rundt på armene.",
    "v": [
     "knavpann"
    ],
@@ -12296,107 +13622,161 @@
   },
   "graaw": {
    "k": "vb",
+   "e": "Vi ska graaw et hul te æ træ.",
+   "d": "Vi skal grave et hul til træet.",
    "s": "ns"
   },
   "grajsplett": {
    "k": "sb",
+   "e": "Æ bøen spiller bul å æ grajsplett.",
+   "d": "Børnene spiller bold på græsplænen.",
    "s": "ns"
   },
   "gris": {
    "k": "sb",
+   "e": "Æ gris ligge i æ much.",
+   "d": "Grisen ligger i møget.",
    "s": "ns"
   },
   "grøe": {
    "k": "sb",
+   "e": "Vi fæe risengrøe juulawten.",
+   "d": "Vi får risengrød juleaften.",
    "s": "ns"
   },
   "grøj": {
    "k": "sb",
+   "e": "Dæ æ en goj grøj å æ mark i å.",
+   "d": "Der er en god grøde på marken i år.",
    "s": "ns"
   },
   "groschefemm": {
    "k": "sb",
+   "e": "Bestefae gaw mæ en groschefemm.",
+   "d": "Bedstefar gav mig en femmer.",
    "s": "ns"
   },
   "grubbe": {
    "k": "sb",
+   "e": "Moe kooch grubbe te æ suppe.",
+   "d": "Mor kogte gryn til suppen.",
    "s": "ns"
   },
   "grukeel": {
    "k": "sb",
+   "e": "Bestemoe kooch wasketøj i æ grukeel.",
+   "d": "Bedstemor kogte vasketøj i gruekedlen.",
    "s": "ns"
   },
   "grums": {
    "k": "sb",
+   "e": "Dæ ligge grums i bunn a æ kopp.",
+   "d": "Der ligger grums i bunden af koppen.",
    "s": "ns"
   },
   "gummel": {
    "k": "vb",
+   "e": "Bestefae sedde å gummel å et stykk brø'.",
+   "d": "Bedstefar sidder og gumler på et stykke brød.",
    "s": "ns"
   },
   "haane": {
+   "e": "Hand æ haane, hand ka fiks ålt.",
+   "d": "Han er handelig, han kan fikse alt.",
    "s": "ns"
   },
   "hammelstokk": {
    "k": "sb",
+   "e": "Æ skachle sedde fast i æ hammelstokk.",
+   "d": "Skaglerne sidder fast i hammelstokken.",
    "s": "ns"
   },
   "håndtaw": {
    "k": "sb",
+   "e": "Æ håndtaw æ brækket a.",
+   "d": "Håndtaget er brækket af.",
    "s": "ns"
   },
   "hask": {
+   "e": "Æ smøe æ blewn hask.",
+   "d": "Smørret er blevet harsk.",
    "s": "ns"
   },
   "heestpumle": {
    "k": "sb",
+   "e": "Æ waj æ fuld a heestpumle ætte æ ringridning.",
+   "d": "Vejen er fuld af hestepærer efter ringridningen.",
    "s": "ns"
   },
   "helle": {
+   "e": "Juulawten æ en helle awten.",
+   "d": "Juleaften er en hellig aften.",
    "s": "ns"
   },
   "helledaw": {
    "k": "sb",
+   "e": "Æ butik æ lukket å æ helledaw.",
+   "d": "Butikken er lukket på helligdagene.",
    "s": "ns"
   },
   "hi": {
    "k": "sb",
+   "e": "Æ grævling ligge i sit hi.",
+   "d": "Grævlingen ligger i sit hi.",
    "s": "ns"
   },
   "hiind": {
+   "e": "Æ hæ it set hiind i lang tid.",
+   "d": "Jeg har ikke set hende i lang tid.",
    "s": "ns"
   },
   "himphamp": {
    "k": "sb",
+   "e": "Mølleren drejt æ mølle mæ himphamp.",
+   "d": "Mølleren drejede møllen rundt med stangen.",
    "s": "ns"
   },
   "himstergims": {
    "k": "sb",
+   "e": "Hva æ det for en himstergims?",
+   "d": "Hvad er det for en himstregims?",
    "s": "ns"
   },
   "hindes": {
+   "e": "Det æ hindes cykel.",
+   "d": "Det er hendes cykel.",
    "s": "ns"
   },
   "hinnbæ": {
    "k": "sb",
+   "e": "Vi plukket hinnbæ i æ skow.",
+   "d": "Vi plukkede hindbær i skoven.",
    "v": [
     "hinnebæ'"
    ],
    "s": "ns"
   },
   "hip sum hap": {
+   "e": "Det æ hip sum hap, hvem dæ winne.",
+   "d": "Det er hip som hap, hvem der vinder.",
    "s": "ns"
   },
   "høffeltvoorn": {
    "k": "sb",
+   "e": "Æ høffeltvoorn hæ rø bæ te jul.",
+   "d": "Kristtjørnen har røde bær til jul.",
    "s": "ns"
   },
   "hopp-pajt": {
    "k": "sb",
+   "e": "En hopp-pajt hoppet øwe æ waj.",
+   "d": "En frø hoppede over vejen.",
    "s": "ns"
   },
   "hovt": {
    "k": "sb",
+   "e": "Hun hæ ondt i æ hovt.",
+   "d": "Hun har ondt i hoften.",
    "v": [
     "hoft"
    ],
@@ -12404,9 +13784,13 @@
   },
   "hughus": {
    "k": "sb",
+   "e": "Æ brænde ligge i æ hughus.",
+   "d": "Brændet ligger i huggeladen.",
    "s": "ns"
   },
   "hvenn' æ-et?": {
+   "e": "Dæ banke naun. Hvenn' æ-et?",
+   "d": "Der banker nogen. Hvem er det?",
    "v": [
     "hvenn' æ-et",
     "hvenn' è-et?"
@@ -12414,10 +13798,14 @@
    "s": "ns"
   },
   "hverdantlidt": {
+   "e": "Hand kommer hverdantlidt.",
+   "d": "Han kommer hvert øjeblik.",
    "s": "ns"
   },
   "iggedørl": {
    "k": "sb",
+   "e": "Æ ska bå ha æ iggedørl te æ kach.",
+   "d": "Jeg skal kun have æggeblommen til kagen.",
    "v": [
     "æggedørl"
    ],
@@ -12425,36 +13813,54 @@
   },
   "ille": {
    "k": "sb",
+   "e": "En ille hæ tach æ kyllinge.",
+   "d": "En ilder har taget kyllingerne.",
    "s": "ns"
   },
   "jævn": {
+   "e": "Æ waj æ jævn hiel te æ by.",
+   "d": "Vejen er jævn helt til byen.",
    "s": "ns"
   },
   "jenle": {
+   "e": "Hand æ en jenle mann.",
+   "d": "Han er en enlig mand.",
    "s": "ns"
   },
   "jiche": {
    "k": "sb",
+   "e": "Dæ æ en jiche knækket å æ hjul.",
+   "d": "Der er en ege knækket på hjulet.",
    "s": "ns"
   },
   "jubæ'": {
    "k": "sb",
+   "e": "Vi samlet jubæ' te marmelade.",
+   "d": "Vi samlede hyben til marmelade.",
    "s": "ns"
   },
   "kælling": {
    "k": "sb",
+   "e": "Hun æ en gammel kælling.",
+   "d": "Hun er en gammel kælling.",
    "s": "ns"
   },
   "kaluun": {
    "k": "sb",
+   "e": "Hand æ en kaluun, hand æ ålle syg.",
+   "d": "Han er en kraftig natur, han er aldrig syg.",
    "s": "ns"
   },
   "kann": {
    "k": "sb",
+   "e": "Fyld æ kann mæ wand.",
+   "d": "Fyld kanden med vand.",
    "s": "ns"
   },
   "kanyffel": {
    "k": "vb",
+   "e": "Vi sedde å kanyffel hiel awtne.",
+   "d": "Vi sad og spillede kort hele aftenen.",
    "v": [
     "kanüffel",
     "kanøffel"
@@ -12463,18 +13869,26 @@
   },
   "kasket": {
    "k": "sb",
+   "e": "Bestefae haj åltins sin kasket å.",
+   "d": "Bedstefar havde altid sin kasket på.",
    "s": "ns"
   },
   "kasten": {
    "k": "sb",
+   "e": "Læch æ æble i æ kasten.",
+   "d": "Læg æblerne i kassen.",
    "s": "ns"
   },
   "kauring": {
    "k": "sb",
+   "e": "Vi fik kauring te æ kaffe.",
+   "d": "Vi fik tvebakker til kaffen.",
    "s": "ns"
   },
   "kawei": {
    "k": "sb",
+   "e": "Hand haj en tyk kawei å om winte.",
+   "d": "Han havde en tyk kavaj på om vinteren.",
    "v": [
     "koekjuul"
    ],
@@ -12482,6 +13896,8 @@
   },
   "keest": {
    "k": "sb",
+   "e": "Hun gjemt æ dyne i æ keest.",
+   "d": "Hun gemte dynerne i kisten.",
    "v": [
     "kist",
     "kisten"
@@ -12490,18 +13906,26 @@
   },
   "kell": {
    "k": "sb",
+   "e": "Moe øset supp op mæ æ kell.",
+   "d": "Mor øste suppe op med potageskeen.",
    "s": "ns"
   },
   "kelledikk": {
    "k": "sb",
+   "e": "Æ lille kelledikk vil ålle wæe hos sin moe.",
+   "d": "Den lille kæledægge vil altid være hos sin mor.",
    "s": "ns"
   },
   "kiich": {
    "k": "vb",
+   "e": "Lach wæ å kiich ind a æ winne!",
+   "d": "Lad være med at kigge ind ad vinduet!",
    "s": "ns"
   },
   "kind": {
    "k": "vb",
+   "e": "Æ kind ham godt.",
+   "d": "Jeg kender ham godt.",
    "v": [
     "kend"
    ],
@@ -12509,18 +13933,26 @@
   },
   "kinkhoost": {
    "k": "sb",
+   "e": "Æ barn hæ kinkhoost.",
+   "d": "Barnet har kighoste.",
    "s": "ns"
   },
   "kjæpp": {
    "k": "sb",
+   "e": "Bestefae gik mæ en kjæpp.",
+   "d": "Bedstefar gik med en kæp.",
    "s": "ns"
   },
   "kjierk": {
    "k": "sb",
+   "e": "Vi ska i kjierk te juul.",
+   "d": "Vi skal i kirke til jul.",
    "s": "ns"
   },
   "kjømann": {
    "k": "sb",
+   "e": "Æ køft kaffe ve æ kjømann.",
+   "d": "Jeg købte kaffe hos købmanden.",
    "v": [
     "kømann"
    ],
@@ -12528,75 +13960,113 @@
   },
   "kjuul": {
    "k": "sb",
+   "e": "Hun haj en ny kjuul å.",
+   "d": "Hun havde en ny kjole på.",
    "s": "ns"
   },
   "klaamp": {
    "k": "sb",
+   "e": "Hæng æ tow å æ klaamp.",
+   "d": "Hæng tovet på klampen.",
    "s": "ns"
   },
   "klæpp": {
    "k": "sb",
+   "e": "Hold di klæpp!",
+   "d": "Hold din kæft!",
    "s": "ns"
   },
   "klæw": {
    "k": "vb",
+   "e": "Æ dej klæw te æ fingre.",
+   "d": "Dejen klæber til fingrene.",
    "s": "ns"
   },
   "klejn": {
+   "e": "Det vå en klejn tår kaffe.",
+   "d": "Det var en klejn tår kaffe.",
    "s": "ns"
   },
   "klister": {
    "k": "sb",
+   "e": "Hand haj en ordentlig klister å æ pand.",
+   "d": "Han havde en ordentlig brændert på panden.",
    "s": "ns"
   },
   "kløw": {
    "k": "vb",
+   "e": "Fae kløw brænde i æ gåe.",
+   "d": "Far kløvede brænde i gården.",
    "s": "ns"
   },
   "kluump": {
    "k": "sb",
+   "e": "Vi fæe supp mæ kluump.",
+   "d": "Vi får suppe med kødboller.",
    "s": "ns"
   },
   "knapawde": {
+   "e": "Kom knapawde!",
+   "d": "Kom straks!",
    "s": "ns"
   },
   "kniif": {
    "k": "vb",
+   "e": "Æ skoe kniif mæ å æ tå.",
+   "d": "Skoene kniber mig over tæerne.",
    "s": "ns"
   },
   "kokkemann": {
    "k": "sb",
+   "e": "Æ kokkemann gale tilig om mårne.",
+   "d": "Hanen galer tidligt om morgenen.",
    "s": "ns"
   },
   "kraach": {
    "k": "sb",
+   "e": "En kraach sedde å æ skosten.",
+   "d": "En krage sidder på skorstenen.",
    "s": "ns"
   },
   "kraaw": {
    "k": "sb",
+   "e": "Hun haj en hwid kraaw å æ kjuul.",
+   "d": "Hun havde en hvid krave på kjolen.",
    "s": "ns"
   },
   "kratt": {
    "k": "sb",
+   "e": "Æ hare gjemt sæ i æ kratt.",
+   "d": "Haren gemte sig i krattet.",
    "s": "ns"
   },
   "kridde": {
+   "e": "Æ fool æ så kridde i daw.",
+   "d": "Føllet er så sprælsk i dag.",
    "s": "ns"
   },
   "krugaae": {
    "k": "sb",
+   "e": "Bestemoe groe persille i æ krugaae.",
+   "d": "Bedstemor dyrkede persille i urtehaven.",
    "s": "ns"
   },
   "kummenterett": {
    "k": "sb",
+   "e": "Det æ et kummenterett i æ skuff!",
+   "d": "Det er et virvar i skuffen!",
    "s": "ns"
   },
   "kung": {
    "k": "sb",
+   "e": "Æ kung kom te Synneborre.",
+   "d": "Kongen kom til Sønderborg.",
    "s": "ns"
   },
   "kwidde": {
    "k": "sb",
+   "e": "Vi lavet gelé a kwidde.",
+   "d": "Vi lavede gelé af kvæder.",
    "v": [
     "kwitte"
    ],
@@ -12604,35 +14074,53 @@
   },
   "kwii sæ": {
    "k": "vb",
+   "e": "Æ kwii mæ ve å ring te ham.",
+   "d": "Jeg kvier mig ved at ringe til ham.",
    "s": "ns"
   },
   "kwist": {
    "k": "sb",
+   "e": "Æ fawl byggede rede a kwist.",
+   "d": "Fuglene byggede rede af kviste.",
    "s": "ns"
   },
   "laam": {
    "k": "sb",
+   "e": "Æ laam hopper å æ maaj.",
+   "d": "Lammene hopper på engen.",
    "s": "ns"
   },
   "laaw": {
    "k": "vb",
+   "e": "Æ ska laaw mar.",
+   "d": "Jeg skal lave mad.",
    "s": "ns"
   },
   "lacheløjs": {
+   "e": "Æ hujnn æ kommen lacheløjs.",
+   "d": "Hunden er kommet løs.",
    "s": "ns"
   },
   "læær": {
+   "e": "Æ kaffekann æ læær.",
+   "d": "Kaffekanden er tom.",
    "s": "ns"
   },
   "lææw": {
    "k": "vb",
+   "e": "Hun lææw te hun vå hunned å to.",
+   "d": "Hun levede, til hun var hundrede og to.",
    "s": "ns"
   },
   "lawning": {
    "k": "sb",
+   "e": "Æ wand samles i æ lawning.",
+   "d": "Vandet samles i lavningen.",
    "s": "ns"
   },
   "liglaj": {
+   "e": "Æ æ hiel liglaj.",
+   "d": "Jeg er helt ligeglad.",
    "v": [
     "lichglaj"
    ],
@@ -12640,14 +14128,20 @@
   },
   "list": {
    "k": "vb",
+   "e": "Hand list sæ ue a æ dø.",
+   "d": "Han listede sig ud af døren.",
    "s": "ns"
   },
   "liuw-we'": {
    "k": "sb",
+   "e": "Æ hæ liuw-we' a æ grøn æble.",
+   "d": "Jeg har mavepine af de grønne æbler.",
    "s": "ns"
   },
   "lo": {
    "k": "sb",
+   "e": "Vi tærsket kwoorn å æ lo.",
+   "d": "Vi tærskede korn på logulvet.",
    "v": [
     "logull"
    ],
@@ -12655,49 +14149,75 @@
   },
   "løbbese": {
    "k": "sb",
+   "e": "Æ bøen spillet mæ løbbese.",
+   "d": "Børnene spillede med kugler.",
    "s": "ns"
   },
   "løjen": {
+   "e": "Æ hujnn hæ en løjen pels.",
+   "d": "Hunden har en lådden pels.",
    "s": "ns"
   },
   "looch": {
    "k": "sb",
+   "e": "Luk æ looch ætte dæ.",
+   "d": "Luk lågen efter dig.",
    "s": "ns"
   },
   "maaj": {
    "k": "sb",
+   "e": "Æ kør gæe ue å æ maaj.",
+   "d": "Køerne går ude på engen.",
    "s": "ns"
   },
   "måån": {
    "k": "sb",
+   "e": "Æ måån æ fuld i awten.",
+   "d": "Månen er fuld i aften.",
    "s": "ns"
   },
   "machle": {
+   "e": "Hand hæ et machle liw.",
+   "d": "Han har et mageligt liv.",
    "s": "ns"
   },
   "mæslinge": {
    "k": "sb",
+   "e": "Æ barn hæ fåt mæslinge.",
+   "d": "Barnet har fået mæslinger.",
    "s": "ns"
   },
   "marmle": {
    "k": "sb",
+   "e": "Æ knejte spillet marmle i æ skolegåe.",
+   "d": "Drengene spillede kugler i skolegården.",
    "s": "ns"
   },
   "me' pikk å pakk": {
+   "e": "Di flyttet mæ pikk å pakk.",
+   "d": "De flyttede med pik og pak.",
    "s": "ns"
   },
   "monge": {
+   "e": "Dæ wo æble i monge.",
+   "d": "Der var æbler i en mængde.",
    "s": "ns"
   },
   "morn tile": {
+   "e": "Vi ska afsted morn tile.",
+   "d": "Vi skal afsted i morgen tidlig.",
    "s": "ns"
   },
   "muffel": {
    "k": "vb",
+   "e": "Hand sedde å muffel å en kiks.",
+   "d": "Han sad og tyggede på en kiks.",
    "s": "ns"
   },
   "myskene": {
    "k": "sb",
+   "e": "Vi plukket myskene i æ skow.",
+   "d": "Vi plukkede skovmærke i skoven.",
    "v": [
     "müskene"
    ],
@@ -12705,37 +14225,55 @@
   },
   "nabolauw": {
    "k": "sb",
+   "e": "Ålle i æ nabolauw kom te æ fest.",
+   "d": "Alle i nabolaget kom til festen.",
    "s": "ns"
   },
   "nærre": {
    "k": "sb",
+   "e": "Æ skolesygeplejersk fant nærre i hinnes hoe.",
+   "d": "Skolesygeplejersken fandt luseæg i hendes hår.",
    "s": "ns"
   },
   "nakk'": {
    "k": "sb",
+   "e": "Hand hæ ondt i æ nakk'.",
+   "d": "Han har ondt i nakken.",
    "s": "ns"
   },
   "neech": {
    "k": "sb",
+   "e": "Vi bandt æ kwoorn i neech.",
+   "d": "Vi bandt kornet i neg.",
    "s": "ns"
   },
   "nii": {
    "k": "vb",
+   "e": "Hand nii sæ i æ yy.",
+   "d": "Han gned sig i øjnene.",
    "s": "ns"
   },
   "nipp'": {
    "k": "vb",
+   "e": "Hun nipp te sin kaffe.",
+   "d": "Hun nipper til sin kaffe.",
    "s": "ns"
   },
   "nist": {
    "k": "sb",
+   "e": "En nist sprang fra æ eeld.",
+   "d": "En gnist sprang fra ilden.",
    "s": "ns"
   },
   "nø'": {
    "k": "sb",
+   "e": "Æ échern samle nørre te æ winte.",
+   "d": "Egernet samler nødder til vinteren.",
    "s": "ns"
   },
   "nysle": {
+   "e": "Hun æ så nysle i hinnes ny kjuul.",
+   "d": "Hun er så nydelig i sin nye kjole.",
    "v": [
     "nudde",
     "nüsle"
@@ -12744,17 +14282,25 @@
   },
   "ollentorre": {
    "k": "sb",
+   "e": "En ollentorre summet rundt i æ lygt.",
+   "d": "En oldenborre summede rundt i lygten.",
    "s": "ns"
   },
   "om e lidde": {
+   "e": "Æ kommer om e lidde.",
+   "d": "Jeg kommer om lidt.",
    "s": "ns"
   },
   "øøch": {
    "k": "sb",
+   "e": "Æ bonne spændt æ øøch for æ wuun.",
+   "d": "Bonden spændte øget for vognen.",
    "s": "ns"
   },
   "øøs": {
    "k": "vb",
+   "e": "Do ska it øøs mæ æ penge.",
+   "d": "Du skal ikke ødsle med pengene.",
    "v": [
     "øøst",
     "måsse"
@@ -12763,17 +14309,25 @@
   },
   "opschakk": {
    "k": "sb",
+   "e": "Det æ it et goj opschakk, hand hæ.",
+   "d": "Det er ikke god omgang, han har.",
    "s": "ns"
   },
   "owenå": {
+   "e": "Æ seng stoe owenå.",
+   "d": "Sengen står ovenpå.",
    "s": "ns"
   },
   "øwetro": {
    "k": "sb",
+   "e": "Det æ bå øwetro, at sort katt bringe uheld.",
+   "d": "Det er bare overtro, at sorte katte bringer uheld.",
    "s": "ns"
   },
   "øwgæe": {
    "k": "sb",
+   "e": "Æ wo i æ by øwgæe.",
+   "d": "Jeg var i byen i forgårs.",
    "v": [
     "æwegå"
    ],
@@ -12781,37 +14335,55 @@
   },
   "pajt": {
    "k": "sb",
+   "e": "En pajt sedde å et åkandeblaj.",
+   "d": "En frø sad på et åkandeblad.",
    "s": "ns"
   },
   "pakhus": {
    "k": "sb",
+   "e": "Æ kwoorn ligge i æ pakhus ve æ hawn.",
+   "d": "Kornet ligger i pakhuset ved havnen.",
    "s": "ns"
   },
   "pann": {
    "k": "sb",
+   "e": "Steg æ flæsk i æ pann.",
+   "d": "Steg flæsket på panden.",
    "s": "ns"
   },
   "pass å": {
+   "e": "Pass å, æ kop æ wærm!",
+   "d": "Pas på, koppen er varm!",
    "s": "ns"
   },
   "pe'nit": {
    "k": "egennavn",
+   "e": "Nå kommer pe'nit å strø sand i di yy.",
+   "d": "Nu kommer Ole Lukøje og strør sand i dine øjne.",
    "s": "ns"
   },
   "permentee": {
    "k": "vb",
+   "e": "Hand bløw permenteet fra æ fabrik.",
+   "d": "Han blev hjemsendt fra fabrikken.",
    "s": "ns"
   },
   "pichehansjens": {
    "k": "sb",
+   "e": "Hand æ en rigtig pichehansjens.",
+   "d": "Han er en rigtig pigejæger.",
    "s": "ns"
   },
   "pikktråj": {
    "k": "sb",
+   "e": "Æ ko hæ ret sæ å æ pikktråj.",
+   "d": "Koen har revet sig på pigtråden.",
    "s": "ns"
   },
   "pirr": {
    "k": "vb",
+   "e": "Æ knejt stoe å pirr i en myretue.",
+   "d": "Drengen stod og pirkede i en myretue.",
    "v": [
     "perr"
    ],
@@ -12819,18 +14391,26 @@
   },
   "pjatt": {
    "k": "sb",
+   "e": "Do æ en pjatt!",
+   "d": "Du er en tåbe!",
    "s": "ns"
   },
   "plaakaach": {
    "k": "sb",
+   "e": "Vi bacht plaakaach te æ fest.",
+   "d": "Vi bagte pladekage til festen.",
    "s": "ns"
   },
   "plach": {
    "k": "sb",
+   "e": "Æ plach står å græsse i æ fold.",
+   "d": "Plagen står og græsser i folden.",
    "s": "ns"
   },
   "plet": {
    "k": "sb",
+   "e": "Æ bøen spiller bul å æ plet.",
+   "d": "Børnene spiller bold på græsplænen.",
    "v": [
     "grajsplet",
     "grajsplææn"
@@ -12839,52 +14419,78 @@
   },
   "polt": {
    "k": "sb",
+   "e": "Hand gik rundt i polt.",
+   "d": "Han gik rundt i pjalter.",
    "s": "ns"
   },
   "pøøch": {
    "k": "sb",
+   "e": "Hun fik en pøøch å æ finge.",
+   "d": "Hun fik en blodblære på fingeren.",
    "s": "ns"
   },
   "popp": {
    "k": "sb",
+   "e": "Æ piich leche mæ hinnes popp.",
+   "d": "Pigen leger med sin dukke.",
    "s": "ns"
   },
   "prærk": {
    "k": "vb",
+   "e": "Æ præst prærk om næstekærlighed.",
+   "d": "Præsten prædikede om næstekærlighed.",
    "s": "ns"
   },
   "præst": {
    "k": "sb",
+   "e": "Æ præst holdt en goj tale.",
+   "d": "Præsten holdt en god tale.",
    "s": "ns"
   },
   "prålskaff": {
    "k": "sb",
+   "e": "Bestemoes porcelæn står i æ prålskaff.",
+   "d": "Bedstemors porcelæn står i vitrineskabet.",
    "s": "ns"
   },
   "prii": {
    "k": "vb",
+   "e": "Hand ka godt prii, nå hand køfe en biel.",
+   "d": "Han kan godt prutte om prisen, når han køber en bil.",
    "s": "ns"
   },
   "pue": {
    "k": "sb",
+   "e": "Læch en pue unne di hoej.",
+   "d": "Læg en pude under dit hoved.",
    "s": "ns"
   },
   "putt sæ": {
    "k": "vb",
+   "e": "Æ katt putt sæ unne æ seng.",
+   "d": "Katten skjuler sig under sengen.",
    "s": "ns"
   },
   "puund": {
    "k": "sb",
+   "e": "Æ køft et puund smøe.",
+   "d": "Jeg købte et pund smør.",
    "s": "ns"
   },
   "raachmauwe": {
+   "e": "Hand æ blewn hiel raachmauwe.",
+   "d": "Han er blevet helt mager.",
    "s": "ns"
   },
   "ramm": {
+   "e": "Æ kaffe æ ramm i daw.",
+   "d": "Kaffen er ram i dag.",
    "s": "ns"
   },
   "reeshytte": {
    "k": "sb",
+   "e": "Vi holdt reeshytte, da æ taw wo å.",
+   "d": "Vi holdt rejsegilde, da taget var på.",
    "v": [
     "reeshütte"
    ],
@@ -12892,26 +14498,38 @@
   },
   "riuw": {
    "k": "sb",
+   "e": "Riw æ blaaj sammen mæ æ riuw.",
+   "d": "Riv bladene sammen med riven.",
    "s": "ns"
   },
   "røjde": {
    "k": "sb",
+   "e": "Æ røjde passet æ kør å æ gåe.",
+   "d": "Røgteren passede køerne på gården.",
    "s": "ns"
   },
   "rønnebæ'": {
    "k": "sb",
+   "e": "Æ fawl spise æ rønnebæ' om winte.",
+   "d": "Fuglene spiser rønnebærrene om vinteren.",
    "s": "ns"
   },
   "ronneve'": {
    "k": "sb",
+   "e": "Æ ronneve' stanget æ hejn.",
+   "d": "Vædderen stangede hegnet.",
    "s": "ns"
   },
   "rotthaal": {
    "k": "sb",
+   "e": "Hun haj en lill rotthaal i nakk'.",
+   "d": "Hun havde en lille rottehale i nakken.",
    "s": "ns"
   },
   "røw": {
    "k": "sb",
+   "e": "Hand fik en spark i æ røw.",
+   "d": "Han fik et spark i bagdelen.",
    "v": [
     "raw"
    ],
@@ -12919,6 +14537,8 @@
   },
   "rowbrø'": {
    "k": "sb",
+   "e": "Vi spist rowbrø' mæ leverpostej.",
+   "d": "Vi spiste rugbrød med leverpostej.",
    "v": [
     "rubrø",
     "rubrøj"
@@ -12927,54 +14547,80 @@
   },
   "rummel": {
    "k": "vb",
+   "e": "Det rummel i æ maaw å mæ.",
+   "d": "Det rumler i maven på mig.",
    "s": "ns"
   },
   "rusk-um-smusk": {
    "k": "sb",
+   "e": "Vi fik rusk-um-smusk te æ unnen.",
+   "d": "Vi fik ruskomsnusk til middag.",
    "s": "ns"
   },
   "ruu": {
    "k": "sb",
+   "e": "Æ bul gik gjennem æ ruu.",
+   "d": "Bolden gik gennem ruden.",
    "s": "ns"
   },
   "ryych": {
    "k": "vb",
+   "e": "Bestefae sedde å ryych en cigar.",
+   "d": "Bedstefar sad og røg en cigar.",
    "v": [
     "rüüch"
    ],
    "s": "ns"
   },
   "så'n": {
+   "e": "Så'n æ det bå.",
+   "d": "Sådan er det bare.",
    "s": "ns"
   },
   "sicht": {
    "k": "vb",
+   "e": "Do ska sicht æ mel.",
+   "d": "Du skal sigte melet.",
    "s": "ns"
   },
   "sikken...": {
+   "e": "Sikken et wæe!",
+   "d": "Sikken et vejr!",
    "s": "ns"
   },
   "sitt": {
    "k": "vb",
+   "e": "Do ka sitt hee ve mæ.",
+   "d": "Du kan sidde her ved mig.",
    "s": "ns"
   },
   "skachel": {
    "k": "sb",
+   "e": "Æ skachel æ gået i stykk.",
+   "d": "Skaglen er gået i stykker.",
    "s": "ns"
   },
   "skæe": {
+   "e": "Æ kniuw æ skæe.",
+   "d": "Kniven er skarp.",
    "s": "ns"
   },
   "skænk": {
    "k": "sb",
+   "e": "Æ fine kopp stoe i æ skænk.",
+   "d": "De fine kopper står i skænken.",
    "s": "ns"
   },
   "skarn": {
    "k": "sb",
+   "e": "Det skarn hæ ødelagt æ hawe!",
+   "d": "Det skarn har ødelagt haven!",
    "s": "ns"
   },
   "skarntye": {
    "k": "sb",
+   "e": "Skarntye æ giftig, røe den it.",
+   "d": "Skarntyde er giftig, rør den ikke.",
    "v": [
     "skarntüe"
    ],
@@ -12982,41 +14628,61 @@
   },
   "skattebasse": {
    "k": "sb",
+   "e": "Kom hee, min lill skattebasse.",
+   "d": "Kom her, min lille skat.",
    "s": "ns"
   },
   "skawt": {
    "k": "sb",
+   "e": "Æ skawt å æ skovl æ knækket.",
+   "d": "Skaftet på skovlen er knækket.",
    "s": "ns"
   },
   "skegg": {
    "k": "sb",
+   "e": "Bestefae haj et langt hwidt skegg.",
+   "d": "Bedstefar havde et langt hvidt skæg.",
    "v": [
     "skigg"
    ],
    "s": "ns"
   },
   "skidt me' Mads": {
+   "e": "Det æ skidt me' Mads.",
+   "d": "Det er skidt med Mads.",
    "s": "ns"
   },
   "skimmle": {
+   "e": "Æ brø' æ skimmle.",
+   "d": "Brødet er skimlet.",
    "s": "ns"
   },
   "skind": {
+   "e": "Hand æ bå skind å ben.",
+   "d": "Han er bare skind og ben.",
    "s": "ns"
   },
   "skjoert": {
    "k": "sb",
+   "e": "Hand haj en ren skjoert å.",
+   "d": "Han havde en ren skjorte på.",
    "s": "ns"
   },
   "skjørt": {
+   "e": "Hun haj et langt skjørt å.",
+   "d": "Hun havde en lang nederdel på.",
    "s": "ns"
   },
   "skosten": {
    "k": "sb",
+   "e": "Æ røøch kommer ue a æ skosten.",
+   "d": "Røgen kommer ud af skorstenen.",
    "s": "ns"
   },
   "skovl": {
    "k": "sb",
+   "e": "Tach æ skovl å skovl snee.",
+   "d": "Tag skovlen og skovl sne.",
    "v": [
     "skawl",
     "skaul"
@@ -13024,33 +14690,49 @@
    "s": "ns"
   },
   "skrå": {
+   "e": "Æ biel stoe skrå ue å æ waj.",
+   "d": "Bilen stod skråt ude på vejen.",
    "s": "ns"
   },
   "skraaf": {
    "k": "vb",
+   "e": "Do ska skraaf æ is a æ rue.",
+   "d": "Du skal skrabe isen af ruden.",
    "s": "ns"
   },
   "skrææm": {
    "k": "vb",
+   "e": "Æ ænne skrææm i æ damm.",
+   "d": "Ænderne skræpper i dammen.",
    "s": "ns"
   },
   "skrærre": {
    "k": "sb",
+   "e": "Hand fik sin habit sydd ve æ skrærre.",
+   "d": "Han fik sit jakkesæt syet hos skrædderen.",
    "s": "ns"
   },
   "skruptuds": {
    "k": "sb",
+   "e": "En skruptuds sedde i æ kælle.",
+   "d": "En skrubtudse sad i kælderen.",
    "s": "ns"
   },
   "skuffle": {
    "k": "sb",
+   "e": "Æ bestik ligge i æ skuffle.",
+   "d": "Bestikket ligger i skuffen.",
    "s": "ns"
   },
   "slå te'": {
    "k": "vb",
+   "e": "Do ska slå te', nå do fæe chancen.",
+   "d": "Du skal slå til, når du får chancen.",
    "s": "ns"
   },
   "sladde": {
+   "e": "Æ seil hæng sladde.",
+   "d": "Sejlet hænger slapt.",
    "v": [
     "slapp"
    ],
@@ -13058,46 +14740,68 @@
   },
   "slæe": {
    "k": "sb",
+   "e": "Vi kyt i slæe øwe æ mark.",
+   "d": "Vi kørte i slæde over marken.",
    "s": "ns"
   },
   "slarre": {
    "k": "sb",
+   "e": "Det æ bå slarre.",
+   "d": "Det er bare sladder.",
    "s": "ns"
   },
   "slauwn": {
    "k": "vb",
+   "e": "Æ blæst slauwn ætte middaw.",
+   "d": "Blæsten aftager efter middag.",
    "s": "ns"
   },
   "sleef": {
    "k": "vb",
+   "e": "Hand sleef æ tung sæk hjem.",
+   "d": "Han slæbte den tunge sæk hjem.",
    "v": [
     "slææf"
    ],
    "s": "ns"
   },
   "slesk": {
+   "e": "Hand æ så slesk øwe for æ chef.",
+   "d": "Han er så slesk over for chefen.",
    "s": "ns"
   },
   "sliifsten": {
    "k": "sb",
+   "e": "Fae slibet æ le å æ sliifsten.",
+   "d": "Far sleb leen på slibestenen.",
    "s": "ns"
   },
   "slimm": {
+   "e": "Wæ nå it så slimm å din søster!",
+   "d": "Vær nu ikke så slem ved din søster!",
    "s": "ns"
   },
   "sløj": {
+   "e": "Æ æ lidt sløj i daw.",
+   "d": "Jeg er lidt sløj i dag.",
    "s": "ns"
   },
   "sluup": {
    "k": "sb",
+   "e": "Kom en ren sluup å æ dyne.",
+   "d": "Kom et rent dynebetræk på dynen.",
    "s": "ns"
   },
   "smækk": {
    "k": "sb",
+   "e": "Tach en smækk å æ barn, før det spise.",
+   "d": "Tag en hagesmæk på barnet, før det spiser.",
    "s": "ns"
   },
   "smyych": {
    "k": "vb",
+   "e": "Æ katt smyych sæ ind øwe æ bien å mæ.",
+   "d": "Katten smyger sig ind om benene på mig.",
    "v": [
     "smüüch"
    ],
@@ -13105,35 +14809,51 @@
   },
   "snefoch": {
    "k": "sb",
+   "e": "Dæ vå snefoch hiel natten.",
+   "d": "Der var snefog hele natten.",
    "s": "ns"
   },
   "snudde": {
+   "e": "Wæ it så snudde!",
+   "d": "Vær ikke så næsvis!",
    "s": "ns"
   },
   "snut": {
    "k": "sb",
+   "e": "Æ gris stak æ snut ned i æ much.",
+   "d": "Grisen stak snuden ned i møget.",
    "s": "ns"
   },
   "søchendau": {
    "k": "sb",
+   "e": "Å en søchendau hæ æ it tid.",
+   "d": "På en søgnedag har jeg ikke tid.",
    "s": "ns"
   },
   "soll": {
    "k": "sb",
+   "e": "Æ soll flyw lawt, det bliuw reen.",
+   "d": "Svalerne flyver lavt, det bliver regn.",
    "v": [
     "swaal"
    ],
    "s": "ns"
   },
   "sort": {
+   "e": "Hand haj en sort hat å.",
+   "d": "Han havde en sort hat på.",
    "s": "ns"
   },
   "spaaj": {
    "k": "sb",
+   "e": "Graw et hul mæ æ spaaj.",
+   "d": "Grav et hul med spaden.",
    "s": "ns"
   },
   "spaje": {
    "k": "sb",
+   "e": "Hand spillet spaje ue.",
+   "d": "Han spillede spar ud.",
    "v": [
     "spar"
    ],
@@ -13141,10 +14861,14 @@
   },
   "spøchels": {
    "k": "sb",
+   "e": "Dæ æ et spøchels å æ loft.",
+   "d": "Der er et spøgelse på loftet.",
    "s": "ns"
   },
   "sprytt": {
    "k": "vb",
+   "e": "Æ kartøffle begynne å sprytt i æ kælle.",
+   "d": "Kartoflerne begynder at spire i kælderen.",
    "v": [
     "sprütt"
    ],
@@ -13152,42 +14876,62 @@
   },
   "stakkel": {
    "k": "sb",
+   "e": "Det stakkel hæ it nau å spis.",
+   "d": "Den stakkel har ikke noget at spise.",
    "s": "ns"
   },
   "stikkelsbæ'": {
    "k": "sb",
+   "e": "Vi plukket stikkelsbæ' i æ hawe.",
+   "d": "Vi plukkede stikkelsbær i haven.",
    "s": "ns"
   },
   "stint": {
    "k": "sb",
+   "e": "Hun hæ fåt en stint å æ yy.",
+   "d": "Hun har fået en bygkorn på øjet.",
    "s": "ns"
   },
   "stirre": {
+   "e": "Hand æ så stirre, hand gi'e ålle ætte.",
+   "d": "Han er så stædig, han giver aldrig efter.",
    "v": [
     "stichel"
    ],
    "s": "ns"
   },
   "stiuw": {
+   "e": "Æ æ hiel stiuw i æ ben ætte æ tur.",
+   "d": "Jeg er helt stiv i benene efter turen.",
    "s": "ns"
   },
   "støe": {
    "k": "vb",
+   "e": "Hand støe sæ å æ hjøørn.",
+   "d": "Han stødte sig på hjørnet.",
    "s": "ns"
   },
   "stoesnure": {
+   "e": "Hand æ godt nok stoesnure.",
+   "d": "Han er godt nok storsnudet.",
    "s": "ns"
   },
   "strisko": {
    "k": "sb",
+   "e": "Vi løøf å strisko å æ sø.",
+   "d": "Vi løb på skøjter på søen.",
    "s": "ns"
   },
   "stump": {
    "k": "sb",
+   "e": "Ka æ få et stump rowbrø'?",
+   "d": "Kan jeg få en stump rugbrød?",
    "s": "ns"
   },
   "stypp": {
    "k": "vb",
+   "e": "Do ska stypp æ hul i æ strømp.",
+   "d": "Du skal stoppe hullet i strømpen.",
    "v": [
     "stüpp"
    ],
@@ -13195,14 +14939,20 @@
   },
   "summespætte": {
    "k": "sb",
+   "e": "Hun fæe summespætte, så snat æ sol skinne.",
+   "d": "Hun får fregner, så snart solen skinner.",
    "s": "ns"
   },
   "swingel": {
    "k": "sb",
+   "e": "Æ swingel groe høj i æ grøft.",
+   "d": "Svinglen gror højt i grøften.",
    "s": "ns"
   },
   "sysselforkle'": {
    "k": "sb",
+   "e": "Bestemoe haj åltins et sysselforkle' å.",
+   "d": "Bedstemor havde altid et forklæde på.",
    "v": [
     "süsselforkle'"
    ],
@@ -13210,44 +14960,66 @@
   },
   "tæesk": {
    "k": "vb",
+   "e": "Vi tæesk kwoorn i æ laaj.",
+   "d": "Vi tærsker korn i laden.",
    "s": "ns"
   },
   "tæt": {
+   "e": "Æ skow æ så tæt, do ka it kumm igjemmel.",
+   "d": "Skoven er så tæt, du kan ikke komme igennem.",
    "s": "ns"
   },
   "takkelåsch": {
    "k": "sb",
+   "e": "Hand kom mæ hele æ takkelåsch.",
+   "d": "Han kom med hele takkelagen.",
    "s": "ns"
   },
   "tålle": {
+   "e": "Æ gaml hest æ så tålle.",
+   "d": "Den gamle hest er så tålmodig.",
    "s": "ns"
   },
   "teføst": {
+   "e": "Teføst wo æ lidt bange.",
+   "d": "Til at begynde med var jeg lidt bange.",
    "s": "ns"
   },
   "tegooj": {
+   "e": "Do hæ en øl tegooj.",
+   "d": "Du har en øl tilgode.",
    "s": "ns"
   },
   "tøj": {
    "k": "sb",
+   "e": "Tach varmt tøj å, det æ kold.",
+   "d": "Tag varmt tøj på, det er koldt.",
    "s": "ns"
   },
   "træesk": {
    "k": "sb",
+   "e": "Bestefae gik mæ træesk i æ stald.",
+   "d": "Bedstefar gik med træsko i stalden.",
    "s": "ns"
   },
   "trymmel": {
    "k": "vb",
+   "e": "Æ bonne trymmel æ mark.",
+   "d": "Bonden tromler marken.",
    "v": [
     "trümmel"
    ],
    "s": "ns"
   },
   "tvæere": {
+   "e": "Hand æ så tvæere i daw.",
+   "d": "Han er så tvær i dag.",
    "s": "ns"
   },
   "tyynd": {
    "k": "sb",
+   "e": "Vi slo katten a æ tyynd te fastelavn.",
+   "d": "Vi slog katten af tønden til fastelavn.",
    "v": [
     "tüünd",
     "tynn"
@@ -13256,13 +15028,19 @@
   },
   "uchel": {
    "k": "sb",
+   "e": "En uchel tuude i æ nat.",
+   "d": "En ugle tudede i natten.",
    "s": "ns"
   },
   "und'": {
    "k": "vb",
+   "e": "Æ und dæ det godt.",
+   "d": "Jeg under dig det godt.",
    "s": "ns"
   },
   "urydde": {
+   "e": "Hand æ så urydde, hans værelse ligne et rod.",
+   "d": "Han er så uryddelig, hans værelse ligner et rod.",
    "v": [
     "urüdde"
    ],
@@ -13270,17 +15048,25 @@
   },
   "uung": {
    "k": "sb",
+   "e": "Æ katt hæ fåt fie uung.",
+   "d": "Katten har fået fire unger.",
    "s": "ns"
   },
   "wæemøll": {
    "k": "sb",
+   "e": "Æ wæemøll drejt sæ i æ blæst.",
+   "d": "Vindmøllen drejede sig i blæsten.",
    "s": "ns"
   },
   "wælling": {
    "k": "sb",
+   "e": "Vi fik wælling te dauwe.",
+   "d": "Vi fik vælling til davre.",
    "s": "ns"
   },
   "wajsen": {
+   "e": "Æ blomste æ wajsen.",
+   "d": "Blomsterne er visne.",
    "v": [
     "wissen"
    ],
@@ -13288,33 +15074,49 @@
   },
   "wajte": {
    "k": "sb",
+   "e": "Æ wajte gik rundt i æ by om nat.",
+   "d": "Vægteren gik rundt i byen om natten.",
    "v": [
     "wæchte"
    ],
    "s": "ns"
   },
   "wanskaft": {
+   "e": "Æ æble wo hiel wanskaft.",
+   "d": "Æblet var helt vanskabt.",
    "s": "ns"
   },
   "want te": {
+   "e": "Æ æ want te å stå tilig op.",
+   "d": "Jeg er vant til at stå tidligt op.",
    "s": "ns"
   },
   "werl": {
    "k": "sb",
+   "e": "Sæt æ werl å, så æ dø it smække op.",
+   "d": "Sæt dørlukken på, så døren ikke smækker op.",
    "s": "ns"
   },
   "wirre": {
    "k": "sb",
+   "e": "Vi hæ en wirre om, hvem dæ winne.",
+   "d": "Vi har et væddemål om, hvem der vinder.",
    "s": "ns"
   },
   "wøøch": {
    "k": "sb",
+   "e": "Æ wøøch i æ lys æ brænt ne.",
+   "d": "Vægen i lyset er brændt ned.",
    "s": "ns"
   },
   "wunndann": {
+   "e": "Wunndann gæe det mæ dæ?",
+   "d": "Hvordan går det med dig?",
    "s": "ns"
   },
   "ynkle": {
+   "e": "Det vå et ynkle syn.",
+   "d": "Det var et ynkeligt syn.",
    "v": [
     "ünkle"
    ],
@@ -13322,6 +15124,8 @@
   },
   "yy": {
    "k": "sb",
+   "e": "Hun hæ blå yy.",
+   "d": "Hun har blå øjne.",
    "v": [
     "üü",
     "pl.: æwn"
@@ -13342,11 +15146,15 @@
   },
   "føftig": {
    "k": "talord",
+   "e": "Bestefae vå føftig, da hand køft æ gåe.",
+   "d": "Bedstefar var halvtreds, da han købte gården.",
    "s": "trap-toender",
    "eg": "Tønder"
   },
   "forgi": {
    "k": "vb",
+   "e": "Do ska forgi ham, hand mænt det it.",
+   "d": "Du skal tilgive ham, han mente det ikke.",
    "v": [
     "forgive"
    ],
@@ -13355,16 +15163,22 @@
   },
   "gebet": {
    "k": "sb",
+   "e": "Æ gamle bad et gebet før æ mar.",
+   "d": "De gamle bad en bøn før maden.",
    "s": "trap-toender",
    "eg": "Tønder"
   },
   "gebot": {
    "k": "sb",
+   "e": "Det æ et gebot, do ska holde.",
+   "d": "Det er et bud, du skal holde.",
    "s": "trap-toender",
    "eg": "Tønder"
   },
   "kælle": {
    "k": "sb",
+   "e": "Æ syltetøj stoe ne i æ kælle.",
+   "d": "Syltetøjet står nede i kælderen.",
    "v": [
     "kjoljer"
    ],
@@ -13372,6 +15186,8 @@
   },
   "negentig": {
    "k": "talord",
+   "e": "Hun blew negentig å, å hun æ endnu frisk.",
+   "d": "Hun blev halvfems år, og hun er endnu frisk.",
    "s": "trap-toender",
    "eg": "Tønder"
   },
@@ -13383,15 +15199,21 @@
   },
   "snafel-a": {
    "k": "sb",
+   "e": "Do ska skryw en snafel-a i æ mailadresse.",
+   "d": "Du skal skrive et snabel-a i mailadressen.",
    "s": "ku-monka"
   },
   "søstig": {
    "k": "talord",
+   "e": "Hand fylde søstig i å.",
+   "d": "Han fylder tres i år.",
    "s": "trap-toender",
    "eg": "Tønder"
   },
   "søventig": {
    "k": "talord",
+   "e": "Bestemoe æ søventig, men hun cykle endnu.",
+   "d": "Bedstemor er halvfjerds, men hun cykler endnu.",
    "s": "trap-toender",
    "eg": "Tønder"
   },
@@ -13406,6 +15228,8 @@
   },
   "tachentig": {
    "k": "talord",
+   "e": "Hand blew tachentig å.",
+   "d": "Han blev firs år.",
    "s": "trap-toender",
    "eg": "Tønder"
   },
@@ -13416,7 +15240,9 @@
    "s": "ku-monka"
   },
   "væ": {
-   "k": "pron"
+   "k": "pron",
+   "e": "Væ mann fik en øl.",
+   "d": "Hver mand fik en øl."
   }
  },
  "kilder": {
