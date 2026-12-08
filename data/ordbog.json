@@ -2143,7 +2143,7 @@
   "fuu": "foder",
   "kakluvn": "kakkelovn",
   "lambe": "lamper",
-  "flahemusløjde": "flagermuslygte",
+  "flachemusløjde": "flagermuslygte",
   "olmo": "bedstemor, oldemor",
   "ovtæjt": "aftægt (det de gamle fik, når gården blev overdraget)",
   "jask": "tot, dusk",
@@ -9023,8 +9023,8 @@
   },
   "knæpkach": {
    "k": "sb",
-   "e": "Knæpkach o ø telle?",
-   "d": "Skal du have småkager?",
+   "e": "Beste bacht knæpkach tæ juel.",
+   "d": "Bedstemor bagte småkager til jul.",
    "v": [
     "knæpkaach"
    ],
@@ -9715,9 +9715,9 @@
    "d": "Tænd lamperne.",
    "s": "os40"
   },
-  "flahemusløjde": {
+  "flachemusløjde": {
    "k": "sb",
-   "e": "Han gek ue i æ stoll mæ en flahemusløjde.",
+   "e": "Han gek ue i æ stoll mæ en flachemusløjde.",
    "d": "Han gik ud i stalden med en flagermuslygte.",
    "s": "os40",
    "eg": "Als"
@@ -13007,7 +13007,7 @@
   },
   "flachemuus": {
    "k": "sb",
-   "e": "En flachemuus flywt rundt om æ lygt.",
+   "e": "En flachemuus fløj rundt om æ løjte.",
    "d": "En flagermus fløj rundt om lygten.",
    "v": [
     "flachemus"
